@@ -340,6 +340,7 @@ suppl/r7-1121-m111.md
 suppl/r8-0331-m22.md
 suppl/r8-1001-m82.md
 suppl/r8-1030-m85.md
+suppl/r8-1120-m87.md
 suppl/r8-1124-m88.md
 appdx/table-1.md
 appdx/table-2.md
@@ -517,6 +518,9 @@ appdx/style-169.md
 appdx/style-170.md
 appdx/style-171.md
 appdx/style-172.md
+appdx/note-2.md
+appdx/note-3.md
+appdx/note-4.md
 appdx/style-173.md
 appdx/style-174.md
 appdx/style-175.md
@@ -525,9 +529,6 @@ appdx/style-177.md
 appdx/style-178.md
 appdx/style-179.md
 appdx/style-180.md
-appdx/note-2.md
-appdx/note-3.md
-appdx/note-4.md
 appdx/style-181.md
 appdx/style-182.md
 appdx/style-183.md
@@ -561,12 +562,3 @@ appdx/style-210.md
 appdx/style-211.md
 appdx/style-212.md
 appdx/style-213.md
-appdx/style-214.md
-appdx/style-215.md
-appdx/style-216.md
-appdx/style-217.md
-appdx/style-218.md
-appdx/style-219.md
-appdx/style-220.md
-appdx/style-221.md
-appdx/style-222.md
