@@ -260,6 +260,7 @@ art-600.md
 art-601.md
 art-602.md
 art-603.md
+art-603-2.md
 art-604.md
 art-605.md
 art-606.md
@@ -735,6 +736,7 @@ suppl/h28-1107-m166.md
 suppl/h28-1111-m168.md
 suppl/h28-1128-m170.md
 suppl/h29-0124-m1.md
+suppl/h29-0331-m44.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
