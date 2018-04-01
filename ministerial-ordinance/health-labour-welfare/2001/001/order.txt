@@ -135,9 +135,11 @@ art-114.md
 art-115.md
 art-116.md
 art-117.md
+art-117-2.md
 art-118.md
 art-119.md
 art-120.md
+art-120-2.md
 art-121.md
 art-122.md
 art-123.md
@@ -213,7 +215,8 @@ art-548.md
 art-549.md
 art-550.md
 art-551.md
-art-552-to-560.md
+art-552.md
+art-553-to-560.md
 art-561.md
 art-562.md
 art-563.md
@@ -401,6 +404,7 @@ art-726.md
 art-727.md
 art-727-2.md
 art-727-3.md
+art-727-4.md
 art-728.md
 art-729.md
 art-729-2.md
@@ -414,6 +418,7 @@ art-734.md
 art-734-2.md
 art-734-3.md
 art-734-4.md
+art-734-5.md
 art-735.md
 art-735-2.md
 art-736.md
@@ -740,6 +745,7 @@ suppl/h29-0711-m71.md
 suppl/h29-0929-m104.md
 suppl/h30-0228-m17.md
 suppl/h30-0322-m30.md
+suppl/h30-0330-m43.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
