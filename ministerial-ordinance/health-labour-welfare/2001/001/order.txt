@@ -14,6 +14,7 @@ art-011.md
 art-012.md
 art-013.md
 art-014.md
+art-014-2.md
 art-015.md
 art-016.md
 art-017.md
@@ -746,6 +747,7 @@ suppl/h29-0929-m104.md
 suppl/h30-0228-m17.md
 suppl/h30-0322-m30.md
 suppl/h30-0330-m43.md
+suppl/h30-0731-m98.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
