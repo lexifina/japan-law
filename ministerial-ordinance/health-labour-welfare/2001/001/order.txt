@@ -420,6 +420,7 @@ art-734-2.md
 art-734-3.md
 art-734-4.md
 art-734-5.md
+art-734-6.md
 art-735.md
 art-735-2.md
 art-736.md
@@ -749,6 +750,7 @@ suppl/h30-0322-m30.md
 suppl/h30-0330-m43.md
 suppl/h30-0731-m98.md
 suppl/h30-1001-m121.md
+suppl/h31-0329-m58.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
