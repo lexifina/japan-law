@@ -255,6 +255,7 @@ art-593.md
 art-594.md
 art-595.md
 art-596.md
+art-596-2.md
 art-597.md
 art-598.md
 art-599.md
@@ -263,6 +264,7 @@ art-601.md
 art-602.md
 art-603.md
 art-603-2.md
+art-603-3.md
 art-604.md
 art-605.md
 art-606.md
@@ -279,6 +281,10 @@ art-619.md
 art-620.md
 art-621.md
 art-622.md
+art-622-2.md
+art-622-3.md
+art-622-4.md
+art-622-5.md
 art-623.md
 art-624.md
 art-625.md
@@ -391,6 +397,7 @@ art-711.md
 art-712.md
 art-713.md
 art-714.md
+art-714-2.md
 art-715.md
 art-715-2.md
 art-716.md
@@ -413,6 +420,7 @@ art-730.md
 art-731.md
 art-731-2.md
 art-732.md
+art-732-2.md
 art-733.md
 art-733-2.md
 art-734.md
@@ -421,6 +429,7 @@ art-734-3.md
 art-734-4.md
 art-734-5.md
 art-734-6.md
+art-734-7.md
 art-735.md
 art-735-2.md
 art-736.md
@@ -755,6 +764,7 @@ suppl/h31-0222-m17.md
 suppl/h31-0329-m58.md
 suppl/r1-0709-m24.md
 suppl/r1-1007-m63.md
+suppl/r2-0331-m72.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
