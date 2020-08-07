@@ -71,6 +71,7 @@ art-064.md
 art-064-2.md
 art-065.md
 art-066.md
+art-066-2.md
 art-067.md
 art-068.md
 art-068-2.md
@@ -767,6 +768,7 @@ suppl/r1-1007-m63.md
 suppl/r1-1107-m68.md
 suppl/r1-1227-m86.md
 suppl/r2-0331-m72.md
+suppl/r2-0805-m148.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
