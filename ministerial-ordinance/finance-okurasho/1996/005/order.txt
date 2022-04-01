@@ -366,6 +366,7 @@ art-053-6.md
 art-053-6-2.md
 art-053-7.md
 art-053-8.md
+art-053-8-2.md
 art-053-9.md
 art-053-10.md
 art-053-11.md
@@ -835,6 +836,7 @@ art-227-6.md
 art-227-7.md
 art-227-8.md
 art-227-9.md
+art-227-9-2.md
 art-227-10.md
 art-227-11.md
 art-227-12.md
@@ -1141,6 +1143,7 @@ suppl/r3-0802-m54.md
 suppl/r3-1110-m69.md
 suppl/r4-0225-m10.md
 suppl/r4-0318-m12.md
+suppl/r4-0324-m13.md
 suppl/r4-0324-m14.md
 appdx/tablex-1.md
 appdx/tablex-2.md
