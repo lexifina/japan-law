@@ -126,9 +126,7 @@ art-024-4.md
 art-024-5.md
 art-024-6.md
 art-024-7.md
-art-024-8.md
-art-024-9.md
-art-024-10.md
+art-024-8-to-024-10.md
 art-024-11.md
 art-024-12.md
 art-025.md
@@ -1148,6 +1146,7 @@ suppl/r4-0318-m12.md
 suppl/r4-0324-m13.md
 suppl/r4-0324-m14.md
 suppl/r4-0428-m36.md
+suppl/r4-0704-m46.md
 appdx/tablex-1.md
 appdx/tablex-2.md
 appdx/tablex-3.md
