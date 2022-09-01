@@ -88,6 +88,9 @@ art-020-23.md
 art-020-24.md
 art-020-25.md
 art-020-26.md
+art-020-27.md
+art-020-28.md
+art-020-29.md
 art-021.md
 art-022.md
 art-022-2.md
@@ -97,6 +100,9 @@ art-023-2.md
 art-023-3.md
 art-023-4.md
 art-023-5.md
+art-023-5-2.md
+art-023-5-3.md
+art-023-5-4.md
 art-023-6.md
 art-023-6-2.md
 art-023-7.md
@@ -1147,6 +1153,7 @@ suppl/r4-0324-m13.md
 suppl/r4-0324-m14.md
 suppl/r4-0428-m36.md
 suppl/r4-0704-m46.md
+suppl/r4-0803-m48.md
 appdx/tablex-1.md
 appdx/tablex-2.md
 appdx/tablex-3.md
