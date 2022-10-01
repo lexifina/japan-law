@@ -815,6 +815,7 @@ suppl/r3-0913-m153.md
 suppl/r4-0114-m4.md
 suppl/r4-0131-m20.md
 suppl/r4-0331-m59.md
+suppl/r4-0610-m93.md
 suppl/r4-0624-m97.md
 appdx/table-1.md
 appdx/tablex-1.md
