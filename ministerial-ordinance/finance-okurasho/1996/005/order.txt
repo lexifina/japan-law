@@ -339,9 +339,10 @@ art-052-13-20.md
 art-052-13-21.md
 art-052-13-22.md
 art-052-13-23.md
-art-052-13-23-2.md
-art-052-13-23-3.md
 art-052-13-24.md
+art-052-13-25.md
+art-052-13-26.md
+art-052-13-27.md
 art-052-14.md
 art-052-15.md
 art-052-16.md
@@ -389,7 +390,6 @@ art-054-3-2.md
 art-054-4.md
 art-054-5.md
 art-054-6.md
-art-054-7.md
 art-055.md
 art-055-2.md
 art-056.md
@@ -886,6 +886,8 @@ art-234-21-2.md
 art-234-22.md
 art-234-23.md
 art-234-24.md
+art-234-24-2.md
+art-234-24-3.md
 art-234-25.md
 art-234-26.md
 art-234-26-2.md
@@ -1165,6 +1167,7 @@ suppl/r6-0327-m29.md
 suppl/r6-0517-m57.md
 suppl/r6-1030-m89.md
 suppl/r6-1129-m104.md
+suppl/r7-0207-m8.md
 suppl/r7-0328-m24.md
 appdx/tablex-1.md
 appdx/tablex-2.md
