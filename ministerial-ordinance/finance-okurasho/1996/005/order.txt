@@ -1173,6 +1173,7 @@ suppl/r7-0328-m24.md
 suppl/r7-0523-m49.md
 suppl/r7-0829-m79.md
 suppl/r7-0930-m85.md
+suppl/r7-1215-m101.md
 appdx/tablex-1.md
 appdx/tablex-2.md
 appdx/tablex-3.md
