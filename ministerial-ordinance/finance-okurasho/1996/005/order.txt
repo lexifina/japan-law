@@ -444,7 +444,6 @@ art-084.md
 art-085.md
 art-085-2.md
 art-086.md
-art-086-2.md
 art-087.md
 art-088.md
 art-088-2.md
@@ -1171,6 +1170,7 @@ suppl/r7-0207-m8.md
 suppl/r7-0328-m23.md
 suppl/r7-0328-m24.md
 suppl/r7-0523-m49.md
+suppl/r7-0723-m71.md
 suppl/r7-0829-m79.md
 suppl/r7-0930-m85.md
 suppl/r7-1215-m101.md
@@ -1187,11 +1187,6 @@ appdx/tablex-10.md
 appdx/tablex-11.md
 appdx/tablex-12.md
 appdx/tablex-13.md
-appdx/tablex-14.md
-appdx/tablex-15.md
-appdx/tablex-16.md
-appdx/tablex-17.md
-appdx/tablex-18.md
 appdx/style-1.md
 appdx/style-2.md
 appdx/style-3.md
