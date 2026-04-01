@@ -252,7 +252,8 @@ art-549-2.md
 art-550.md
 art-551.md
 art-552.md
-art-553-to-560.md
+art-553.md
+art-554-to-560.md
 art-561.md
 art-562.md
 art-563.md
@@ -789,6 +790,7 @@ suppl/r7-0707-m75.md
 suppl/r7-0929-m93.md
 suppl/r7-1022-m103.md
 suppl/r7-1205-m119.md
+suppl/r8-0331-m56.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
