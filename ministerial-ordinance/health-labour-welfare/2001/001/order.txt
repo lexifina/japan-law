@@ -431,6 +431,7 @@ art-741.md
 art-741-2.md
 art-741-3.md
 art-741-4.md
+art-741-5.md
 art-742.md
 art-743.md
 art-744.md
@@ -443,6 +444,7 @@ art-745-5-2.md
 art-745-6.md
 art-746.md
 art-746-2.md
+art-746-3.md
 art-747.md
 art-748.md
 art-749.md
@@ -791,6 +793,7 @@ suppl/r7-0929-m93.md
 suppl/r7-1022-m103.md
 suppl/r7-1205-m119.md
 suppl/r8-0331-m56.md
+suppl/r8-0408-m81.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
