@@ -12,6 +12,7 @@ art-007-to-009.md
 art-010.md
 art-011.md
 art-012.md
+art-012-2.md
 art-013.md
 art-014.md
 art-014-2.md
@@ -52,9 +53,10 @@ art-043.md
 art-044.md
 art-045.md
 art-046.md
-art-046-2.md
 art-047.md
 art-048.md
+art-048-2.md
+art-048-3.md
 art-049.md
 art-050.md
 art-051.md
@@ -73,10 +75,10 @@ art-065.md
 art-066.md
 art-066-2.md
 art-067.md
+art-067-2.md
 art-068.md
 art-069.md
 art-069-2.md
-art-069-3.md
 art-070.md
 art-071.md
 art-072.md
@@ -796,6 +798,7 @@ suppl/r7-1205-m119.md
 suppl/r8-0331-m56.md
 suppl/r8-0408-m81.md
 suppl/r8-0723-m115.md
+suppl/r8-0803-m122.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
