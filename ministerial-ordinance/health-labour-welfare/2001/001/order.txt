@@ -800,6 +800,7 @@ suppl/r8-0408-m81.md
 suppl/r8-0723-m115.md
 suppl/r8-0729-m116.md
 suppl/r8-0803-m122.md
+suppl/r8-0930-m144.md
 appdx/table-1.md
 appdx/tablex-1.md
 appdx/tablex-2.md
