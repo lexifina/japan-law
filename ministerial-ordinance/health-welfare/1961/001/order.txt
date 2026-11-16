@@ -1323,6 +1323,7 @@ suppl/r8-0619-m104.md
 suppl/r8-0625-m107.md
 suppl/r8-0824-m133.md
 suppl/r8-0916-m139.md
+suppl/r8-1116-m156.md
 appdx/style-1.md
 appdx/style-2.md
 appdx/style-3.md
