@@ -368,6 +368,7 @@ suppl/r8-0331-m24.md
 suppl/r8-0623-m41.md
 suppl/r8-0828-m47.md
 suppl/r8-0901-m48.md
+suppl/r8-1116-m52.md
 appdx/table-1.md
 appdx/table-2.md
 appdx/table-3.md
