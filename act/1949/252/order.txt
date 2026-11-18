@@ -211,6 +211,7 @@ suppl/r7-43.md
 suppl/r7-70.md
 suppl/r7-90.md
 suppl/r8-28.md
+suppl/r8-80.md
 appdx/table-1.md
 appdx/table-2.md
 appdx/table-3.md
