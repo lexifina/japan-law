@@ -36,6 +36,7 @@ suppl/r4-0803-m34.md
 suppl/r5-0612-m31.md
 suppl/r6-0416-m28.md
 suppl/r6-0422-m32.md
+suppl/r8-1030-m51.md
 appdx/style-1.md
 appdx/style-2.md
 appdx/style-3.md
