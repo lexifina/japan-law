@@ -101,6 +101,25 @@ Each commit's message has the amending law's title and number, the provisions it
 改正, 削除), its stages, and the trailers `Promulgated:`, `In-force:`, `Enforcement-note:` or `Date-note:`, `Stage:`,
 `Affecting:`, `Evidence:`, `Amending-law:` (from 2026-12-10), `Revision:` and `Previous-revision:` (e-Gov's revision IDs), `Source:` and `Consolidated:`.
 
+3. **Laws that have ended (2026-12-10).** e-Gov's revision record (Law API v2, `law_revisions`) marks some laws it
+   holds as expired (`repeal_status` `Expire`, 失効) or as having lost effect (`LossOfEffectiveness`, 効力喪失), with
+   the day (`repeal_date`). `tools/expire.py` appends, for each such law `main` still holds, a commit by the publisher
+   dated noon in Tokyo on that day that deletes the law's folder (`Kind: expiry`, `In-force:` the day,
+   `Repeal-status:`, `Revision:` the e-Gov revision that records it, `Source:`, `Act-path:`). From that day
+   `tools/jiten.py` finds no text of the law; its earlier commits and tags stay. A `Repeal` (廃止) with no day yet is
+   left for its day. Committer dates follow the head's, one second apart, as in the appends. No tags are added.
+
+   | Day | e-Gov ID | Law | Status | Folder | Files | Commit |
+   | --- | --- | --- | --- | --- | ---: | --- |
+   | 2018-04-01 | 428CO0000000216 | 成年後見制度利用促進委員会令 | Expire | `cabinet-order/2016/216/` | 7 | `810f0581e4a` |
+   | 2018-04-01 | 428M60000002041 | 成年後見制度利用促進委員会事務局組織規則 | Expire | `ministerial-ordinance/cabinet-office/2016/041/` | 6 | `233e8571bb9` |
+   | 2024-04-26 | 506M60000008046 | 地方団体に対して交付すべき令和六年度分の震災復興特別交付税の額の算定方法、決定時期及び決定額並びに交付時期及び交付額等の特例に関する省令 | LossOfEffectiveness | `ministerial-ordinance/internal-affairs/2024/046/` | 13 | `32885df6285` |
+   | 2026-04-01 | 504M60000400074 | 二千二十五年日本国際博覧会協賛のための競輪及び小型自動車競走の開催の範囲及び日取りの特例等に関する省令 | Expire | `ministerial-ordinance/economy-trade-industry/2022/074/` | 10 | `083f21de443` |
+   | 2026-04-07 | 508M60000008057 | 令和八年度分の地方特例交付金の交付額の特例に関する省令 | Expire | `ministerial-ordinance/internal-affairs/2026/057/` | 10 | `a6f902d1634` |
+
+   For 506M60000008046 the day e-Gov records is the day the ordinance took effect; its text names no end day. For 508M60000008057 its supplementary provisions (附則第二条) end it on the day the FY2026 initial budget
+   is enacted.
+
 ## Checks of the latest append
 
 1. **Against the official text.** Every revision of every law the append added, the revisions in force of the

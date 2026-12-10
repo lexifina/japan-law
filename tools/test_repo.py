@@ -11,7 +11,8 @@ It asserts that:
 4. every tag resolves to a commit, and every commit has an `In-force:` trailer, and every trailer block parses;
 5. every commit authored by Lexifina is a documentation commit (the last one is one): labelled `Kind: documentation`,
    or changing no law text (README, REPRODUCE, tables, data, tools, visualisations, vulnerabilities, a law's README);
-   every commit by the publisher is a labelled baseline or a labelled correction (Kind: correction);
+   every commit by the publisher is a labelled baseline, a labelled correction (Kind: correction) or a labelled
+   expiry (Kind: expiry) that only deletes the files of its law's folder (Act-path);
 6. every git or tool command in the READMEs' tables (README.md in Japanese, README.en.md in English) runs and prints
    something;
 7. the branch mishiko contains main and holds only changes not yet in force, or changes that have since come into
@@ -177,8 +178,15 @@ class Smoke:
         pub = [r for r in rows if r[1] == PUBLISHER]
         # The publisher's commits are labelled: a baseline (a consolidated first text), or a correction of the history
         # pass (an earlier version found in e-Gov's record before any law's, or the text in force now set back).
-        assert pub and all('Kind: baseline' in r[4] or 'Kind: correction' in r[4] for r in pub), \
-            f'{len(pub)} publisher commits, or one not labelled'
+        assert pub and all('Kind: baseline' in r[4] or 'Kind: correction' in r[4] or 'Kind: expiry' in r[4]
+                           for r in pub), f'{len(pub)} publisher commits, or one not labelled'
+        # An expiry (a law e-Gov records as expired or as having lost effect) only deletes its own folder's files.
+        for r in pub:
+            if 'Kind: expiry' in r[4]:
+                folder = re.search(r'^Act-path: (.+)$', r[4], re.M).group(1).strip()
+                ch = self.git('diff-tree', '-r', '--name-status', '--no-commit-id', r[0]).splitlines()
+                assert ch and all(c.split('\t')[0] == 'D' and c.split('\t')[1].startswith(folder + '/')
+                                  for c in ch), f'expiry {r[0][:11]} changes more than {folder}'
         laws = [r for r in rows if r[1] != 'Lexifina']
         authors = {r[1] for r in laws}
 
