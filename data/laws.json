@@ -57369,7 +57369,11 @@
 "in_force_versions": 1,
 "future_versions": 0,
 "last_in_force": "2016-05-13",
-"files": 6
+"files": 6,
+"ended": {
+"day": "2018-04-01",
+"status": "Expire"
+}
 },
 {
 "law_id": "428CO0000000218",
@@ -110065,7 +110069,11 @@
 "in_force_versions": 1,
 "future_versions": 0,
 "last_in_force": "2016-05-13",
-"files": 5
+"files": 5,
+"ended": {
+"day": "2018-04-01",
+"status": "Expire"
+}
 },
 {
 "law_id": "428M60000008005",
@@ -115693,7 +115701,11 @@
 "in_force_versions": 1,
 "future_versions": 0,
 "last_in_force": "2022-09-22",
-"files": 9
+"files": 9,
+"ended": {
+"day": "2026-04-01",
+"status": "Expire"
+}
 },
 {
 "law_id": "504M60000400091",
@@ -117163,7 +117175,11 @@
 "in_force_versions": 1,
 "future_versions": 0,
 "last_in_force": "2024-04-26",
-"files": 12
+"files": 12,
+"ended": {
+"day": "2024-04-26",
+"status": "LossOfEffectiveness"
+}
 },
 {
 "law_id": "506M60000008049",
@@ -119165,7 +119181,11 @@
 "in_force_versions": 1,
 "future_versions": 0,
 "last_in_force": "2026-04-01",
-"files": 9
+"files": 9,
+"ended": {
+"day": "2026-04-07",
+"status": "Expire"
+}
 },
 {
 "law_id": "508M60000008066",

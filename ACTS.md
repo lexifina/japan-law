@@ -1,6 +1,6 @@
 # Every law in this repository
 
-9004 laws. Each lives in a folder named by its kind, the Western year of its law number and its number, `<kind>/<year>/<number>/` (ministerial ordinances and rules under their issuer, `<kind>/<issuer>/<year>/<number>/`); its README.md lists its articles and versions. [data/paths.json](data/paths.json) maps every e-Gov law ID (and the old short names) to its folder.
+9004 laws; 5 of them have since ended and their folders are gone from the tip (`git log -- <folder>` shows their history). Each lives in a folder named by its kind, the Western year of its law number and its number, `<kind>/<year>/<number>/` (ministerial ordinances and rules under their issuer, `<kind>/<issuer>/<year>/<number>/`); its README.md lists its articles and versions. [data/paths.json](data/paths.json) maps every e-Gov law ID (and the old short names) to its folder.
 
 ## The Constitution and the codes, by name
 
@@ -4114,7 +4114,7 @@
 | 年金生活者支援給付金の支給に関する法律の一部の施行に伴う経過措置に関する政令 | 平成二十八年政令第二百十一号 | [`cabinet-order/2016/211/`](cabinet-order/2016/211/) | 2 | 2018-10-17 |
 | 平成二十八年熊本地震による災害についての特定非常災害及びこれに対し適用すべき措置の指定に関する政令 | 平成二十八年政令第二百十三号 | [`cabinet-order/2016/213/`](cabinet-order/2016/213/) | 3 | 2022-05-31 |
 | 成年後見制度利用促進会議令 | 平成二十八年政令第二百十五号 | [`cabinet-order/2016/215/`](cabinet-order/2016/215/) | 1 | 2016-05-13 |
-| 成年後見制度利用促進委員会令 | 平成二十八年政令第二百十六号 | [`cabinet-order/2016/216/`](cabinet-order/2016/216/) | 1 | 2016-05-13 |
+| 成年後見制度利用促進委員会令 | 平成二十八年政令第二百十六号 | `cabinet-order/2016/216/` (ended 2018-04-01, Expire) | 1 | 2016-05-13 |
 | 平成二十八年熊本地震による災害についての非常災害の指定に関する政令 | 平成二十八年政令第二百十八号 | [`cabinet-order/2016/218/`](cabinet-order/2016/218/) | 2 | 2025-06-04 |
 | 重要施設の周辺地域の上空における小型無人機等の飛行の禁止に関する法律施行令 | 平成二十八年政令第二百二十四号 | [`cabinet-order/2016/224/`](cabinet-order/2016/224/) | 12 | 2026-11-02 |
 | 特定Ｂ型肝炎ウイルス感染者給付金等の支給に関する特別措置法の一部を改正する法律の施行に伴う経過措置に関する政令 | 平成二十八年政令第二百六十二号 | [`cabinet-order/2016/262/`](cabinet-order/2016/262/) | 1 | 2016-08-01 |
@@ -4934,7 +4934,7 @@
 | 障害を理由とする差別の解消の推進に関する法律施行規則 | 平成二十八年内閣府令第二号 | [`ministerial-ordinance/cabinet-office/2016/002/`](ministerial-ordinance/cabinet-office/2016/002/) | 1 | 2016-04-01 |
 | 不当景品類及び不当表示防止法施行規則 | 平成二十八年内閣府令第六号 | [`ministerial-ordinance/cabinet-office/2016/006/`](ministerial-ordinance/cabinet-office/2016/006/) | 7 | 2026-07-01 |
 | 迎賓館の施設に係る参観料の徴収に関する内閣府令 | 平成二十八年内閣府令第三十八号 | [`ministerial-ordinance/cabinet-office/2016/038/`](ministerial-ordinance/cabinet-office/2016/038/) | 2 | 2021-09-29 |
-| 成年後見制度利用促進委員会事務局組織規則 | 平成二十八年内閣府令第四十一号 | [`ministerial-ordinance/cabinet-office/2016/041/`](ministerial-ordinance/cabinet-office/2016/041/) | 1 | 2016-05-13 |
+| 成年後見制度利用促進委員会事務局組織規則 | 平成二十八年内閣府令第四十一号 | `ministerial-ordinance/cabinet-office/2016/041/` (ended 2018-04-01, Expire) | 1 | 2016-05-13 |
 | 暗号資産交換業者に関する内閣府令 | 平成二十九年内閣府令第七号 | [`ministerial-ordinance/cabinet-office/2017/007/`](ministerial-ordinance/cabinet-office/2017/007/) | 16 | 2026-06-01 |
 | 衛星リモートセンシング記録の適正な取扱いの確保に関する法律施行規則 | 平成二十九年内閣府令第四十一号 | [`ministerial-ordinance/cabinet-office/2017/041/`](ministerial-ordinance/cabinet-office/2017/041/) | 1 | 2025-05-30 |
 | 人工衛星等の打上げ及び人工衛星の管理に関する法律施行規則 | 平成二十九年内閣府令第五十号 | [`ministerial-ordinance/cabinet-office/2017/050/`](ministerial-ordinance/cabinet-office/2017/050/) | 1 | 2021-12-23 |
@@ -5387,7 +5387,7 @@
 | 環境影響評価法施行令の一部を改正する政令の施行に伴う経過措置に関する省令 | 令和三年経済産業省令第七十八号 | [`ministerial-ordinance/economy-trade-industry/2021/078/`](ministerial-ordinance/economy-trade-industry/2021/078/) | 1 | 2021-10-31 |
 | 輸出貿易管理令別表第二の三の規定に基づき貨物を定める省令 | 令和四年経済産業省令第十五号 | [`ministerial-ordinance/economy-trade-industry/2022/015/`](ministerial-ordinance/economy-trade-industry/2022/015/) | 11 | 2026-10-16 |
 | 一般送配電事業者による託送供給等に係る収入の見通しに関する省令 | 令和四年経済産業省令第六十一号 | [`ministerial-ordinance/economy-trade-industry/2022/061/`](ministerial-ordinance/economy-trade-industry/2022/061/) | 7 | 2026-05-29 |
-| 二千二十五年日本国際博覧会協賛のための競輪及び小型自動車競走の開催の範囲及び日取りの特例等に関する省令 | 令和四年経済産業省令第七十四号 | [`ministerial-ordinance/economy-trade-industry/2022/074/`](ministerial-ordinance/economy-trade-industry/2022/074/) | 1 | 2022-09-22 |
+| 二千二十五年日本国際博覧会協賛のための競輪及び小型自動車競走の開催の範囲及び日取りの特例等に関する省令 | 令和四年経済産業省令第七十四号 | `ministerial-ordinance/economy-trade-industry/2022/074/` (ended 2026-04-01, Expire) | 1 | 2022-09-22 |
 | 溶融亜鉛めっき鉄線に対して課する不当廉売関税に関する政令第一条第一項第一号に規定する電気めっきによる工程を経て製造した亜鉛めっき鉄線である旨の証明書の発給に関する省令 | 令和四年経済産業省令第九十一号 | [`ministerial-ordinance/economy-trade-industry/2022/091/`](ministerial-ordinance/economy-trade-industry/2022/091/) | 1 | 2022-12-08 |
 | 高圧ガス保安法等の一部を改正する法律の一部の施行に伴う経過措置に関する省令 | 令和四年経済産業省令第九十七号 | [`ministerial-ordinance/economy-trade-industry/2022/097/`](ministerial-ordinance/economy-trade-industry/2022/097/) | 1 | 2023-03-20 |
 | 経済産業省関係経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律に基づく供給確保計画の認定等に関する省令 | 令和五年経済産業省令第三号 | [`ministerial-ordinance/economy-trade-industry/2023/003/`](ministerial-ordinance/economy-trade-industry/2023/003/) | 4 | 2026-09-18 |
@@ -6794,7 +6794,7 @@
 | 特定アクセス行為等実施計画及び識別符号の基準に関する省令 | 令和六年総務省令第十一号 | [`ministerial-ordinance/internal-affairs/2024/011/`](ministerial-ordinance/internal-affairs/2024/011/) | 1 | 2024-04-01 |
 | 新型インフルエンザ等対策特別措置法第七十条の二第一項に規定する総務省令で定める措置を定める省令 | 令和六年総務省令第十六号 | [`ministerial-ordinance/internal-affairs/2024/016/`](ministerial-ordinance/internal-affairs/2024/016/) | 1 | 2024-04-01 |
 | 令和六年度における四月交付分の地方特例交付金の額の特例に関する省令 | 令和六年総務省令第三十六号 | [`ministerial-ordinance/internal-affairs/2024/036/`](ministerial-ordinance/internal-affairs/2024/036/) | 1 | 2024-04-01 |
-| 地方団体に対して交付すべき令和六年度分の震災復興特別交付税の額の算定方法、決定時期及び決定額並びに交付時期及び交付額等の特例に関する省令 | 令和六年総務省令第四十六号 | [`ministerial-ordinance/internal-affairs/2024/046/`](ministerial-ordinance/internal-affairs/2024/046/) | 1 | 2024-04-26 |
+| 地方団体に対して交付すべき令和六年度分の震災復興特別交付税の額の算定方法、決定時期及び決定額並びに交付時期及び交付額等の特例に関する省令 | 令和六年総務省令第四十六号 | `ministerial-ordinance/internal-affairs/2024/046/` (ended 2024-04-26, LossOfEffectiveness) | 1 | 2024-04-26 |
 | 住民基本台帳法第三十条の十五の二に規定する準法定事務及び準法定事務処理者に関する省令 | 令和六年総務省令第四十九号 | [`ministerial-ordinance/internal-affairs/2024/049/`](ministerial-ordinance/internal-affairs/2024/049/) | 4 | 2026-06-26 |
 | サービス産業動態統計調査規則 | 令和六年総務省令第五十六号 | [`ministerial-ordinance/internal-affairs/2024/056/`](ministerial-ordinance/internal-affairs/2024/056/) | 1 | 2024-05-31 |
 | 地方団体に対して交付すべき令和六年度分の特別交付税の額の決定時期及び決定額並びに交付時期及び交付額の特例に関する省令 | 令和六年総務省令第六十五号 | [`ministerial-ordinance/internal-affairs/2024/065/`](ministerial-ordinance/internal-affairs/2024/065/) | 1 | 2024-06-24 |
@@ -6813,7 +6813,7 @@
 | 地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第五条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令 | 令和八年総務省令第三十四号 | [`ministerial-ordinance/internal-affairs/2026/034/`](ministerial-ordinance/internal-affairs/2026/034/) | 1 | 2026-04-01 |
 | 地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第六条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令 | 令和八年総務省令第五十一号 | [`ministerial-ordinance/internal-affairs/2026/051/`](ministerial-ordinance/internal-affairs/2026/051/) | 2 | 2026-08-31 |
 | 令和八年度分の地方交付税の交付額の特例に関する省令 | 令和八年総務省令第五十六号 | [`ministerial-ordinance/internal-affairs/2026/056/`](ministerial-ordinance/internal-affairs/2026/056/) | 1 | 2026-04-01 |
-| 令和八年度分の地方特例交付金の交付額の特例に関する省令 | 令和八年総務省令第五十七号 | [`ministerial-ordinance/internal-affairs/2026/057/`](ministerial-ordinance/internal-affairs/2026/057/) | 1 | 2026-04-01 |
+| 令和八年度分の地方特例交付金の交付額の特例に関する省令 | 令和八年総務省令第五十七号 | `ministerial-ordinance/internal-affairs/2026/057/` (ended 2026-04-07, Expire) | 1 | 2026-04-01 |
 | 地方団体に対して交付すべき令和八年度分の震災復興特別交付税の額の算定方法、決定時期及び決定額並びに交付時期及び交付額等の特例に関する省令 | 令和八年総務省令第六十六号 | [`ministerial-ordinance/internal-affairs/2026/066/`](ministerial-ordinance/internal-affairs/2026/066/) | 1 | 2026-04-27 |
 | 日本電信電話株式会社等に関する法律第二条第五項の区域を定める省令 | 令和八年総務省令第七十三号 | [`ministerial-ordinance/internal-affairs/2026/073/`](ministerial-ordinance/internal-affairs/2026/073/) | 1 | 2026-05-27 |
 | 日本電信電話株式会社等に関する法律第二条第六項第一号及び第二号の区域を定める省令 | 令和八年総務省令第七十四号 | [`ministerial-ordinance/internal-affairs/2026/074/`](ministerial-ordinance/internal-affairs/2026/074/) | 1 | 2026-05-27 |
