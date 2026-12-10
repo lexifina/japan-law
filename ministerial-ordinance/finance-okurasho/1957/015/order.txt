@@ -135,7 +135,6 @@ art-018-15-10.md
 art-018-15-11.md
 art-018-16.md
 art-018-17.md
-art-018-17-2.md
 art-018-18.md
 art-018-19.md
 art-018-19-2.md
@@ -160,7 +159,6 @@ art-018-26.md
 art-019.md
 art-019-2.md
 art-019-3.md
-art-019-3-2.md
 art-019-4.md
 art-019-5.md
 art-019-6.md
@@ -361,6 +359,7 @@ art-036-2.md
 art-037.md
 art-037-2.md
 art-037-3.md
+art-037-3-2.md
 art-037-4.md
 art-037-4-2.md
 art-037-4-3.md
@@ -839,8 +838,8 @@ appdx/style-25.md
 appdx/style-26.md
 appdx/style-27.md
 appdx/style-28.md
-appdx/style-29.md
 appdx/table-10.md
+appdx/style-29.md
 appdx/style-30.md
 appdx/style-31.md
 appdx/style-32.md
@@ -855,4 +854,3 @@ appdx/style-40.md
 appdx/style-41.md
 appdx/style-42.md
 appdx/style-43.md
-appdx/style-44.md

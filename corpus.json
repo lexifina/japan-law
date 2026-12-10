@@ -1,6 +1,6 @@
 {
   "corpus": "jp/national/acts",
-  "name": "Japanese law: 8982 laws and regulations in force from e-Gov 法令検索 (4094 Ministerial Ordinances (府省令), 2311 Cabinet Orders (政令), 2101 Acts (法律), 409 Rules (規則), 66 Imperial Ordinances (勅令), 1 the Constitution (憲法)), each with the revisions e-Gov holds",
+  "name": "Japanese law: 9004 laws and regulations in force from e-Gov 法令検索 (4109 Ministerial Ordinances (府省令), 2315 Cabinet Orders (政令), 2103 Acts (法律), 410 Rules (規則), 66 Imperial Ordinances (勅令), 1 the Constitution (憲法)), each with the revisions e-Gov holds",
   "acts": [
     "昭和二十一年憲法",
     "平成十五年法律第五十七号",
@@ -8983,10 +8983,32 @@
     "令和八年国家公安委員会規則第八号",
     "令和八年国家公安委員会規則第十九号",
     "令和八年カジノ管理委員会規則第一号",
-    "令和八年人事院規則一〇―一七"
+    "令和八年人事院規則一〇―一七",
+    "平成八年大蔵省令第五号",
+    "平成十三年厚生労働省令第一号",
+    "令和八年法律第八十三号",
+    "令和八年法律第九十二号",
+    "令和八年政令第三百三十五号",
+    "令和八年政令第三百四十二号",
+    "令和八年政令第三百五十一号",
+    "令和八年政令第三百五十六号",
+    "令和八年内閣府令第五十六号",
+    "令和八年内閣府令第九十二号",
+    "令和八年経済産業省令第八十号",
+    "令和八年経済産業省令第八十五号",
+    "令和八年厚生労働省・経済産業省令第二号",
+    "令和八年農林水産省・経済産業省・国土交通省令第三号",
+    "令和八年厚生労働省・経済産業省・環境省令第六号",
+    "令和八年防衛省令第二十七号",
+    "令和八年防災庁令第一号",
+    "令和八年防災庁令第二号",
+    "令和八年防災庁令第三号",
+    "令和八年防災庁令第四号",
+    "令和八年防災庁令第五号",
+    "令和八年人事院規則九―一五四"
   ],
   "history_from": "1872-11-09",
-  "built": "2026-11-06",
+  "built": "2026-12-10",
   "dates": {
     "commit": "in-force",
     "other_trailers": [
@@ -9006,15 +9028,18 @@
   },
   "tool": "tools/jiten.py",
   "in_force_trailer": "In-force",
-  "record_to": "2026-11-02",
+  "record_to": "2026-12-09",
   "citation": {
-    "file": "([a-z-]+)/art-0*([0-9]+(?:-[0-9]+)*)\\.md",
-    "cites": "第{n}(?![のノ][一二三四五六七八九十])",
-    "n_format": "kanji-article: {n} is the article number in kanji with 条 and any branch numbers, as the text writes it: 16 -> 十六条, 16-2 -> 十六条の二, 100 -> 百条, 123 -> 百二十三条"
+    "file": "([0-9A-Za-z-]+)/art-0*([0-9]+(?:-[0-9]+)*)\\.md",
+    "cites": "第{n}",
+    "numerals": "ja",
+    "not_followed_by": "[のノ][一二三四五六七八九十]",
+    "not_preceded_by": "[法令則）]",
+    "n_format": "kanji-article: {n} is the article number in kanji with 条 and any branch numbers, as the text writes it: 16 -> 十六条, 16-2 -> 十六条の二, 100 -> 百条, 123 -> 百二十三条; not_followed_by keeps 第十六条の二 from counting as a citation of art. 16, and not_preceded_by one naming another law (民法第九十条, 同法第三条, …号）第三条) or the supplementary provisions (附則第二条)"
   },
   "label": "Japan",
   "language": "ja",
-  "checked_on": "2026-11-06",
+  "checked_on": "2026-12-10",
   "history": "in-force",
-  "record_note": "Checked against the official source (e-Gov 法令検索, Digital Agency) on 2026-11-06. e-Gov keeps revisions of most laws from 2017 or later; the first revision of a law amended before then is a labelled baseline by the publisher, not a law. data/laws.json maps each folder to its law."
+  "record_note": "Checked against the official source (e-Gov 法令検索, Digital Agency) on 2026-12-10. e-Gov keeps revisions of most laws from 2017 or later; the first revision of a law amended before then is a labelled baseline by the publisher, not a law. data/laws.json maps each folder to its law."
 }

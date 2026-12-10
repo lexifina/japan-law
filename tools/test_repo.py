@@ -9,11 +9,14 @@ It asserts that:
 2. tools/jiten.py gives the text before and after a known amendment, and each equals the file at that day's tag;
 3. `git log --follow` on a file lists its amending laws in the order they took effect;
 4. every tag resolves to a commit, and every commit has an `In-force:` trailer, and every trailer block parses;
-5. every commit authored by Lexifina is a documentation commit (the last one is one), and every commit by the
-   publisher is a labelled baseline or a labelled correction (Kind: correction);
-6. every git or tool command in the README's table runs and prints something;
+5. every commit authored by Lexifina is a documentation commit (the last one is one): labelled `Kind: documentation`,
+   or changing no law text (README, REPRODUCE, tables, data, tools, visualisations, vulnerabilities, a law's README);
+   every commit by the publisher is a labelled baseline or a labelled correction (Kind: correction);
+6. every git or tool command in the READMEs' tables (README.md in Japanese, README.en.md in English) runs and prints
+   something;
 7. the branch mishiko contains main and holds only changes not yet in force, or changes that have since come into
-   force and are on main too (same e-Gov revision).
+   force and are on main too (same e-Gov revision, or, where e-Gov has since fixed the day of a change it had
+   scheduled and so given it a new revision ID, the same amending law's change to the same law).
 With --record the result is written to verification.json next to this script (for REPRODUCE.md).
 """
 import argparse
@@ -46,11 +49,20 @@ def here(repo, path: str) -> str:
     return json.loads(out.stdout).get('paths', {}).get(head, head) + '/' + rest
 
 
+DOC_PATHS = re.compile(r'(README(\.en)?\.md|REPRODUCE\.md|ACTS\.md|laws\.csv|corpus\.json|LICENSE|\.gitignore|'
+                       r'(data|tools|visualisations|vulnerabilities)/.*|.*/README(\.en)?\.md)$')
+
+
 class Smoke:
     def __init__(self, repo: Path, since: str = ''):
         self.repo = repo
         self.since = since
         self.results: list[tuple[str, bool, str]] = []
+
+    def docs_only(self, sha: str) -> bool:
+        """A commit by Lexifina that changes no law text (made by hand, with or without the Kind trailer)."""
+        paths = self.git('diff-tree', '--no-commit-id', '-r', '--name-only', '-m', sha).split('\n')
+        return all(DOC_PATHS.fullmatch(p) for p in paths if p)
 
     def git(self, *args: str) -> str:
         out = subprocess.run(['git', *args], cwd=self.repo, capture_output=True, text=True, encoding='utf-8')
@@ -109,6 +121,7 @@ class Smoke:
         for path in ('kojin-joho/art-002.md', 'kojin-joho/art-027.md', 'kojin-joho/appdx/table-1.md'):
             out = self.git('log', '--follow', '--format=%an%x09%(trailers:key=In-force,valueonly,separator=)', 'main', '--', here(self.repo, path))
             rows = [l.split('\t') for l in out.splitlines() if l]
+            rows = [r for r in rows if r[0] != 'Lexifina']      # documentation (the layout move renames files)
             assert len(rows) >= 2, f'{path}: {len(rows)} commits'
             days = [d.strip() for _, d in rows]
             assert days == sorted(days, reverse=True), f'{path}: not in date order {days}'
@@ -123,11 +136,13 @@ class Smoke:
         assert tags, 'no tags'
         for t in tags:
             self.git('rev-parse', '--verify', '-q', f'{t}^{{commit}}')
-        rows = self.git('log', '--format=%H%x09%an%x09%(trailers:key=In-force,valueonly,separator=)', 'main', 'mishiko',
-                        '--no-merges').splitlines()
+        rows = self.git('log', '--format=%H%x09%an%x09%(trailers:key=In-force,valueonly,separator=)%x09'
+                        '%(trailers:key=Kind,valueonly,separator=)', 'main', 'mishiko', '--no-merges').splitlines()
         # Trailer blocks are parsed one commit at a time; with --since, only the commits added after that one.
         recent = set(self.git('rev-list', '--no-merges', 'main', 'mishiko', f'^{self.since}').split()) if self.since else None
-        bad = [r for r in rows if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', r.split('\t')[2].strip())]
+        bad = [r for r in rows if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', r.split('\t')[2].strip())
+               and not (r.split('\t')[1] == 'Lexifina' and (r.split('\t')[3].strip() == 'documentation'
+                                                             or self.docs_only(r.split('\t')[0])))]
         assert not bad, f'{len(bad)} commits without a well-formed In-force, e.g. {bad[:2]}'
         # git's own trailer parser (%(trailers:only)) must give back the whole last paragraph of each message: one
         # `git log` for all of them, rather than one `git interpret-trailers` per commit.
@@ -156,7 +171,8 @@ class Smoke:
         rows = [r.strip('\n').split('\t', 4) for r in rows if r.strip()]
         by_lex = [r for r in rows if r[1] == 'Lexifina']
         assert by_lex and by_lex[0] == rows[0], 'the last commit is not the documentation commit'
-        assert all('Kind: documentation' in r[4] for r in by_lex), 'a commit by Lexifina that is not documentation'
+        assert all('Kind: documentation' in r[4] or self.docs_only(r[0]) for r in by_lex), \
+            'a commit by Lexifina that is not documentation'
         assert all(r[3] == 'Lexifina' for r in rows), 'a committer other than Lexifina'
         pub = [r for r in rows if r[1] == PUBLISHER]
         # The publisher's commits are labelled: a baseline (a consolidated first text), or a correction of the history
@@ -172,7 +188,10 @@ class Smoke:
             m = LAW_ANY.match(name)
             law_id = email.split('@')[0]
             return bool(m) and law_id[-6:].isdigit() and int(m.group(1)) == int(law_id[-6:])
-        bad = sorted({r[1] for r in laws if not (LAW.match(r[1]) or r[1] == PUBLISHER or named(r[1], r[2]))})
+        # a commit of text from outside e-Gov, labelled with its kind (Kind: constitution: the Constitution's 上諭, from
+        # the National Diet Library) is credited to that text, at an address that cannot exist
+        bad = sorted({r[1] for r in laws if not (LAW.match(r[1]) or r[1] == PUBLISHER or named(r[1], r[2])
+                                                 or 'Kind: constitution' in r[4])})
         assert not bad, f'unexpected authors {bad[:5]}'
         assert all(r[2].endswith('.invalid') for r in laws), 'an author address that is not .invalid'
         return (f'{len(by_lex)} documentation commits by Lexifina, the last one on top; {len(pub)} labelled baselines; '
@@ -180,10 +199,20 @@ class Smoke:
 
     # 6
     def readme(self):
-        text = (self.repo / 'README.md').read_text(encoding='utf-8')
-        table = text[text.index('## The questions'):text.index('## The dates')]
-        cmds = [c for c in re.findall(r'`([^`]+)`', table) if c.startswith(('git ', 'python '))]
-        assert len(cmds) >= 10, f'only {len(cmds)} commands found'
+        cmds = []
+        for name, head in (('README.md', '## git コマンドで答える問い'), ('README.md', '## Questions as git commands'),
+                           ('README.en.md', '## Questions as git commands')):
+            p = self.repo / name
+            text = p.read_text(encoding='utf-8') if p.exists() else ''
+            if head not in text:
+                continue
+            start = text.index(head)
+            end = text.find('\n## ', start + 1)
+            table = '\n'.join(l for l in text[start:end if end > 0 else len(text)].splitlines() if l.startswith('|'))
+            cmds += [c for c in re.findall(r'`([^`]+)`', table) if c.startswith(('git ', 'python ')) and '<' not in c]
+        assert cmds, 'no README has a table of git commands'
+        cmds = list(dict.fromkeys(cmds))
+        assert len(cmds) >= 3, f'only {len(cmds)} commands found'
         for c in cmds:
             args = shlex.split(c)
             if args[0] == 'python':
@@ -202,13 +231,17 @@ class Smoke:
         fmt = '--format=%(trailers:key=In-force,valueonly,separator=)%x09%(trailers:key=Revision,valueonly,separator=)'
         rows = [l.split('\t') for l in self.git('log', '--no-merges', fmt, 'main..mishiko').splitlines() if l]
         on_main = {l.split('\t')[1] for l in self.git('log', fmt, 'main').splitlines() if '\t' in l}
+        pairs = {(r.split('_')[0], r.split('_')[-1]) for r in on_main if r.count('_') == 2}
         matured = [r for r in rows if r[0] <= built]
-        assert rows and all(r[1] in on_main for r in matured), \
-            f'mishiko holds changes in force by {built} that main lacks: {[r for r in matured if r[1] not in on_main]}'
+        redated = [r for r in matured if r[1] not in on_main and (r[1].split('_')[0], r[1].split('_')[-1]) in pairs]
+        assert rows and all(r[1] in on_main or r in redated for r in matured), \
+            f'mishiko holds changes in force by {built} that main lacks: ' \
+            f'{[r for r in matured if r[1] not in on_main and r not in redated]}'
         main_days = self.git('log', '--format=%(trailers:key=In-force,valueonly,separator=)', 'main').split()
         assert all(d <= built for d in main_days), 'main holds a change not yet in force'
         return (f'{len(rows) - len(matured)} commits not yet in force, all after {built}; {len(matured)} since in force, '
-                'and on main too; main has none after that day')
+                f'and on main too ({len(redated)} of them under the new revision ID e-Gov gave a change when it fixed '
+                'its day); main has none after that day')
 
 
 def main():

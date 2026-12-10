@@ -2,9 +2,9 @@
 
 平成十五年総務省令第二十七号 · <https://laws.e-gov.go.jp/law/415M60000008027>
 
-e-Gov の改正履歴 11 件（2016-04-01 施行から）。2026-11-06 現在の本文は 2024-06-13 施行の改正履歴。
+e-Gov の改正履歴 12 件（2016-04-01 施行から）。2026-12-10 現在の本文は 2026-12-01 施行の改正履歴。
 
-11 revisions in e-Gov, from 2016-04-01; the text in force on 2026-11-06 is the revision of 2024-06-13.
+12 revisions in e-Gov, from 2016-04-01; the text in force on 2026-12-10 is the revision of 2026-12-01.
 
 | 規定 | ファイル | 改正回数 | 最終改正 |
 | --- | --- | ---: | --- |
@@ -32,8 +32,8 @@ e-Gov の改正履歴 11 件（2016-04-01 施行から）。2026-11-06 現在の
 | 第十九条 | [art-019.md](art-019.md) | 0 |  |
 | 第二十条 | [art-020.md](art-020.md) | 0 |  |
 | 第二十一条 | [art-021.md](art-021.md) | 0 |  |
-| 第二十二条 | [art-022.md](art-022.md) | 0 |  |
-| 第二十三条 | [art-023.md](art-023.md) | 2 | 2024-06-13 |
+| 第二十二条 | [art-022.md](art-022.md) | 1 | 2026-12-01 |
+| 第二十三条 | [art-023.md](art-023.md) | 3 | 2026-12-01 |
 | 第二十四条 | [art-024.md](art-024.md) | 0 |  |
 | 第二十五条 | [art-025.md](art-025.md) | 0 |  |
 | 第二十六条 | [art-026.md](art-026.md) | 1 | 2024-04-01 |
@@ -79,6 +79,7 @@ e-Gov の改正履歴 11 件（2016-04-01 施行から）。2026-11-06 現在の
 | 附則（令和三年七月一三日総務省令第六八号） | [suppl/r3-0713-m68.md](suppl/r3-0713-m68.md) | 1 | 2021-07-13 |
 | 附則（令和五年一二月二七日総務省令第一〇二号） | [suppl/r5-1227-m102.md](suppl/r5-1227-m102.md) | 1 | 2024-04-01 |
 | 附則（令和六年六月一三日総務省令第六四号） | [suppl/r6-0613-m64.md](suppl/r6-0613-m64.md) | 1 | 2024-06-13 |
+| 附則（令和八年一〇月三〇日総務省令第一二四号） | [suppl/r8-1030-m124.md](suppl/r8-1030-m124.md) | 1 | 2026-12-01 |
 | 別表 | [appdx/table.md](appdx/table.md) | 2 | 2020-04-01 |
 | 様式第１ | [appdx/style-1.md](appdx/style-1.md) | 0 |  |
 | 様式第２ | [appdx/style-2.md](appdx/style-2.md) | 0 |  |
@@ -92,13 +93,14 @@ e-Gov の改正履歴 11 件（2016-04-01 施行から）。2026-11-06 現在の
 | 様式第１０ | [appdx/style-10.md](appdx/style-10.md) | 0 |  |
 | 様式第１１ | [appdx/style-11.md](appdx/style-11.md) | 0 |  |
 | 様式第１２ | [appdx/style-12.md](appdx/style-12.md) | 0 |  |
-| 様式第１３ | [appdx/style-13.md](appdx/style-13.md) | 0 |  |
-| 様式第１４ | [appdx/style-14.md](appdx/style-14.md) | 0 |  |
-| 様式第１５ | [appdx/style-15.md](appdx/style-15.md) | 0 |  |
-| 様式第１６ | [appdx/style-16.md](appdx/style-16.md) | 0 |  |
-| 様式第１７ | [appdx/style-17.md](appdx/style-17.md) | 0 |  |
-| 様式第１８ | [appdx/style-18.md](appdx/style-18.md) | 0 |  |
-| 様式第１９ | [appdx/style-19.md](appdx/style-19.md) | 0 |  |
-| 様式第２０ | [appdx/style-20.md](appdx/style-20.md) | 0 |  |
-| 様式第２１ | [appdx/style-21.md](appdx/style-21.md) | 0 |  |
-| 様式第２２ | [appdx/style-22.md](appdx/style-22.md) | 0 |  |
+| 様式第１２の２ | [appdx/style-13.md](appdx/style-13.md) | 1 | 2026-12-01 |
+| 様式第１３ | [appdx/style-14.md](appdx/style-14.md) | 1 | 2026-12-01 |
+| 様式第１４ | [appdx/style-15.md](appdx/style-15.md) | 1 | 2026-12-01 |
+| 様式第１５ | [appdx/style-16.md](appdx/style-16.md) | 1 | 2026-12-01 |
+| 様式第１６ | [appdx/style-17.md](appdx/style-17.md) | 1 | 2026-12-01 |
+| 様式第１７ | [appdx/style-18.md](appdx/style-18.md) | 1 | 2026-12-01 |
+| 様式第１８ | [appdx/style-19.md](appdx/style-19.md) | 1 | 2026-12-01 |
+| 様式第１９ | [appdx/style-20.md](appdx/style-20.md) | 1 | 2026-12-01 |
+| 様式第２０ | [appdx/style-21.md](appdx/style-21.md) | 1 | 2026-12-01 |
+| 様式第２１ | [appdx/style-22.md](appdx/style-22.md) | 1 | 2026-12-01 |
+| 様式第２２ | [appdx/style-23.md](appdx/style-23.md) | 1 | 2026-12-01 |

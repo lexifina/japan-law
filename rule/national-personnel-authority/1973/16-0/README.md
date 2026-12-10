@@ -2,9 +2,9 @@
 
 昭和四十八年人事院規則一六―〇 · <https://laws.e-gov.go.jp/law/348RJNJ16000000>
 
-e-Gov の改正履歴 24 件（2016-04-01 施行から）。2026-11-06 現在の本文は 2026-10-01 施行の改正履歴。
+e-Gov の改正履歴 25 件（2016-04-01 施行から）。2026-12-10 現在の本文は 2026-11-02 施行の改正履歴。
 
-24 revisions in e-Gov, from 2016-04-01; the text in force on 2026-11-06 is the revision of 2026-10-01.
+25 revisions in e-Gov, from 2016-04-01; the text in force on 2026-12-10 is the revision of 2026-11-02.
 
 | 規定 | ファイル | 改正回数 | 最終改正 |
 | --- | --- | ---: | --- |
@@ -182,8 +182,9 @@ e-Gov の改正履歴 24 件（2016-04-01 施行から）。2026-11-06 現在の
 | 附則（令和八年三月三一日人事院規則一六―〇―八〇） | [suppl/r8-0331-r0.md](suppl/r8-0331-r0.md) | 1 | 2026-04-01 |
 | 附則（令和八年四月一日人事院規則一六―〇―八一） | [suppl/r8-0401-r0.md](suppl/r8-0401-r0.md) | 1 | 2026-04-01 |
 | 附則（令和八年一〇月一日人事院規則一六―〇―八二） | [suppl/r8-1001-r0.md](suppl/r8-1001-r0.md) | 1 | 2026-10-01 |
+| 附則（令和八年一一月二日人事院規則一―八三） | [suppl/r8-1102-r0.md](suppl/r8-1102-r0.md) | 1 | 2026-11-02 |
 | 別表第一 | [appdx/table-1.md](appdx/table-1.md) | 3 | 2023-01-18 |
-| 別表第二 | [appdx/table-2.md](appdx/table-2.md) | 2 | 2023-04-01 |
+| 別表第二 | [appdx/table-2.md](appdx/table-2.md) | 3 | 2026-11-02 |
 | 別表第二の二 | [appdx/table-2-2.md](appdx/table-2-2.md) | 0 |  |
 | 別表第五 | [appdx/table-5.md](appdx/table-5.md) | 0 |  |
 | 別表第三 | [appdx/style-1.md](appdx/style-1.md) | 1 | 2022-04-01 |

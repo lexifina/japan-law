@@ -2,22 +2,22 @@
 
 平成十四年財務省令第六十八号 · <https://laws.e-gov.go.jp/law/414M60000040068>
 
-e-Gov の改正履歴 3 件（2016-04-01 施行から）。2026-11-06 現在の本文は 2016-04-01 施行の改正履歴。
+2026-12-10 現在の本文（2026-12-01 施行）。この記録の最初の版は 2016-04-01 施行の版（利用可能な最古の版）で、それより前の改正履歴はまだ追加していない。それより後の改正履歴は追加している。
 
-3 revisions in e-Gov, from 2016-04-01; the text in force on 2026-11-06 is the revision of 2016-04-01.
+The text in force on 2026-12-10, in force from 2026-12-01. The first version in this record is the one in force from 2016-04-01, the oldest version available: its earlier revisions are not yet added; the later ones are.
 
 | 規定 | ファイル | 改正回数 | 最終改正 |
 | --- | --- | ---: | --- |
 | 題名 | [title.md](title.md) | 0 |  |
 | 制定文 | [enact.md](enact.md) | 0 |  |
 | 第一条 | [art-001.md](art-001.md) | 0 |  |
-| 第二条 | [art-002.md](art-002.md) | 0 |  |
+| 第二条 | [art-002.md](art-002.md) | 1 | 2026-12-01 |
 | 第三条 | [art-003.md](art-003.md) | 0 |  |
-| 第四条 | [art-004.md](art-004.md) | 1 | 2016-04-01 |
+| 第四条 | [art-004.md](art-004.md) | 1 | 2026-12-01 |
 | 第五条 | [art-005.md](art-005.md) | 0 |  |
-| 第六条 | [art-006.md](art-006.md) | 1 | 2016-04-01 |
-| 第七条 | [art-007.md](art-007.md) | 1 | 2016-04-01 |
-| 第八条 | [art-008.md](art-008.md) | 1 | 2016-04-01 |
+| 第六条 | [art-006.md](art-006.md) | 0 |  |
+| 第七条 | [art-007.md](art-007.md) | 1 | 2026-12-01 |
+| 第八条 | [art-008.md](art-008.md) | 0 |  |
 | 附則 | [suppl/original.md](suppl/original.md) | 0 |  |
 | 附則（平成一五年三月二八日財務省令第一八号） | [suppl/h15-0328-m18.md](suppl/h15-0328-m18.md) | 0 |  |
 | 附則（平成一七年三月三一日財務省令第二九号） | [suppl/h17-0331-m29.md](suppl/h17-0331-m29.md) | 0 |  |
@@ -34,4 +34,5 @@ e-Gov の改正履歴 3 件（2016-04-01 施行から）。2026-11-06 現在の�
 | 附則（平成二四年五月八日財務省令第四三号） | [suppl/h24-0508-m43.md](suppl/h24-0508-m43.md) | 0 |  |
 | 附則（平成二五年三月三〇日財務省令第一八号） | [suppl/h25-0330-m18.md](suppl/h25-0330-m18.md) | 0 |  |
 | 附則（平成二八年三月二五日財務省令第一三号） | [suppl/h28-0325-m13.md](suppl/h28-0325-m13.md) | 0 |  |
-| 附則（平成二八年四月一日財務省令第三四号） | [suppl/h28-0401-m34.md](suppl/h28-0401-m34.md) | 1 | 2016-04-01 |
+| 附則（平成二八年四月一日財務省令第三四号） | [suppl/h28-0401-m34.md](suppl/h28-0401-m34.md) | 0 |  |
+| 附則（令和八年八月五日財務省令第五七号） | [suppl/r8-0805-m57.md](suppl/r8-0805-m57.md) | 1 | 2026-12-01 |

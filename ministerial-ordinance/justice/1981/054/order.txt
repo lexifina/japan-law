@@ -81,7 +81,6 @@ art-025-11.md
 art-025-12.md
 art-025-13.md
 art-025-14.md
-art-025-15.md
 art-026.md
 art-027.md
 art-028.md
@@ -359,11 +358,9 @@ suppl/r7-0415-m30.md
 suppl/r7-0529-m34.md
 suppl/r7-0529-m36.md
 suppl/r7-0905-m42.md
-suppl/r7-0908-m43.md
 suppl/r7-0930-m45.md
 suppl/r7-0930-m47.md
 suppl/r7-1010-m51.md
-suppl/r7-1016-m52.md
 suppl/r8-0317-m11.md
 suppl/r8-0323-m13.md
 suppl/r8-0327-m20.md
@@ -371,6 +368,7 @@ suppl/r8-0331-m24.md
 suppl/r8-0623-m41.md
 suppl/r8-0828-m47.md
 suppl/r8-0901-m48.md
+suppl/r8-1116-m52.md
 appdx/table-1.md
 appdx/table-2.md
 appdx/table-3.md

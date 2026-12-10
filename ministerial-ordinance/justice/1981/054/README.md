@@ -2,9 +2,9 @@
 
 昭和五十六年法務省令第五十四号 · <https://laws.e-gov.go.jp/law/356M50000010054>
 
-e-Gov の改正履歴 73 件（2017-01-01 施行から）。2026-11-06 現在の本文は 2026-10-01 施行の改正履歴。
+e-Gov の改正履歴 74 件（2017-01-01 施行から）。2026-12-10 現在の本文は 2026-11-16 施行の改正履歴。
 
-73 revisions in e-Gov, from 2017-01-01; the text in force on 2026-11-06 is the revision of 2026-10-01.
+74 revisions in e-Gov, from 2017-01-01; the text in force on 2026-12-10 is the revision of 2026-11-16.
 
 | 規定 | ファイル | 改正回数 | 最終改正 |
 | --- | --- | ---: | --- |
@@ -378,6 +378,7 @@ e-Gov の改正履歴 73 件（2017-01-01 施行から）。2026-11-06 現在の
 | 附則（令和八年六月二三日法務省令第四一号） | [suppl/r8-0623-m41.md](suppl/r8-0623-m41.md) | 1 | 2026-07-01 |
 | 附則（令和八年八月二八日法務省令第四七号） | [suppl/r8-0828-m47.md](suppl/r8-0828-m47.md) | 1 | 2026-10-01 |
 | 附則（令和八年九月一日法務省令第四八号） | [suppl/r8-0901-m48.md](suppl/r8-0901-m48.md) | 1 | 2026-09-01 |
+| 附則（令和八年一一月一六日法務省令第五二号） | [suppl/r8-1116-m52.md](suppl/r8-1116-m52.md) | 1 | 2026-11-16 |
 | 別表第一 | [appdx/table-1.md](appdx/table-1.md) | 8 | 2026-07-01 |
 | 別表第二 | [appdx/table-2.md](appdx/table-2.md) | 10 | 2026-09-01 |
 | 別表第三 | [appdx/table-3.md](appdx/table-3.md) | 8 | 2025-10-16 |
@@ -387,7 +388,7 @@ e-Gov の改正履歴 73 件（2017-01-01 施行から）。2026-11-06 現在の
 | 別表第三の五 | [appdx/table-3-5.md](appdx/table-3-5.md) | 4 | 2025-04-01 |
 | 別表第三の六 | [appdx/table-3-6.md](appdx/table-3-6.md) | 4 | 2025-04-01 |
 | 別表第三の七 | [appdx/table-3-7.md](appdx/table-3-7.md) | 3 | 2026-04-01 |
-| 別表第四 | [appdx/table-4.md](appdx/table-4.md) | 3 | 2019-04-01 |
+| 別表第四 | [appdx/table-4.md](appdx/table-4.md) | 4 | 2026-11-16 |
 | 別表第五 | [appdx/table-5.md](appdx/table-5.md) | 3 | 2026-03-31 |
 | 別表第六 | [appdx/table-6.md](appdx/table-6.md) | 3 | 2026-03-31 |
 | 別表第七 | [appdx/table-7.md](appdx/table-7.md) | 2 | 2026-05-21 |
