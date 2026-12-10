@@ -140,8 +140,7 @@ Software: Python 3.14.4, lxml 6.1.3, git version 2.53.0.
 
 ## What an AI model did
 
-The history was built in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus 5.5** (model id
-`claude-opus-5-5`), working from a brief by the user at Lexifina. The model wrote the code that turns e-Gov's data into
+The history was built by an AI model, working from a brief by the user at Lexifina. The model wrote the code that turns e-Gov's data into
 this history and these documents, ran it, and checked the results. It did **not** write or edit any legal text: every
 word of every provision, every date and every law's number and title is copied by the code from e-Gov. No AI model is
 called when the history is built or checked. The work was not reviewed line by line by a lawyer. e-Gov's law data is
