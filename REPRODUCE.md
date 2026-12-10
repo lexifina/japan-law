@@ -11,7 +11,7 @@ All legal text and all information about revisions and amending laws come from *
 
 | What | Where |
 | --- | --- |
-| The text in force, and the text of each revision promulgated but not yet in force, of every law in e-Gov, as law XML (法令標準XML), with e-Gov's list of them (`all_law_list.csv`) | e-Gov's XML bulk download (XML一括ダウンロード), all laws: `https://laws.e-gov.go.jp/bulkdownload?file_section=1&only_xml_flag=true` (data of 2026-11-02, sha256 `8047be32c9424a4aba2029b0c5dff5bafbb292ed95a0dd11adf46125e05e8755`) |
+| The text in force, and the text of each revision promulgated but not yet in force, of every law in e-Gov, as law XML (法令標準XML), with e-Gov's list of them (`all_law_list.csv`) | e-Gov's XML bulk download (XML一括ダウンロード), all laws: `https://laws.e-gov.go.jp/bulkdownload?file_section=1&only_xml_flag=true` (data of 2026-11-02, sha256 `8047be32c9424a4aba2029b0c5dff5bafbb292ed95a0dd11adf46125e05e8755`; for the append of 2026-12-10, data of 2026-12-10, sha256 `f1069b836bb12151a1ede06cfdae84c3abca0ff361949b0efca76e9546d1f65e`) |
 | Each law's revisions (改正履歴): the revision ID, the amending law's ID, number and title, its promulgation day and the day the amendment took effect, with e-Gov's status (`CurrentEnforced`, `PreviousEnforced`, `UnEnforced`) | Law API Version 2: `https://laws.e-gov.go.jp/api/2/law_revisions/<law_id>` |
 | The full text of each earlier revision, as law XML | Law API Version 2: `https://laws.e-gov.go.jp/api/2/law_data/<law_revision_id>?response_format=xml` |
 
@@ -25,9 +25,9 @@ compatible with CC BY 4.0. See [LICENSE](LICENSE).
 
 ## What is in it
 
-8982 laws (4094 Ministerial Ordinances (府省令), 2311 Cabinet Orders (政令), 2101 Acts (法律), 409 Rules (規則), 66 Imperial Ordinances (勅令), 1 the Constitution (憲法)): 48672 revisions in force and
-1182 not yet in force (on `mishiko`); 8123 laws begin with a labelled
-baseline; 5783 amending laws take effect in stages in at least one of them. [`data/laws.json`](data/laws.json)
+9004 laws (4109 Ministerial Ordinances (府省令), 2315 Cabinet Orders (政令), 2103 Acts (法律), 410 Rules (規則), 66 Imperial Ordinances (勅令), 1 the Constitution (憲法)): 49102 revisions in force and
+1321 not yet in force (on `mishiko`); 8125 laws begin with a labelled
+baseline; 5843 amending laws take effect in stages in at least one of them. [`data/laws.json`](data/laws.json)
 lists each law with its folder, and [`laws.csv`](laws.csv) each amending law with its dates.
 
 ## How the history was made
@@ -54,6 +54,7 @@ lists each law with its folder, and [`laws.csv`](laws.csv) each amending law wit
    - Tags: `<folder>/<day>` for each law and day. The amending-law tags of the first build (`ac/2021-37`, …) are kept;
      they are not made for laws added later, because a law that amends several acts added in separate blocks has no
      single commit with all its changes. Use `git log --author="Act No. 37 of 2021"` instead.
+   - From the append of 2026-12-10 every law commit also names every law whose change to the act took effect that day, in the order e-Gov applied them, in one `Amending-law:` trailer each (`<law ID> <law number> <revision ID>`). For the commits made before, [`data/day-laws.csv`](data/day-laws.csv) gives the same from e-Gov's revision list (`law_revisions`) as it stood on 2026-12-10: one row per commit of `main` and `mishiko` that carries a `Revision:` trailer, with every revision of the law on its day (`day_laws`, `day_revisions`), its own place among them (`position`), and the laws whose change the commit holds (`merged_laws`: its own, and each earlier one of the day without a commit of its own). `python tools/jiten.py --laws <day> <folder>` prints them. In that file 51510 commits are listed; on 3142 of them the law was changed by more than one law that day, and 2971 hold the changes of more than one law.
 
 | Day | Onto | Commits | New laws | Laws extended | Not yet in force |
 | --- | --- | ---: | ---: | --- | ---: |
@@ -92,31 +93,34 @@ lists each law with its folder, and [`laws.csv`](laws.csv) each amending law wit
 | 2026-11-06 | `06f271c2d072` | 4017 | 0 | 599 laws given their earlier versions (4017 correction commits) | 28 |
 | 2026-11-06 | `00963acc6c59` | 3330 | 0 | 596 laws given their earlier versions (3330 correction commits) | 36 |
 | 2026-11-06 | `1acbfcb287f9` | 2216 | 0 | 347 laws given their earlier versions (2216 correction commits) | 13 |
+| 2026-12-10 | `8b61299148ed` | 444 | 22 | 256 laws given their new versions (281 commits); 13 corrected (e-Gov changed the text) | 433 |
 
 The text of each revision is turned into files exactly as in the first build: one file per article, `suppl/` for the
-supplementary provisions, `appdx/` for the appended tables, ruby readings left out, nothing else changed in a line.
+supplementary provisions, `appdx/` for the appended tables, ruby readings left out, nothing else changed in a line. From the append of 2026-12-10 this is done by [`tools/build.py`](tools/build.py), written anew for the appends; before it was used it gave, byte for byte, the files already published for 8,650 of the 8,710 laws whose newest version held was still e-Gov's current one, with the same XML, and a law whose files it does not give exactly is held, not extended.
 Each commit's message has the amending law's title and number, the provisions it inserted, amended or removed (新設,
 改正, 削除), its stages, and the trailers `Promulgated:`, `In-force:`, `Enforcement-note:` or `Date-note:`, `Stage:`,
-`Affecting:`, `Evidence:`, `Revision:` and `Previous-revision:` (e-Gov's revision IDs), `Source:` and `Consolidated:`.
+`Affecting:`, `Evidence:`, `Amending-law:` (from 2026-12-10), `Revision:` and `Previous-revision:` (e-Gov's revision IDs), `Source:` and `Consolidated:`.
 
 ## Checks of the latest append
 
-1. **Against the official text.** Every revision of every law the append added, and the revisions now in force of the
-   laws it extended, read back from git on the day they took effect (the way `tools/jiten.py` reads them), compared
-   file by file with the text parsed from e-Gov's XML, and word for word with every text node of the XML read without
-   the parser. Revisions not yet in force are read from `mishiko`. Result: 2267 revisions of 351 laws checked (270026 files), 0 mismatches; 2267 revisions word for word (11876617 words), 0 mismatches; 0 history problems.
+1. **Against the official text.** Every revision of every law the append added, the revisions in force of the
+   laws it extended (from the newest one held before) and the texts it corrected, read back from git on the day
+   they took effect (the way `tools/jiten.py` reads them), compared file by file with the text parsed from
+   e-Gov's XML, and word for word with every text node of the XML read without the parser, by
+   `tools/check_repo.py`. Revisions not yet in force are read from `mishiko`. Result: 935 revisions checked (423599 files), 0 mismatches (50 more revisions with 232 files that differ only in layout, words equal); 935 revisions word for word (41043639 words), 0 mismatches, for 290 laws.
 2. **Published history unchanged.** The previous `main` and `mishiko` are ancestors of the new ones; every tag that
-   existed points where it did; the folders of laws not extended are unchanged.
+   existed points where it did; on `main` only the folders of the laws appended, extended or corrected and the
+   documentation change (4261 paths, 20 of them deleted files).
 3. **`tools/test_repo.py`** (7 of 7 passed):
    - pass: blame names a law: kojin-joho/art-002.md lines by e-Gov 法令検索 (デジタル庁), 令和三年法律第三十七号 (Act No. 37 of 2021), 令和二年法律第四十四号 (Act No. 44 of 2020), 令和八年法律第六十二号 (Act No. 62 of 2026), 平成二十七年法律第六十五号 (Act No. 65 of 2015)
    - pass: text before and after an amendment: kojin-joho/art-001.md 2022-03-31 != 2022-04-01; kojin-joho/art-132.md 2025-03-31 != 2025-04-01; kenpo 第九条 on 2000-01-01; APPI before 2017-03-01 refused
    - pass: log --follow in date order: kojin-joho/art-002.md 6 commits; kojin-joho/art-027.md 4 commits; kojin-joho/appdx/table-1.md 6 commits
-   - pass: tags resolve, In-force on every commit, trailers parse: 10281 tags resolve; 51546 commits carry In-force; the trailer blocks of 3416 commits parse; no CR in any commit object
-   - pass: only documentation commits are by Lexifina: 36 documentation commits by Lexifina, the last one on top; 19006 labelled baselines; 11771 authors
-   - pass: README commands run: 19 README commands ran and printed output
-   - pass: future branch: 1198 commits not yet in force, all after 2026-11-06; 1 since in force, and on main too; main has none after that day
+   - pass: tags resolve, In-force on every commit, trailers parse: 10283 tags resolve; 52360 commits carry In-force; the trailer blocks of 2002 commits parse; no CR in any commit object
+   - pass: only documentation commits are by Lexifina: 48 documentation commits by Lexifina, the last one on top; 19021 labelled baselines; 11935 authors
+   - pass: README commands run: 5 README commands ran and printed output
+   - pass: future branch: 1490 commits not yet in force, all after 2026-12-10; 68 since in force, and on main too (26 of them under the new revision ID e-Gov gave a change when it fixed its day); main has none after that day
 
-Software: Python 3.14.4, lxml 6.1.3, git version 2.53.0.
+Software: Python 3.14.0, lxml 6.0.2, git version 2.52.0.windows.1.
 
 ## Decisions made by hand
 
@@ -137,6 +141,21 @@ Software: Python 3.14.4, lxml 6.1.3, git version 2.53.0.
    (`text.md`, `Layout: single file`), its words still checked against the XML. A law whose history the parser
    cannot read exactly is held, not approximated, and listed for later work.
 8. **Japanese only**, the official language.
+9. **Appended tables that would share a file.** Two laws in force were left out of the breadth-first build of
+   2026-11-03 because two or more of their appended tables would have been written to one file, and a law the
+   build cannot lay out exactly is held: 保険業法施行規則 (平成八年大蔵省令第五号, 408M50000040005) has thirteen
+   tables titled 別表, and 厚生労働省組織規則 (平成十三年厚生労働省令第一号, 413M60000100001) has 別表第二（一） and
+   別表第二（二）, both `appdx/table-2.md` once the bracket is read as the related-article note it is in other laws.
+   No other law in e-Gov has such a pair. From the append of 2026-12-10 the tables of a law that would share a
+   name are each `appdx/tablex-<n>.md`, numbered in the order of the text (the name already used for a table
+   title that is not of the form 別表第…), and both laws were added with their full history. e-Gov's records of
+   the other twenty laws that append added were all entered after its data of 2026-11-02 (the earliest on
+   2026-11-09, by their `updated` field).
+10. **A text e-Gov changed after it was published here** (the same revision ID, other words) is set to e-Gov's
+   current XML in a labelled correction commit by the publisher (`Kind: correction`, `Reason: e-Gov changed the
+   text of this revision after it was published here`), dated the revision's day, before any later revision of
+   that law. A law whose text held differs from e-Gov's only in layout (a case the converter does not yet lay
+   out as the first build did) is held and not extended.
 
 ## What an AI model did
 

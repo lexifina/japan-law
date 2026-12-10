@@ -2,9 +2,9 @@
 
 昭和四十二年法律第二十三号 · <https://laws.e-gov.go.jp/law/342AC0000000023>
 
-e-Gov の改正履歴 49 件（2017-04-01 施行から）。2026-11-03 現在の本文は 2026-10-01 施行の改正履歴。
+e-Gov の改正履歴 50 件（2017-04-01 施行から）。2026-12-10 現在の本文は 2026-11-20 施行の改正履歴。
 
-49 revisions in e-Gov, from 2017-04-01; the text in force on 2026-11-03 is the revision of 2026-10-01.
+50 revisions in e-Gov, from 2017-04-01; the text in force on 2026-12-10 is the revision of 2026-11-20.
 
 | 規定 | ファイル | 改正回数 | 最終改正 |
 | --- | --- | ---: | --- |
@@ -280,6 +280,7 @@ e-Gov の改正履歴 49 件（2017-04-01 施行から）。2026-11-03 現在の
 | 附則（令和七年六月四日法律第五二号） | [suppl/r7-52.md](suppl/r7-52.md) | 1 | 2026-04-01 |
 | 附則（令和七年六月一八日法律第七〇号） | [suppl/r7-70.md](suppl/r7-70.md) | 1 | 2026-10-01 |
 | 附則（令和八年六月三日法律第二七号） | [suppl/r8-27.md](suppl/r8-27.md) | 1 | 2026-06-03 |
+| 附則（令和八年六月五日法律第二九号） | [suppl/r8-29.md](suppl/r8-29.md) | 1 | 2026-11-20 |
 | 別表第一 | [appdx/table-1.md](appdx/table-1.md) | 6 | 2026-04-01 |
 | 別表第二 | [appdx/table-2.md](appdx/table-2.md) | 6 | 2026-10-01 |
-| 別表第三 | [appdx/table-3.md](appdx/table-3.md) | 25 | 2026-10-01 |
+| 別表第三 | [appdx/table-3.md](appdx/table-3.md) | 26 | 2026-11-20 |

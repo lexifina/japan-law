@@ -1,7 +1,10 @@
 """Checks the git repository against the official text: every revision of every act in e-Gov, read back from git with
 tools/jiten.py on the day it took effect, must equal that revision's full text.
 
-    python -X utf8 scripts/japan-law/check_repo.py [--repo ../japan-law] [--no-record]
+    python -X utf8 tools/check_repo.py [--repo .] [--no-record]     # from inside the repository
+
+It checks the laws of the latest append (data/appends.json, read by tools/build.py), from the e-Gov XML in the cache
+(JAPAN_LAW_CACHE, or .cache/ next to this file).
 
 Two checks per revision, from the cached e-Gov law XML (no network):
 1. File by file: the act's files in git on that day are exactly the files the build's parser makes from that
@@ -11,6 +14,9 @@ Two checks per revision, from the cached e-Gov law XML (no network):
    (ruby readings, <Rt>, left out, as the build leaves them out), with the amending law's number of each supplementary
    provision (its AmendLawNum attribute, in brackets as the build prints it) after its label, joined with a space only at the boundary of a block element.
    Japanese has no spaces between words, so a word here is a run of letters between punctuation or block boundaries.
+A file that differs from the parser's only in layout, with the same words (a file an earlier build published, which
+today's parser lays out otherwise), is reported apart (LAYOUT) and does not fail the check; the word-for-word check
+reads it as it is.
 Revisions not yet in force are read from the branch "mishiko". The result is written to verification.json next to
 this script (unless --no-record), for REPRODUCE.md.
 """
@@ -32,7 +38,8 @@ INLINE = {'Ruby', 'Sup', 'Sub', 'Line', 'Sentence'}
 
 
 def official_words(raw: bytes) -> list[str]:
-    law = etree.fromstring(raw).find('law_full_text/Law')
+    root = etree.fromstring(raw)
+    law = root if root.tag == 'Law' else root.find('law_full_text/Law')   # the bulk download's file, or the API's
     parts: list[str] = []
 
     def walk(e):
@@ -92,43 +99,121 @@ def files_at(repo: str, commit: str, slug: str) -> dict[str, str]:
     return res
 
 
+class History:
+    """Each act's commits on main and on mishiko, newest first, read with one `git log --name-only` per branch rather
+    than one `git log -- <folder>` per revision; commit_on() then picks a day's commit exactly as tools/jiten.py does
+    (the first commit, in git log's order, that is not documentation and whose In-force is on or before the day; a
+    day after today reads mishiko)."""
+
+    def __init__(self, repo: str, acts: list[dict]):
+        sys.path.insert(0, str(Path(repo) / 'tools'))
+        import jiten
+        self.jiten = jiten
+        self.repo = repo
+        self.names: dict[str, str] = {}          # folder name (now or before the layout move) -> act folder
+        for act in acts:
+            for n in jiten.folders_of(act['slug']):
+                self.names[n] = act['slug']
+        self.mishiko = bool(subprocess.run(['git', 'branch', '--list', 'mishiko'], cwd=repo, capture_output=True,
+                                           text=True).stdout.strip())
+        self.log = {b: self.read(b) for b in (['main', 'mishiko'] if self.mishiko else ['main'])}
+
+    def read(self, branch: str) -> dict[str, list[tuple]]:
+        fmt = ('%x01%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%(trailers:key=Kind,valueonly,separator=)'
+               '%x09%(trailers:key=Revision,valueonly,separator=)')
+        out = subprocess.run(['git', 'log', f'--format={fmt}', '--name-only', branch], cwd=self.repo,
+                             capture_output=True).stdout.decode('utf-8')
+        by_act: dict[str, list[tuple]] = {}
+        for rec in out.split('\x01')[1:]:
+            head, _, names = rec.partition('\n')
+            h, day, kind, rev = (head.split('\t') + ['', '', ''])[:4]
+            acts = set()
+            for path in names.split('\n'):
+                parts = path.split('/')
+                for k in range(1, min(len(parts), 6)):
+                    a = self.names.get('/'.join(parts[:k]))
+                    if a:
+                        acts.add(a)
+                        break
+            for a in acts:
+                by_act.setdefault(a, []).append((h, day.strip(), kind.strip(), rev.strip()))
+        return by_act
+
+    def commit_on(self, day: str, act: str) -> str:
+        import datetime as dt
+        branch = 'mishiko' if day > dt.date.today().isoformat() and self.mishiko else 'main'
+        for h, d, kind, _ in self.log[branch].get(act, []):
+            if kind == 'documentation':
+                continue
+            if d and d <= day:
+                return h
+        return ''
+
+    def by_revision(self, act: str, rev: str) -> str:
+        for branch in self.log:
+            for h, _, _, r in self.log[branch].get(act, []):
+                if r == rev:
+                    return h
+        return ''
+
+    def folder(self, commit: str, act: str) -> str:
+        """The act's folder as named at that commit (before the layout move of 2026-11-10, e.g. shoho/)."""
+        return self.jiten.at(commit, self.jiten.folders_of(act), '')
+
+    def files(self, commit: str, act: str) -> dict[str, str]:
+        return files_at(self.repo, commit, self.folder(commit, act))
+
+    def whole(self, commit: str, act: str) -> str:
+        """The act on that commit as tools/jiten.py prints it: every file, in the official order."""
+        name = self.folder(commit, act)
+        got = files_at(self.repo, commit, name)
+        names = self.jiten.official_order(commit, name, [f'{name}/{f}' for f in got])
+        return ''.join(got[n[len(name) + 1:]] + '\n' for n in names)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--repo', default=str(build.ROOT.parent / 'japan-law'))
+    ap.add_argument('--repo', default=str(HERE.parent))
     ap.add_argument('--no-record', action='store_true')
     args = ap.parse_args()
-    versions = files = bad = words = wbad = 0
+    versions = files = bad = words = wbad = layout = layout_files = 0
     nwords = 0
     per_act = {}
+    import os
+    os.chdir(args.repo)
+    hist = History(args.repo, list(build.ACTS))
     for act in build.ACTS:
         _, revs = build.revisions(act, offline=True)
         for v in revs:
             raw = build.fetch(v['url'], offline=True)
             parsed = build.read_version(raw)
             expected = {build.file_name(k): u['text'] for k, u in parsed['units'].items()}
-            commit = subprocess.run([sys.executable, '-B', '-c', 'import sys; sys.path.insert(0, "tools"); import jiten; '
-                                     f'print(jiten.commit_on("{v["from"]}", "{act["slug"]}"))'],
-                                    cwd=args.repo, capture_output=True, text=True).stdout.strip()
-            got = files_at(args.repo, commit, act['slug']) if commit else {}
+            commit = hist.commit_on(v['from'], act['slug'])
+            got = hist.files(commit, act['slug']) if commit else {}
             # Two revisions on one day: git holds the last one on that day; check the earlier one at its own commit.
             same_day = [w for w in revs if w['from'] == v['from']]
             if len(same_day) > 1 and same_day[-1] is not v:
-                commit = subprocess.run(['git', 'log', '--all', '--format=%H', f'--grep=^Revision: {v["id"]}'],
-                                        cwd=args.repo, capture_output=True, text=True).stdout.split()[0]
-                got = files_at(args.repo, commit, act['slug'])
+                commit = hist.by_revision(act['slug'], v['id'])
+                got = hist.files(commit, act['slug']) if commit else {}
             versions += 1
             per_act[act['slug']] = per_act.get(act['slug'], 0) + 1
             files += len(expected)
             if got != expected:
-                bad += 1
                 diff = sorted(set(got) ^ set(expected)) or [k for k in expected if got.get(k) != expected[k]]
-                print(f'MISMATCH {act["slug"]} {v["id"]}: {diff[:5]}')
+                # a file published by an earlier build that today's parser lays out otherwise, with the same words, is
+                # counted apart (the word-for-word check below still reads it)
+                if all(k in got and k in expected and repo_words(got[k]) == repo_words(expected[k]) for k in diff):
+                    layout += 1
+                    layout_files += len(diff)
+                    print(f'LAYOUT {act["slug"]} {v["id"]}: {diff[:5]}')
+                else:
+                    bad += 1
+                    print(f'MISMATCH {act["slug"]} {v["id"]}: {diff[:5]}')
             if len(same_day) > 1 and same_day[-1] is not v:
-                text = ''.join(got[f] + '\n' for f in sorted(got, key=lambda f: build.unit_order(f[:-3])))
-                rc = 0
+                # in the official order: by order.txt where the act has one, as tools/jiten.py reads it
+                text, rc = (hist.whole(commit, act['slug']), 0) if commit else ('', 1)
             else:
-                whole = tool(args.repo, v['from'], act['slug'])
-                text, rc = whole.stdout, whole.returncode
+                text, rc = (hist.whole(commit, act['slug']), 0) if commit else ('', 1)
             words += 1
             ow, rw = official_words(raw), repo_words(text)
             nwords += len(ow)
@@ -137,8 +222,9 @@ def main():
                 i = next((i for i, (a, b) in enumerate(zip(ow, rw)) if a != b), min(len(ow), len(rw)))
                 print(f'WORDS {act["slug"]} {v["id"]}: official {len(ow)} vs repo {len(rw)} words; first difference at '
                       f'{i}: {" ".join(ow[max(0, i - 5):i + 5])!r} / {" ".join(rw[max(0, i - 5):i + 5])!r}')
-    print(f'{versions} revisions checked ({files} files), {bad} mismatches; {words} revisions word for word '
-          f'({nwords} words), {wbad} mismatches')
+    print(f'{versions} revisions checked ({files} files), {bad} mismatches ({layout} more revisions with {layout_files} '
+          f'files that differ only in layout, words equal); {words} revisions word for word ({nwords} words), '
+          f'{wbad} mismatches')
     print('per act:', per_act)
     if not args.no_record:
         p = HERE / 'verification.json'

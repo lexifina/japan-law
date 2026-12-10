@@ -9008,7 +9008,29 @@
 "kojin-joho": "act/2003/057",
 "minji-sosho": "act/1996/109",
 "minpo": "act/1896/089",
-"shoho": "act/1899/048"
+"shoho": "act/1899/048",
+"408M50000040005": "ministerial-ordinance/finance-okurasho/1996/005",
+"413M60000100001": "ministerial-ordinance/health-labour-welfare/2001/001",
+"508AC0000000083": "act/2026/083",
+"508AC0000000092": "act/2026/092",
+"508CO0000000335": "cabinet-order/2026/335",
+"508CO0000000342": "cabinet-order/2026/342",
+"508CO0000000351": "cabinet-order/2026/351",
+"508CO0000000356": "cabinet-order/2026/356",
+"508M60000002056": "ministerial-ordinance/cabinet-office/2026/056",
+"508M60000002092": "ministerial-ordinance/cabinet-office/2026/092",
+"508M60000400080": "ministerial-ordinance/economy-trade-industry/2026/080",
+"508M60000400085": "ministerial-ordinance/economy-trade-industry/2026/085",
+"508M60000500002": "ministerial-ordinance/joint/mhlw-meti/2026/002",
+"508M60000E00003": "ministerial-ordinance/joint/maff-meti-mlit/2026/003",
+"508M60001500006": "ministerial-ordinance/joint/mhlw-meti-moe/2026/006",
+"508M60002000027": "ministerial-ordinance/defense/2026/027",
+"508M60008000001": "ministerial-ordinance/disaster-management-agency/2026/001",
+"508M60008000002": "ministerial-ordinance/disaster-management-agency/2026/002",
+"508M60008000003": "ministerial-ordinance/disaster-management-agency/2026/003",
+"508M60008000004": "ministerial-ordinance/disaster-management-agency/2026/004",
+"508M60008000005": "ministerial-ordinance/disaster-management-agency/2026/005",
+"508RJNJ09154000": "rule/national-personnel-authority/2026/9-154"
 },
 "issuers": {
 "212M10000808000": [
@@ -13001,6 +13023,35 @@
 "digital-agency",
 "internal-affairs",
 "justice"
+],
+"508M60000500002": [
+"health-labour-welfare",
+"economy-trade-industry"
+],
+"508M60000E00003": [
+"agriculture-forestry-fisheries",
+"economy-trade-industry",
+"land-infrastructure-transport"
+],
+"508M60001500006": [
+"health-labour-welfare",
+"economy-trade-industry",
+"environment"
+],
+"508M60008000001": [
+"disaster-management-agency"
+],
+"508M60008000002": [
+"disaster-management-agency"
+],
+"508M60008000003": [
+"disaster-management-agency"
+],
+"508M60008000004": [
+"disaster-management-agency"
+],
+"508M60008000005": [
+"disaster-management-agency"
 ]
 },
 "law_ids": {

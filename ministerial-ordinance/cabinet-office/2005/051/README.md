@@ -1,14 +1,15 @@
-# 地震防災対策特別措置法施行令第二条第二項の額の算定に関する内閣府令
+# 地震防災対策特別措置法施行令第二条第二項の額の算定に関する防災庁令
 
 平成十七年内閣府令第五十一号 · <https://laws.e-gov.go.jp/law/417M60000002051>
 
-2026-11-03 現在の本文（2005-04-01 施行）。利用可能な最古の版（oldest version available）で、改正履歴はまだ追加していない。
+2026-12-10 現在の本文（2026-11-02 施行）。この記録の最初の版は 2005-04-01 施行の版（利用可能な最古の版）で、それより前の改正履歴はまだ追加していない。それより後の改正履歴は追加している。
 
-The text in force on 2026-11-03, in force from 2005-04-01: the oldest version available; its revision history is not yet added.
+The text in force on 2026-12-10, in force from 2026-11-02. The first version in this record is the one in force from 2005-04-01, the oldest version available: its earlier revisions are not yet added; the later ones are.
 
-| 規定 | ファイル |
-| --- | --- |
-| 題名 | [title.md](title.md) |
-| 制定文 | [enact.md](enact.md) |
-| 本則 | [main.md](main.md) |
-| 附則 | [suppl/original.md](suppl/original.md) |
+| 規定 | ファイル | 改正回数 | 最終改正 |
+| --- | --- | ---: | --- |
+| 題名 | [title.md](title.md) | 1 | 2026-11-02 |
+| 制定文 | [enact.md](enact.md) | 0 |  |
+| 本則 | [main.md](main.md) | 0 |  |
+| 附則 | [suppl/original.md](suppl/original.md) | 0 |  |
+| 附則（令和八年一〇月三〇日内閣府令第九三号） | [suppl/r8-1030-m93.md](suppl/r8-1030-m93.md) | 1 | 2026-11-02 |

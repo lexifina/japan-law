@@ -2,15 +2,15 @@
 
 昭和五十一年政令第百九十二号 · <https://laws.e-gov.go.jp/law/351CO0000000192>
 
-e-Gov の改正履歴 9 件（2015-12-04 施行から）。2026-11-05 現在の本文は 2025-11-22 施行の改正履歴。
+e-Gov の改正履歴 10 件（2015-12-04 施行から）。2026-12-10 現在の本文は 2026-11-14 施行の改正履歴。
 
-9 revisions in e-Gov, from 2015-12-04; the text in force on 2026-11-05 is the revision of 2025-11-22.
+10 revisions in e-Gov, from 2015-12-04; the text in force on 2026-12-10 is the revision of 2026-11-14.
 
 | 規定 | ファイル | 改正回数 | 最終改正 |
 | --- | --- | ---: | --- |
 | 題名 | [title.md](title.md) | 0 |  |
 | 制定文 | [enact.md](enact.md) | 0 |  |
-| 本則 | [main.md](main.md) | 7 | 2025-11-22 |
+| 本則 | [main.md](main.md) | 8 | 2026-11-14 |
 | 附則 | [suppl/original.md](suppl/original.md) | 0 |  |
 | 附則（昭和五二年二月四日政令第一三号） | [suppl/s52-0204-co13.md](suppl/s52-0204-co13.md) | 0 |  |
 | 附則（昭和五二年八月二日政令第二五四号） | [suppl/s52-0802-co254.md](suppl/s52-0802-co254.md) | 0 |  |
@@ -56,4 +56,5 @@ e-Gov の改正履歴 9 件（2015-12-04 施行から）。2026-11-05 現在の�
 | 附則（令和五年一〇月二七日政令第三一〇号） | [suppl/r5-1027-co310.md](suppl/r5-1027-co310.md) | 1 | 2023-10-28 |
 | 附則（令和六年一二月六日政令第三五九号） | [suppl/r6-1206-co359.md](suppl/r6-1206-co359.md) | 1 | 2024-12-07 |
 | 附則（令和七年一一月二一日政令第三八六号） | [suppl/r7-1121-co386.md](suppl/r7-1121-co386.md) | 1 | 2025-11-22 |
-| 別表 | [appdx/table.md](appdx/table.md) | 7 | 2025-11-22 |
+| 附則（令和八年一一月一三日政令第三五〇号） | [suppl/r8-1113-co350.md](suppl/r8-1113-co350.md) | 1 | 2026-11-14 |
+| 別表 | [appdx/table.md](appdx/table.md) | 8 | 2026-11-14 |

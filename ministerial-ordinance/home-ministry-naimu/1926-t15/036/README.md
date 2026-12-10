@@ -2,9 +2,9 @@
 
 大正十五年内務省令第三十六号 · <https://laws.e-gov.go.jp/law/215M10000008036>
 
-e-Gov の改正履歴 94 件（2017-04-01 施行から）。2026-11-05 現在の本文は 2026-10-01 施行の改正履歴。
+e-Gov の改正履歴 96 件（2017-04-01 施行から）。2026-12-10 現在の本文は 2026-10-28 施行の改正履歴。
 
-94 revisions in e-Gov, from 2017-04-01; the text in force on 2026-11-05 is the revision of 2026-10-01.
+96 revisions in e-Gov, from 2017-04-01; the text in force on 2026-12-10 is the revision of 2026-10-28.
 
 | 規定 | ファイル | 改正回数 | 最終改正 |
 | --- | --- | ---: | --- |
@@ -637,6 +637,7 @@ e-Gov の改正履歴 94 件（2017-04-01 施行から）。2026-11-05 現在の
 | 附則（令和八年七月二九日厚生労働省令第一一七号） | [suppl/r8-0729-m117.md](suppl/r8-0729-m117.md) | 1 | 2026-08-01 |
 | 附則（令和八年九月一一日厚生労働省令第一三八号） | [suppl/r8-0911-m138.md](suppl/r8-0911-m138.md) | 1 | 2026-10-01 |
 | 附則（令和八年九月三〇日厚生労働省令第一四四号） | [suppl/r8-0930-m144.md](suppl/r8-0930-m144.md) | 1 | 2026-10-01 |
+| 附則（令和八年一〇月二八日厚生労働省令第一五一号） | [suppl/r8-1028-m151.md](suppl/r8-1028-m151.md) | 1 | 2026-10-28 |
 | 様式第一号及び様式第二号 | [appdx/style-1.md](appdx/style-1.md) | 3 | 2025-01-01 |
 | 様式第三号 | [appdx/style-2.md](appdx/style-2.md) | 4 | 2026-10-01 |
 | 様式第三号の二 | [appdx/style-3.md](appdx/style-3.md) | 4 | 2026-10-01 |
@@ -663,7 +664,7 @@ e-Gov の改正履歴 94 件（2017-04-01 施行から）。2026-11-05 現在の
 | 様式第十一号 | [appdx/style-24.md](appdx/style-24.md) | 5 | 2025-01-01 |
 | 様式第十二号 | [appdx/style-25.md](appdx/style-25.md) | 5 | 2025-01-01 |
 | 様式第十三号 | [appdx/style-26.md](appdx/style-26.md) | 5 | 2025-01-01 |
-| 様式第十三号の二 | [appdx/style-27.md](appdx/style-27.md) | 6 | 2025-01-01 |
+| 様式第十三号の二 | [appdx/style-27.md](appdx/style-27.md) | 7 | 2026-10-28 |
 | 様式第十四号 | [appdx/style-28.md](appdx/style-28.md) | 6 | 2025-01-01 |
 | 様式第十五号 | [appdx/style-29.md](appdx/style-29.md) | 5 | 2025-01-01 |
 | 様式第十五号の二 | [appdx/style-30.md](appdx/style-30.md) | 5 | 2025-01-01 |

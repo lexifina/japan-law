@@ -18,7 +18,7 @@
 "slug": "kojin-joho",
 "title": "個人情報の保護に関する法律",
 "num": "平成十五年法律第五十七号",
-"type": "",
+"type": "法律",
 "baseline": true,
 "first": "2017-03-01",
 "versions": 35,
@@ -63,11 +63,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 7,
-"in_force_versions": 6,
-"future_versions": 1,
-"last_in_force": "2026-06-24",
-"files": 333
+"versions": 9,
+"in_force_versions": 7,
+"future_versions": 2,
+"last_in_force": "2026-12-02",
+"files": 334
 },
 {
 "law_id": "408AC0000000109",
@@ -512,10 +512,10 @@
 "baseline": true,
 "first": "2016-04-01",
 "versions": 61,
-"in_force_versions": 53,
-"future_versions": 8,
-"last_in_force": "2026-08-12",
-"files": 1243
+"in_force_versions": 54,
+"future_versions": 7,
+"last_in_force": "2026-11-30",
+"files": 1244
 },
 {
 "law_id": "356AC0000000059",
@@ -665,11 +665,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 200,
-"in_force_versions": 187,
-"future_versions": 13,
-"last_in_force": "2026-11-02",
-"files": 1103
+"versions": 201,
+"in_force_versions": 189,
+"future_versions": 12,
+"last_in_force": "2026-12-03",
+"files": 1104
 },
 {
 "law_id": "322AC0000000120",
@@ -764,9 +764,9 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 84,
-"in_force_versions": 73,
-"future_versions": 11,
-"last_in_force": "2026-10-01",
+"in_force_versions": 74,
+"future_versions": 10,
+"last_in_force": "2026-12-01",
 "files": 664
 },
 {
@@ -932,10 +932,10 @@
 "baseline": true,
 "first": "2016-09-01",
 "versions": 39,
-"in_force_versions": 35,
-"future_versions": 4,
-"last_in_force": "2026-05-27",
-"files": 416
+"in_force_versions": 36,
+"future_versions": 3,
+"last_in_force": "2026-11-24",
+"files": 417
 },
 {
 "law_id": "343AC0000000100",
@@ -946,9 +946,9 @@
 "baseline": true,
 "first": "2016-09-01",
 "versions": 22,
-"in_force_versions": 21,
-"future_versions": 1,
-"last_in_force": "2026-05-27",
+"in_force_versions": 22,
+"future_versions": 0,
+"last_in_force": "2026-11-24",
 "files": 277
 },
 {
@@ -1267,9 +1267,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2006-10-01",
-"versions": 6,
+"versions": 7,
 "in_force_versions": 6,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-06-01",
 "files": 63
 },
@@ -1757,9 +1757,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
+"versions": 11,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 10,
 "last_in_force": "2026-10-01",
 "files": 478
 },
@@ -2051,9 +2051,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
+"versions": 10,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 9,
 "last_in_force": "2026-10-01",
 "files": 413
 },
@@ -2738,9 +2738,9 @@
 "baseline": true,
 "first": "2015-12-01",
 "versions": 15,
-"in_force_versions": 14,
-"future_versions": 1,
-"last_in_force": "2026-06-19",
+"in_force_versions": 15,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
 "files": 160
 },
 {
@@ -3199,11 +3199,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-11-30",
-"versions": 9,
-"in_force_versions": 9,
-"future_versions": 0,
-"last_in_force": "2025-12-24",
-"files": 65
+"versions": 11,
+"in_force_versions": 10,
+"future_versions": 1,
+"last_in_force": "2026-11-18",
+"files": 66
 },
 {
 "law_id": "323AC0000000076",
@@ -3213,11 +3213,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-11-30",
-"versions": 11,
-"in_force_versions": 11,
-"future_versions": 0,
-"last_in_force": "2025-12-24",
-"files": 66
+"versions": 13,
+"in_force_versions": 12,
+"future_versions": 1,
+"last_in_force": "2026-11-18",
+"files": 67
 },
 {
 "law_id": "323AC0000000080",
@@ -3270,10 +3270,10 @@
 "baseline": true,
 "first": "2016-04-01",
 "versions": 28,
-"in_force_versions": 25,
-"future_versions": 3,
-"last_in_force": "2026-08-12",
-"files": 289
+"in_force_versions": 26,
+"future_versions": 2,
+"last_in_force": "2026-11-30",
+"files": 290
 },
 {
 "law_id": "323AC0000000109",
@@ -3395,9 +3395,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 9,
+"versions": 10,
 "in_force_versions": 9,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-04-01",
 "files": 55
 },
@@ -3409,9 +3409,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2006-12-23",
-"versions": 5,
+"versions": 6,
 "in_force_versions": 5,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-10-01",
 "files": 15
 },
@@ -3857,11 +3857,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-01-01",
-"versions": 1,
-"in_force_versions": 1,
-"future_versions": 0,
+"versions": 5,
+"in_force_versions": 3,
+"future_versions": 2,
 "last_in_force": "2026-01-01",
-"files": 162
+"files": 161
 },
 {
 "law_id": "323AC1000000209",
@@ -4278,10 +4278,10 @@
 "baseline": true,
 "first": "2012-04-01",
 "versions": 11,
-"in_force_versions": 10,
-"future_versions": 1,
-"last_in_force": "2026-09-03",
-"files": 145
+"in_force_versions": 11,
+"future_versions": 0,
+"last_in_force": "2026-12-03",
+"files": 146
 },
 {
 "law_id": "324AC0000000189",
@@ -4445,11 +4445,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 28,
-"in_force_versions": 27,
-"future_versions": 1,
-"last_in_force": "2026-10-01",
-"files": 216
+"versions": 30,
+"in_force_versions": 28,
+"future_versions": 2,
+"last_in_force": "2026-11-18",
+"files": 217
 },
 {
 "law_id": "324AC0000000257",
@@ -5188,10 +5188,10 @@
 "baseline": true,
 "first": "2008-06-01",
 "versions": 6,
-"in_force_versions": 5,
-"future_versions": 1,
-"last_in_force": "2025-06-01",
-"files": 29
+"in_force_versions": 6,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 32
 },
 {
 "law_id": "325AC0000000205",
@@ -5229,9 +5229,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-11-02",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-11-02",
 "files": 273
 },
@@ -5243,9 +5243,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-07-01",
-"versions": 24,
+"versions": 25,
 "in_force_versions": 24,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-09-03",
 "files": 335
 },
@@ -5257,10 +5257,10 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-11-01",
-"versions": 1,
-"in_force_versions": 1,
-"future_versions": 0,
-"last_in_force": "2026-11-01",
+"versions": 27,
+"in_force_versions": 2,
+"future_versions": 25,
+"last_in_force": "2026-11-24",
 "files": 2291
 },
 {
@@ -5271,9 +5271,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 27,
+"versions": 28,
 "in_force_versions": 26,
-"future_versions": 1,
+"future_versions": 2,
 "last_in_force": "2026-01-01",
 "files": 567
 },
@@ -5439,11 +5439,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 26,
-"in_force_versions": 26,
-"future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 192
+"versions": 28,
+"in_force_versions": 27,
+"future_versions": 1,
+"last_in_force": "2026-11-18",
+"files": 193
 },
 {
 "law_id": "325AC1000000137",
@@ -5985,11 +5985,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-01-01",
-"versions": 14,
-"in_force_versions": 14,
-"future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 146
+"versions": 17,
+"in_force_versions": 15,
+"future_versions": 2,
+"last_in_force": "2026-11-18",
+"files": 147
 },
 {
 "law_id": "326AC0000000201",
@@ -7231,11 +7231,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 41,
-"in_force_versions": 38,
-"future_versions": 3,
-"last_in_force": "2026-10-01",
-"files": 244
+"versions": 43,
+"in_force_versions": 39,
+"future_versions": 4,
+"last_in_force": "2026-11-20",
+"files": 245
 },
 {
 "law_id": "327AC0000000289",
@@ -8408,9 +8408,9 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 51,
-"in_force_versions": 41,
-"future_versions": 10,
-"last_in_force": "2026-10-01",
+"in_force_versions": 42,
+"future_versions": 9,
+"last_in_force": "2026-12-01",
 "files": 378
 },
 {
@@ -8422,9 +8422,9 @@
 "baseline": true,
 "first": "2016-09-01",
 "versions": 16,
-"in_force_versions": 14,
-"future_versions": 2,
-"last_in_force": "2026-10-01",
+"in_force_versions": 15,
+"future_versions": 1,
+"last_in_force": "2026-11-24",
 "files": 288
 },
 {
@@ -8589,9 +8589,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 70,
+"versions": 71,
 "in_force_versions": 67,
-"future_versions": 3,
+"future_versions": 4,
 "last_in_force": "2026-10-01",
 "files": 477
 },
@@ -9149,9 +9149,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2002-07-01",
-"versions": 7,
+"versions": 8,
 "in_force_versions": 7,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-06-01",
 "files": 60
 },
@@ -9360,10 +9360,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 176,
-"in_force_versions": 163,
-"future_versions": 13,
-"last_in_force": "2026-11-01",
-"files": 989
+"in_force_versions": 166,
+"future_versions": 10,
+"last_in_force": "2026-12-01",
+"files": 990
 },
 {
 "law_id": "332AC0000000035",
@@ -9625,11 +9625,11 @@
 "type": "法律",
 "baseline": true,
 "first": "1993-06-01",
-"versions": 3,
-"in_force_versions": 3,
-"future_versions": 0,
-"last_in_force": "2019-04-01",
-"files": 22
+"versions": 5,
+"in_force_versions": 4,
+"future_versions": 1,
+"last_in_force": "2026-12-02",
+"files": 23
 },
 {
 "law_id": "332AC0000000177",
@@ -9961,11 +9961,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 68,
-"in_force_versions": 56,
-"future_versions": 12,
-"last_in_force": "2026-10-01",
-"files": 444
+"versions": 70,
+"in_force_versions": 57,
+"future_versions": 13,
+"last_in_force": "2026-11-18",
+"files": 445
 },
 {
 "law_id": "333AC0000000129",
@@ -10311,9 +10311,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 39,
+"versions": 40,
 "in_force_versions": 37,
-"future_versions": 2,
+"future_versions": 3,
 "last_in_force": "2026-05-25",
 "files": 280
 },
@@ -10913,9 +10913,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2025-06-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-06-01",
 "files": 128
 },
@@ -11095,11 +11095,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 56,
-"in_force_versions": 45,
-"future_versions": 11,
-"last_in_force": "2026-10-01",
-"files": 431
+"versions": 58,
+"in_force_versions": 46,
+"future_versions": 12,
+"last_in_force": "2026-11-20",
+"files": 432
 },
 {
 "law_id": "337AC0000000153",
@@ -11670,10 +11670,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 27,
-"in_force_versions": 25,
-"future_versions": 2,
-"last_in_force": "2026-08-03",
-"files": 434
+"in_force_versions": 26,
+"future_versions": 1,
+"last_in_force": "2026-12-02",
+"files": 444
 },
 {
 "law_id": "340AC0000000038",
@@ -11894,9 +11894,9 @@
 "baseline": true,
 "first": "2014-08-01",
 "versions": 8,
-"in_force_versions": 7,
-"future_versions": 1,
-"last_in_force": "2026-05-27",
+"in_force_versions": 8,
+"future_versions": 0,
+"last_in_force": "2026-11-24",
 "files": 46
 },
 {
@@ -12187,11 +12187,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 49,
-"in_force_versions": 43,
+"versions": 50,
+"in_force_versions": 44,
 "future_versions": 6,
-"last_in_force": "2026-10-01",
-"files": 275
+"last_in_force": "2026-11-20",
+"files": 276
 },
 {
 "law_id": "342AC0000000035",
@@ -12285,9 +12285,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-10-24",
-"versions": 1,
+"versions": 18,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 17,
 "last_in_force": "2026-10-24",
 "files": 392
 },
@@ -12411,11 +12411,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-01-01",
-"versions": 11,
-"in_force_versions": 10,
-"future_versions": 1,
-"last_in_force": "2026-04-01",
-"files": 154
+"versions": 14,
+"in_force_versions": 11,
+"future_versions": 3,
+"last_in_force": "2026-11-20",
+"files": 155
 },
 {
 "law_id": "342AC0000000122",
@@ -12439,9 +12439,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-04-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-04-01",
 "files": 76
 },
@@ -12664,9 +12664,9 @@
 "baseline": true,
 "first": "2016-09-01",
 "versions": 12,
-"in_force_versions": 10,
-"future_versions": 2,
-"last_in_force": "2026-05-27",
+"in_force_versions": 11,
+"future_versions": 1,
+"last_in_force": "2026-11-24",
 "files": 339
 },
 {
@@ -13433,9 +13433,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 10,
+"versions": 11,
 "in_force_versions": 10,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-05-13",
 "files": 48
 },
@@ -14007,9 +14007,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 8,
+"versions": 9,
 "in_force_versions": 8,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-06-01",
 "files": 159
 },
@@ -14483,9 +14483,9 @@
 "type": "法律",
 "baseline": true,
 "first": "1998-04-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "1998-04-01",
 "files": 8
 },
@@ -16695,11 +16695,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 16,
-"in_force_versions": 16,
-"future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 70
+"versions": 18,
+"in_force_versions": 17,
+"future_versions": 1,
+"last_in_force": "2026-11-18",
+"files": 71
 },
 {
 "law_id": "403AC0000000002",
@@ -16808,9 +16808,9 @@
 "baseline": true,
 "first": "2014-11-25",
 "versions": 9,
-"in_force_versions": 8,
-"future_versions": 1,
-"last_in_force": "2026-07-31",
+"in_force_versions": 9,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
 "files": 80
 },
 {
@@ -17465,11 +17465,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 5,
-"in_force_versions": 5,
-"future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 47
+"versions": 7,
+"in_force_versions": 6,
+"future_versions": 1,
+"last_in_force": "2026-11-18",
+"files": 48
 },
 {
 "law_id": "406AC0000000043",
@@ -17802,10 +17802,10 @@
 "baseline": true,
 "first": "2016-06-01",
 "versions": 8,
-"in_force_versions": 7,
-"future_versions": 1,
-"last_in_force": "2025-06-01",
-"files": 116
+"in_force_versions": 8,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 118
 },
 {
 "law_id": "407AC0000000100",
@@ -18039,9 +18039,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2025-06-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-06-01",
 "files": 29
 },
@@ -18179,9 +18179,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2001-01-06",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2001-01-06",
 "files": 8
 },
@@ -18222,10 +18222,10 @@
 "baseline": true,
 "first": "2016-09-01",
 "versions": 18,
-"in_force_versions": 16,
-"future_versions": 2,
-"last_in_force": "2026-04-01",
-"files": 420
+"in_force_versions": 17,
+"future_versions": 1,
+"last_in_force": "2026-11-24",
+"files": 421
 },
 {
 "law_id": "409AC0000000061",
@@ -18249,11 +18249,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 21,
-"in_force_versions": 21,
-"future_versions": 0,
-"last_in_force": "2026-11-02",
-"files": 54
+"versions": 23,
+"in_force_versions": 22,
+"future_versions": 1,
+"last_in_force": "2026-11-18",
+"files": 55
 },
 {
 "law_id": "409AC0000000073",
@@ -18544,10 +18544,10 @@
 "baseline": true,
 "first": "2016-04-01",
 "versions": 16,
-"in_force_versions": 15,
-"future_versions": 1,
-"last_in_force": "2026-07-24",
-"files": 115
+"in_force_versions": 16,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 120
 },
 {
 "law_id": "410AC0000000090",
@@ -18641,9 +18641,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 15,
+"versions": 16,
 "in_force_versions": 14,
-"future_versions": 1,
+"future_versions": 2,
 "last_in_force": "2025-06-06",
 "files": 49
 },
@@ -19173,11 +19173,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 11,
-"in_force_versions": 10,
-"future_versions": 1,
-"last_in_force": "2026-04-01",
-"files": 66
+"versions": 13,
+"in_force_versions": 11,
+"future_versions": 2,
+"last_in_force": "2026-12-09",
+"files": 67
 },
 {
 "law_id": "411AC0000000100",
@@ -19216,10 +19216,10 @@
 "baseline": true,
 "first": "2015-04-22",
 "versions": 11,
-"in_force_versions": 10,
-"future_versions": 1,
-"last_in_force": "2025-10-01",
-"files": 80
+"in_force_versions": 11,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 81
 },
 {
 "law_id": "411AC0000000112",
@@ -19538,10 +19538,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 11,
-"in_force_versions": 9,
-"future_versions": 2,
-"last_in_force": "2025-10-01",
-"files": 52
+"in_force_versions": 11,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 54
 },
 {
 "law_id": "411AC0000000197",
@@ -19887,9 +19887,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 17,
+"versions": 18,
 "in_force_versions": 17,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-12-24",
 "files": 125
 },
@@ -20251,11 +20251,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 18,
-"in_force_versions": 18,
-"future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 37
+"versions": 20,
+"in_force_versions": 19,
+"future_versions": 1,
+"last_in_force": "2026-11-18",
+"files": 38
 },
 {
 "law_id": "412AC0000000127",
@@ -20504,9 +20504,9 @@
 "baseline": true,
 "first": "2017-01-01",
 "versions": 20,
-"in_force_versions": 17,
-"future_versions": 3,
-"last_in_force": "2026-04-01",
+"in_force_versions": 18,
+"future_versions": 2,
+"last_in_force": "2026-12-01",
 "files": 189
 },
 {
@@ -20574,9 +20574,9 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 17,
-"in_force_versions": 15,
-"future_versions": 2,
-"last_in_force": "2026-04-01",
+"in_force_versions": 16,
+"future_versions": 1,
+"last_in_force": "2026-12-01",
 "files": 185
 },
 {
@@ -20882,10 +20882,10 @@
 "baseline": true,
 "first": "2016-09-01",
 "versions": 17,
-"in_force_versions": 15,
-"future_versions": 2,
-"last_in_force": "2026-05-27",
-"files": 282
+"in_force_versions": 16,
+"future_versions": 1,
+"last_in_force": "2026-11-24",
+"files": 306
 },
 {
 "law_id": "414AC0000000040",
@@ -21063,11 +21063,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-11-16",
-"versions": 17,
-"in_force_versions": 17,
-"future_versions": 0,
-"last_in_force": "2026-05-22",
-"files": 49
+"versions": 20,
+"in_force_versions": 18,
+"future_versions": 2,
+"last_in_force": "2026-12-09",
+"files": 50
 },
 {
 "law_id": "414AC0000000099",
@@ -21078,9 +21078,9 @@
 "baseline": true,
 "first": "2016-04-01",
 "versions": 10,
-"in_force_versions": 9,
-"future_versions": 1,
-"last_in_force": "2026-06-19",
+"in_force_versions": 10,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
 "files": 62
 },
 {
@@ -21246,9 +21246,9 @@
 "baseline": true,
 "first": "2016-07-01",
 "versions": 20,
-"in_force_versions": 19,
-"future_versions": 1,
-"last_in_force": "2026-07-31",
+"in_force_versions": 20,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
 "files": 89
 },
 {
@@ -22366,10 +22366,10 @@
 "baseline": true,
 "first": "2016-04-01",
 "versions": 13,
-"in_force_versions": 11,
-"future_versions": 2,
-"last_in_force": "2026-05-27",
-"files": 137
+"in_force_versions": 12,
+"future_versions": 1,
+"last_in_force": "2026-11-24",
+"files": 141
 },
 {
 "law_id": "416AC0000000112",
@@ -22477,9 +22477,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2015-10-01",
-"versions": 7,
+"versions": 8,
 "in_force_versions": 7,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-04-01",
 "files": 44
 },
@@ -22492,10 +22492,10 @@
 "baseline": true,
 "first": "2015-04-01",
 "versions": 10,
-"in_force_versions": 9,
-"future_versions": 1,
-"last_in_force": "2026-11-02",
-"files": 35
+"in_force_versions": 10,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 40
 },
 {
 "law_id": "416AC0000000128",
@@ -22716,10 +22716,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 31,
-"in_force_versions": 27,
-"future_versions": 4,
-"last_in_force": "2025-06-01",
-"files": 155
+"in_force_versions": 28,
+"future_versions": 3,
+"last_in_force": "2026-11-20",
+"files": 156
 },
 {
 "law_id": "417AC0000000032",
@@ -22870,9 +22870,9 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 18,
-"in_force_versions": 15,
-"future_versions": 3,
-"last_in_force": "2026-08-12",
+"in_force_versions": 16,
+"future_versions": 2,
+"last_in_force": "2026-12-01",
 "files": 228
 },
 {
@@ -22884,10 +22884,10 @@
 "baseline": true,
 "first": "2012-10-01",
 "versions": 8,
-"in_force_versions": 6,
-"future_versions": 2,
-"last_in_force": "2026-06-25",
-"files": 29
+"in_force_versions": 7,
+"future_versions": 1,
+"last_in_force": "2026-12-01",
+"files": 33
 },
 {
 "law_id": "417AC0000000100",
@@ -22898,10 +22898,10 @@
 "baseline": true,
 "first": "2012-10-01",
 "versions": 11,
-"in_force_versions": 10,
-"future_versions": 1,
-"last_in_force": "2026-11-01",
-"files": 33
+"in_force_versions": 11,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 34
 },
 {
 "law_id": "417AC0000000101",
@@ -22912,9 +22912,9 @@
 "baseline": true,
 "first": "2015-04-01",
 "versions": 9,
-"in_force_versions": 7,
-"future_versions": 2,
-"last_in_force": "2026-06-25",
+"in_force_versions": 8,
+"future_versions": 1,
+"last_in_force": "2026-12-01",
 "files": 58
 },
 {
@@ -23388,10 +23388,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 83,
-"in_force_versions": 79,
-"future_versions": 4,
-"last_in_force": "2026-10-01",
-"files": 349
+"in_force_versions": 80,
+"future_versions": 3,
+"last_in_force": "2026-12-02",
+"files": 350
 },
 {
 "law_id": "419AC0000000025",
@@ -23458,10 +23458,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 17,
-"in_force_versions": 16,
-"future_versions": 1,
-"last_in_force": "2026-07-31",
-"files": 67
+"in_force_versions": 17,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
+"files": 76
 },
 {
 "law_id": "419AC0000000045",
@@ -23500,10 +23500,10 @@
 "baseline": true,
 "first": "2012-04-01",
 "versions": 5,
-"in_force_versions": 4,
-"future_versions": 1,
-"last_in_force": "2026-05-27",
-"files": 46
+"in_force_versions": 5,
+"future_versions": 0,
+"last_in_force": "2026-11-24",
+"files": 48
 },
 {
 "law_id": "419AC0000000053",
@@ -23626,10 +23626,10 @@
 "baseline": true,
 "first": "2016-12-01",
 "versions": 18,
-"in_force_versions": 15,
-"future_versions": 3,
-"last_in_force": "2026-05-21",
-"files": 140
+"in_force_versions": 16,
+"future_versions": 2,
+"last_in_force": "2026-12-01",
+"files": 142
 },
 {
 "law_id": "419AC0000000094",
@@ -23962,10 +23962,10 @@
 "baseline": true,
 "first": "2016-04-01",
 "versions": 9,
-"in_force_versions": 8,
-"future_versions": 1,
-"last_in_force": "2026-05-27",
-"files": 55
+"in_force_versions": 9,
+"future_versions": 0,
+"last_in_force": "2026-11-24",
+"files": 56
 },
 {
 "law_id": "420AC0000000045",
@@ -24914,10 +24914,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 20,
-"in_force_versions": 19,
-"future_versions": 1,
-"last_in_force": "2026-11-02",
-"files": 111
+"in_force_versions": 20,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
+"files": 112
 },
 {
 "law_id": "423AC0000000088",
@@ -25012,9 +25012,9 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 34,
-"in_force_versions": 31,
-"future_versions": 3,
-"last_in_force": "2026-04-01",
+"in_force_versions": 32,
+"future_versions": 2,
+"last_in_force": "2026-12-01",
 "files": 108
 },
 {
@@ -25040,10 +25040,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 24,
-"in_force_versions": 23,
-"future_versions": 1,
-"last_in_force": "2026-11-02",
-"files": 121
+"in_force_versions": 24,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
+"files": 122
 },
 {
 "law_id": "423AC0000000123",
@@ -25081,11 +25081,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2016-08-01",
-"versions": 14,
-"in_force_versions": 13,
+"versions": 15,
+"in_force_versions": 14,
 "future_versions": 1,
-"last_in_force": "2026-10-01",
-"files": 58
+"last_in_force": "2026-11-20",
+"files": 59
 },
 {
 "law_id": "423AC0100000091",
@@ -25683,9 +25683,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
+"versions": 7,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 6,
 "last_in_force": "2026-10-01",
 "files": 166
 },
@@ -25950,10 +25950,10 @@
 "baseline": true,
 "first": "2015-10-01",
 "versions": 38,
-"in_force_versions": 35,
-"future_versions": 3,
-"last_in_force": "2026-11-02",
-"files": 248
+"in_force_versions": 36,
+"future_versions": 2,
+"last_in_force": "2026-11-20",
+"files": 294
 },
 {
 "law_id": "425AC0000000101",
@@ -25992,9 +25992,9 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 75,
-"in_force_versions": 71,
-"future_versions": 4,
-"last_in_force": "2026-11-02",
+"in_force_versions": 72,
+"future_versions": 3,
+"last_in_force": "2026-11-20",
 "files": 140
 },
 {
@@ -26812,14 +26812,14 @@
 {
 "law_id": "428AC0000000076",
 "slug": "428AC0000000076",
-"title": "人工衛星等の打上げ及び人工衛星の管理に関する法律",
+"title": "宇宙ロケットの打上げ及び特定人工衛星の管理に関する法律",
 "num": "平成二十八年法律第七十六号",
 "type": "法律",
 "baseline": true,
 "first": "2026-06-17",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-06-17",
 "files": 72
 },
@@ -26840,14 +26840,14 @@
 {
 "law_id": "428AC0000000089",
 "slug": "428AC0000000089",
-"title": "外国人の技能実習の適正な実施及び技能実習生の保護に関する法律",
+"title": "外国人の育成就労の適正な実施及び育成就労外国人の保護に関する法律",
 "num": "平成二十八年法律第八十九号",
 "type": "法律",
 "baseline": true,
 "first": "2025-06-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-06-01",
 "files": 126
 },
@@ -26929,9 +26929,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-06-24",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-06-24",
 "files": 19
 },
@@ -27013,9 +27013,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-05-21",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-05-21",
 "files": 70
 },
@@ -27125,9 +27125,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-05-01",
-"versions": 1,
+"versions": 3,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 2,
 "last_in_force": "2026-05-01",
 "files": 51
 },
@@ -27139,9 +27139,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
+"versions": 6,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 5,
 "last_in_force": "2026-10-01",
 "files": 86
 },
@@ -27237,9 +27237,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-07-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-07-01",
 "files": 33
 },
@@ -27363,9 +27363,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-07-10",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-07-10",
 "files": 259
 },
@@ -27587,9 +27587,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-04-01",
-"versions": 1,
+"versions": 3,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 2,
 "last_in_force": "2026-04-01",
 "files": 53
 },
@@ -28077,9 +28077,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2025-10-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-10-01",
 "files": 162
 },
@@ -28161,9 +28161,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-11-02",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-11-02",
 "files": 28
 },
@@ -28371,9 +28371,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2021-12-23",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2021-12-23",
 "files": 10
 },
@@ -28455,9 +28455,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-09-18",
-"versions": 1,
+"versions": 3,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 2,
 "last_in_force": "2026-09-18",
 "files": 127
 },
@@ -28469,9 +28469,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2022-11-15",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2022-11-15",
 "files": 14
 },
@@ -28483,9 +28483,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2025-06-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-06-01",
 "files": 40
 },
@@ -28497,9 +28497,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-04-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-04-01",
 "files": 19
 },
@@ -28651,9 +28651,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2024-04-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2024-04-01",
 "files": 17
 },
@@ -28749,9 +28749,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-05-21",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-05-21",
 "files": 55
 },
@@ -28903,11 +28903,11 @@
 "type": "法律",
 "baseline": false,
 "first": "2024-04-01",
-"versions": 3,
-"in_force_versions": 3,
+"versions": 4,
+"in_force_versions": 4,
 "future_versions": 0,
-"last_in_force": "2025-12-24",
-"files": 10
+"last_in_force": "2026-11-18",
+"files": 11
 },
 {
 "law_id": "506AC0000000018",
@@ -28931,9 +28931,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-11-02",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-11-02",
 "files": 32
 },
@@ -29001,9 +29001,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-09-16",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-09-16",
 "files": 57
 },
@@ -29015,9 +29015,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-05-25",
-"versions": 1,
+"versions": 3,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 2,
 "last_in_force": "2026-05-25",
 "files": 273
 },
@@ -29071,9 +29071,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
+"versions": 3,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 2,
 "last_in_force": "2026-10-01",
 "files": 6
 },
@@ -29141,9 +29141,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-10-01",
 "files": 53
 },
@@ -29155,9 +29155,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-01-15",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-01-15",
 "files": 10
 },
@@ -29183,9 +29183,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2025-06-06",
-"versions": 1,
+"versions": 3,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 2,
 "last_in_force": "2025-06-06",
 "files": 4
 },
@@ -29197,9 +29197,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2025-06-13",
-"versions": 1,
+"versions": 4,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 3,
 "last_in_force": "2025-06-13",
 "files": 5
 },
@@ -29351,9 +29351,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-09-16",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-09-16",
 "files": 5
 },
@@ -29365,9 +29365,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-11-02",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-11-02",
 "files": 21
 },
@@ -29379,9 +29379,9 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-07-24",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-07-24",
 "files": 3
 },
@@ -29393,11 +29393,11 @@
 "type": "法律",
 "baseline": true,
 "first": "2026-07-24",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-07-24",
-"files": 4
+"last_in_force": "2026-12-01",
+"files": 35
 },
 {
 "law_id": "508AC1000000069",
@@ -29575,9 +29575,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 157,
+"versions": 158,
 "in_force_versions": 154,
-"future_versions": 3,
+"future_versions": 4,
 "last_in_force": "2026-10-01",
 "files": 1005
 },
@@ -30681,10 +30681,10 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 142,
-"in_force_versions": 130,
+"versions": 143,
+"in_force_versions": 131,
 "future_versions": 12,
-"last_in_force": "2026-11-01",
+"last_in_force": "2026-11-24",
 "files": 1482
 },
 {
@@ -30751,11 +30751,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 28,
-"in_force_versions": 28,
+"versions": 29,
+"in_force_versions": 29,
 "future_versions": 0,
-"last_in_force": "2026-11-01",
-"files": 533
+"last_in_force": "2026-11-24",
+"files": 534
 },
 {
 "law_id": "325CO0000000349",
@@ -30975,9 +30975,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 6,
+"versions": 7,
 "in_force_versions": 6,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2024-04-01",
 "files": 85
 },
@@ -31675,9 +31675,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-10-01",
 "files": 524
 },
@@ -33789,11 +33789,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-01-15",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2025-10-01",
-"files": 85
+"last_in_force": "2026-11-24",
+"files": 86
 },
 {
 "law_id": "331CO0000000319",
@@ -33944,10 +33944,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 150,
-"in_force_versions": 142,
-"future_versions": 8,
-"last_in_force": "2026-11-01",
-"files": 1028
+"in_force_versions": 144,
+"future_versions": 6,
+"last_in_force": "2026-12-01",
+"files": 1029
 },
 {
 "law_id": "332CO0000000048",
@@ -34783,9 +34783,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 38,
+"versions": 39,
 "in_force_versions": 37,
-"future_versions": 1,
+"future_versions": 2,
 "last_in_force": "2026-08-01",
 "files": 232
 },
@@ -34825,9 +34825,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 21,
+"versions": 22,
 "in_force_versions": 21,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-10-01",
 "files": 171
 },
@@ -36435,11 +36435,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-09-01",
-"versions": 33,
-"in_force_versions": 33,
+"versions": 34,
+"in_force_versions": 34,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 165
+"last_in_force": "2026-11-24",
+"files": 166
 },
 {
 "law_id": "340CO0000000002",
@@ -36520,9 +36520,9 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 63,
-"in_force_versions": 59,
-"future_versions": 4,
-"last_in_force": "2026-05-22",
+"in_force_versions": 60,
+"future_versions": 3,
+"last_in_force": "2026-12-01",
 "files": 767
 },
 {
@@ -36631,11 +36631,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 16,
-"in_force_versions": 16,
+"versions": 17,
+"in_force_versions": 17,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 79
+"last_in_force": "2026-11-24",
+"files": 80
 },
 {
 "law_id": "340CO0000000203",
@@ -36995,10 +36995,10 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 3,
-"in_force_versions": 3,
+"versions": 4,
+"in_force_versions": 4,
 "future_versions": 0,
-"last_in_force": "2018-07-15",
+"last_in_force": "2026-11-24",
 "files": 122
 },
 {
@@ -37331,11 +37331,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 18,
-"in_force_versions": 18,
+"versions": 19,
+"in_force_versions": 19,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 135
+"last_in_force": "2026-11-20",
+"files": 136
 },
 {
 "law_id": "342CO0000000188",
@@ -37975,11 +37975,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 16,
-"in_force_versions": 16,
+"versions": 17,
+"in_force_versions": 17,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 263
+"last_in_force": "2026-11-24",
+"files": 264
 },
 {
 "law_id": "344CO0000000180",
@@ -38283,11 +38283,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 15,
-"in_force_versions": 15,
+"versions": 16,
+"in_force_versions": 16,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 74
+"last_in_force": "2026-11-24",
+"files": 75
 },
 {
 "law_id": "345CO0000000207",
@@ -38928,10 +38928,10 @@
 "baseline": true,
 "first": "2012-07-09",
 "versions": 4,
-"in_force_versions": 3,
-"future_versions": 1,
-"last_in_force": "2025-06-01",
-"files": 53
+"in_force_versions": 4,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 54
 },
 {
 "law_id": "347CO0000000098",
@@ -39361,11 +39361,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2015-01-18",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2025-10-01",
-"files": 86
+"last_in_force": "2026-11-24",
+"files": 87
 },
 {
 "law_id": "347CO0000000286",
@@ -39375,11 +39375,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 12,
-"in_force_versions": 12,
+"versions": 13,
+"in_force_versions": 13,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 65
+"last_in_force": "2026-11-24",
+"files": 66
 },
 {
 "law_id": "347CO0000000318",
@@ -39823,11 +39823,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 40,
-"in_force_versions": 40,
+"versions": 41,
+"in_force_versions": 41,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 166
+"last_in_force": "2026-11-01",
+"files": 167
 },
 {
 "law_id": "349CO0000000202",
@@ -39838,9 +39838,9 @@
 "baseline": true,
 "first": "2016-10-01",
 "versions": 19,
-"in_force_versions": 18,
-"future_versions": 1,
-"last_in_force": "2026-06-17",
+"in_force_versions": 19,
+"future_versions": 0,
+"last_in_force": "2026-11-22",
 "files": 50
 },
 {
@@ -40103,9 +40103,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 8,
+"versions": 9,
 "in_force_versions": 7,
-"future_versions": 1,
+"future_versions": 2,
 "last_in_force": "2026-01-01",
 "files": 52
 },
@@ -40159,11 +40159,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 19,
-"in_force_versions": 19,
+"versions": 21,
+"in_force_versions": 21,
 "future_versions": 0,
-"last_in_force": "2025-11-22",
-"files": 109
+"last_in_force": "2026-11-14",
+"files": 111
 },
 {
 "law_id": "351CO0000000131",
@@ -40243,11 +40243,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2015-12-04",
-"versions": 9,
-"in_force_versions": 9,
+"versions": 10,
+"in_force_versions": 10,
 "future_versions": 0,
-"last_in_force": "2025-11-22",
-"files": 49
+"last_in_force": "2026-11-14",
+"files": 50
 },
 {
 "law_id": "351CO0000000198",
@@ -40425,11 +40425,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 40,
-"in_force_versions": 39,
+"versions": 41,
+"in_force_versions": 40,
 "future_versions": 1,
 "last_in_force": "2026-11-01",
-"files": 84
+"files": 85
 },
 {
 "law_id": "352CO0000000260",
@@ -42077,11 +42077,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 5,
-"in_force_versions": 5,
+"versions": 6,
+"in_force_versions": 6,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 56
+"last_in_force": "2026-11-24",
+"files": 57
 },
 {
 "law_id": "362CO0000000291",
@@ -42750,10 +42750,10 @@
 "baseline": true,
 "first": "2017-01-01",
 "versions": 8,
-"in_force_versions": 7,
-"future_versions": 1,
-"last_in_force": "2025-05-01",
-"files": 102
+"in_force_versions": 8,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 103
 },
 {
 "law_id": "402CO0000000366",
@@ -43127,10 +43127,10 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2017-04-01",
+"last_in_force": "2026-11-24",
 "files": 21
 },
 {
@@ -43897,9 +43897,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2001-01-06",
-"versions": 2,
+"versions": 3,
 "in_force_versions": 2,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-01-01",
 "files": 21
 },
@@ -43911,11 +43911,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-09-01",
-"versions": 15,
-"in_force_versions": 15,
+"versions": 16,
+"in_force_versions": 16,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 80
+"last_in_force": "2026-11-24",
+"files": 81
 },
 {
 "law_id": "406CO0000000415",
@@ -46193,11 +46193,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 47,
-"in_force_versions": 47,
+"versions": 48,
+"in_force_versions": 48,
 "future_versions": 0,
-"last_in_force": "2026-11-02",
-"files": 327
+"last_in_force": "2026-12-01",
+"files": 328
 },
 {
 "law_id": "412CO0000000248",
@@ -46305,11 +46305,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 66,
-"in_force_versions": 66,
+"versions": 67,
+"in_force_versions": 67,
 "future_versions": 0,
-"last_in_force": "2026-07-01",
-"files": 497
+"last_in_force": "2026-11-24",
+"files": 498
 },
 {
 "law_id": "412CO0000000256",
@@ -47551,11 +47551,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 13,
-"in_force_versions": 13,
+"versions": 14,
+"in_force_versions": 14,
 "future_versions": 0,
-"last_in_force": "2026-11-02",
-"files": 62
+"last_in_force": "2026-11-06",
+"files": 63
 },
 {
 "law_id": "413CO0000000248",
@@ -47566,9 +47566,9 @@
 "baseline": true,
 "first": "2017-01-01",
 "versions": 24,
-"in_force_versions": 23,
-"future_versions": 1,
-"last_in_force": "2026-10-01",
+"in_force_versions": 24,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
 "files": 140
 },
 {
@@ -48055,11 +48055,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-09-01",
-"versions": 17,
-"in_force_versions": 17,
+"versions": 18,
+"in_force_versions": 18,
 "future_versions": 0,
-"last_in_force": "2025-04-16",
-"files": 94
+"last_in_force": "2026-11-24",
+"files": 102
 },
 {
 "law_id": "414CO0000000199",
@@ -48797,11 +48797,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 16,
-"in_force_versions": 16,
+"versions": 18,
+"in_force_versions": 18,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 74
+"last_in_force": "2026-11-24",
+"files": 76
 },
 {
 "law_id": "415CO0000000296",
@@ -48909,11 +48909,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 20,
-"in_force_versions": 20,
+"versions": 21,
+"in_force_versions": 21,
 "future_versions": 0,
-"last_in_force": "2025-06-11",
-"files": 110
+"last_in_force": "2026-11-24",
+"files": 111
 },
 {
 "law_id": "415CO0000000343",
@@ -49329,11 +49329,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 38,
-"in_force_versions": 38,
+"versions": 39,
+"in_force_versions": 39,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 121
+"last_in_force": "2026-11-24",
+"files": 122
 },
 {
 "law_id": "415CO0000000479",
@@ -49343,11 +49343,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 10,
-"in_force_versions": 10,
+"versions": 11,
+"in_force_versions": 11,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 28
+"last_in_force": "2026-11-24",
+"files": 29
 },
 {
 "law_id": "415CO0000000480",
@@ -49399,11 +49399,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 21,
-"in_force_versions": 21,
+"versions": 22,
+"in_force_versions": 22,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 91
+"last_in_force": "2026-11-24",
+"files": 92
 },
 {
 "law_id": "415CO0000000489",
@@ -49469,11 +49469,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 20,
-"in_force_versions": 19,
+"versions": 21,
+"in_force_versions": 20,
 "future_versions": 1,
-"last_in_force": "2026-04-01",
-"files": 68
+"last_in_force": "2026-11-24",
+"files": 69
 },
 {
 "law_id": "415CO0000000524",
@@ -49567,11 +49567,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 7,
-"in_force_versions": 7,
+"versions": 8,
+"in_force_versions": 8,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 43
+"last_in_force": "2026-11-24",
+"files": 44
 },
 {
 "law_id": "416CO0000000002",
@@ -49777,11 +49777,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 20,
-"in_force_versions": 20,
+"versions": 21,
+"in_force_versions": 21,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 85
+"last_in_force": "2026-11-24",
+"files": 86
 },
 {
 "law_id": "416CO0000000164",
@@ -50239,11 +50239,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 4,
-"in_force_versions": 4,
+"versions": 5,
+"in_force_versions": 5,
 "future_versions": 0,
-"last_in_force": "2024-11-08",
-"files": 47
+"last_in_force": "2026-11-24",
+"files": 48
 },
 {
 "law_id": "416CO0000000427",
@@ -52129,9 +52129,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 25,
+"versions": 26,
 "in_force_versions": 25,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-10-01",
 "files": 92
 },
@@ -52815,11 +52815,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 4,
-"in_force_versions": 4,
+"versions": 5,
+"in_force_versions": 5,
 "future_versions": 0,
-"last_in_force": "2020-09-07",
-"files": 26
+"last_in_force": "2026-11-24",
+"files": 28
 },
 {
 "law_id": "420CO0000000346",
@@ -52871,11 +52871,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2026-11-02",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-11-02",
-"files": 157
+"files": 158
 },
 {
 "law_id": "420CO0000000390",
@@ -53445,11 +53445,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2015-04-01",
-"versions": 12,
-"in_force_versions": 12,
+"versions": 13,
+"in_force_versions": 13,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 36
+"last_in_force": "2026-11-24",
+"files": 37
 },
 {
 "law_id": "422CO0000000060",
@@ -53571,11 +53571,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 13,
-"in_force_versions": 13,
+"versions": 14,
+"in_force_versions": 14,
 "future_versions": 0,
-"last_in_force": "2025-10-01",
-"files": 189
+"last_in_force": "2026-10-31",
+"files": 191
 },
 {
 "law_id": "422CO0000000157",
@@ -54131,11 +54131,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2015-04-01",
-"versions": 3,
-"in_force_versions": 3,
+"versions": 4,
+"in_force_versions": 4,
 "future_versions": 0,
-"last_in_force": "2020-09-07",
-"files": 13
+"last_in_force": "2026-11-24",
+"files": 14
 },
 {
 "law_id": "423CO0000000174",
@@ -55671,11 +55671,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 13,
-"in_force_versions": 12,
+"versions": 14,
+"in_force_versions": 13,
 "future_versions": 1,
-"last_in_force": "2026-07-31",
-"files": 54
+"last_in_force": "2026-11-20",
+"files": 60
 },
 {
 "law_id": "426CO0000000023",
@@ -55756,10 +55756,10 @@
 "baseline": true,
 "first": "2017-01-01",
 "versions": 18,
-"in_force_versions": 17,
-"future_versions": 1,
-"last_in_force": "2026-10-01",
-"files": 119
+"in_force_versions": 18,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 120
 },
 {
 "law_id": "426CO0000000095",
@@ -55937,11 +55937,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2015-06-01",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2025-12-01",
-"files": 17
+"last_in_force": "2026-12-01",
+"files": 18
 },
 {
 "law_id": "426CO0000000193",
@@ -56035,9 +56035,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 36,
+"versions": 37,
 "in_force_versions": 36,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-10-01",
 "files": 106
 },
@@ -56147,11 +56147,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-01-01",
-"versions": 19,
-"in_force_versions": 19,
+"versions": 20,
+"in_force_versions": 20,
 "future_versions": 0,
 "last_in_force": "2026-11-02",
-"files": 50
+"files": 51
 },
 {
 "law_id": "426CO0000000340",
@@ -56931,9 +56931,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2026-07-01",
-"versions": 1,
+"versions": 4,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 3,
 "last_in_force": "2026-07-01",
 "files": 8
 },
@@ -57295,11 +57295,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2016-08-09",
-"versions": 2,
-"in_force_versions": 2,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2021-08-14",
-"files": 10
+"last_in_force": "2026-12-03",
+"files": 11
 },
 {
 "law_id": "428CO0000000207",
@@ -57435,11 +57435,11 @@
 "type": "政令",
 "baseline": false,
 "first": "2016-09-07",
-"versions": 2,
-"in_force_versions": 2,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2019-10-24",
-"files": 13
+"last_in_force": "2026-11-05",
+"files": 14
 },
 {
 "law_id": "428CO0000000309",
@@ -58429,9 +58429,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2026-08-12",
-"versions": 1,
+"versions": 3,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 2,
 "last_in_force": "2026-08-12",
 "files": 72
 },
@@ -58499,11 +58499,11 @@
 "type": "政令",
 "baseline": false,
 "first": "2019-04-05",
-"versions": 9,
-"in_force_versions": 9,
+"versions": 10,
+"in_force_versions": 10,
 "future_versions": 0,
-"last_in_force": "2025-11-12",
-"files": 16
+"last_in_force": "2026-11-11",
+"files": 17
 },
 {
 "law_id": "431CO0000000154",
@@ -58527,9 +58527,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2022-04-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2022-04-01",
 "files": 7
 },
@@ -60123,11 +60123,11 @@
 "type": "政令",
 "baseline": false,
 "first": "2022-12-23",
-"versions": 13,
-"in_force_versions": 13,
+"versions": 14,
+"in_force_versions": 14,
 "future_versions": 0,
-"last_in_force": "2026-06-01",
-"files": 32
+"last_in_force": "2026-10-28",
+"files": 33
 },
 {
 "law_id": "504CO0000000395",
@@ -60823,11 +60823,11 @@
 "type": "政令",
 "baseline": true,
 "first": "2026-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 26
+"last_in_force": "2026-11-24",
+"files": 27
 },
 {
 "law_id": "506CO0000000276",
@@ -61383,9 +61383,9 @@
 "type": "政令",
 "baseline": true,
 "first": "2026-05-13",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-05-13",
 "files": 6
 },
@@ -61658,30 +61658,30 @@
 {
 "law_id": "508CO0000000224",
 "slug": "508CO0000000224",
-"title": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令",
+"title": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する不当廉売関税に関する政令",
 "num": "令和八年政令第二百二十四号",
 "type": "政令",
 "baseline": true,
 "first": "2026-07-09",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-07-09",
-"files": 8
+"last_in_force": "2026-10-31",
+"files": 10
 },
 {
 "law_id": "508CO0000000254",
 "slug": "508CO0000000254",
-"title": "溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する政令",
+"title": "溶融亜鉛めっき鋼帯及び鋼板に対して課する不当廉売関税に関する政令",
 "num": "令和八年政令第二百五十四号",
 "type": "政令",
 "baseline": true,
 "first": "2026-08-08",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-08-08",
-"files": 9
+"last_in_force": "2026-12-03",
+"files": 11
 },
 {
 "law_id": "508CO0000000259",
@@ -63511,11 +63511,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 94,
-"in_force_versions": 94,
-"future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 677
+"versions": 96,
+"in_force_versions": 95,
+"future_versions": 1,
+"last_in_force": "2026-10-28",
+"files": 678
 },
 {
 "law_id": "215M10001000024",
@@ -63721,9 +63721,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2024-01-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2024-01-01",
 "files": 111
 },
@@ -63847,9 +63847,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 89,
+"versions": 90,
 "in_force_versions": 89,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-10-01",
 "files": 615
 },
@@ -64337,11 +64337,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2013-10-01",
-"versions": 3,
-"in_force_versions": 3,
+"versions": 4,
+"in_force_versions": 4,
 "future_versions": 0,
-"last_in_force": "2025-07-01",
-"files": 19
+"last_in_force": "2026-11-02",
+"files": 20
 },
 {
 "law_id": "322M40001000024",
@@ -64729,11 +64729,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 29,
-"in_force_versions": 29,
+"versions": 30,
+"in_force_versions": 30,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 164
+"last_in_force": "2026-11-13",
+"files": 165
 },
 {
 "law_id": "323M40000100047",
@@ -64813,9 +64813,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 26,
+"versions": 27,
 "in_force_versions": 26,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-06-01",
 "files": 354
 },
@@ -65709,11 +65709,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 51,
-"in_force_versions": 51,
-"future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 570
+"versions": 54,
+"in_force_versions": 53,
+"future_versions": 1,
+"last_in_force": "2026-11-24",
+"files": 572
 },
 {
 "law_id": "325M50004000044",
@@ -66955,11 +66955,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 9,
-"in_force_versions": 9,
+"versions": 10,
+"in_force_versions": 10,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 107
+"last_in_force": "2026-11-02",
+"files": 108
 },
 {
 "law_id": "327M50000002030",
@@ -67137,11 +67137,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2005-04-01",
-"versions": 6,
-"in_force_versions": 6,
+"versions": 7,
+"in_force_versions": 7,
 "future_versions": 0,
-"last_in_force": "2026-05-25",
-"files": 18
+"last_in_force": "2026-11-25",
+"files": 19
 },
 {
 "law_id": "327M50000040018",
@@ -67697,11 +67697,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 32,
-"in_force_versions": 31,
+"versions": 34,
+"in_force_versions": 33,
 "future_versions": 1,
-"last_in_force": "2026-05-27",
-"files": 257
+"last_in_force": "2026-11-24",
+"files": 258
 },
 {
 "law_id": "327M50014D40002",
@@ -68299,11 +68299,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 155,
-"in_force_versions": 141,
-"future_versions": 14,
-"last_in_force": "2026-11-01",
-"files": 1110
+"versions": 156,
+"in_force_versions": 143,
+"future_versions": 13,
+"last_in_force": "2026-11-24",
+"files": 1112
 },
 {
 "law_id": "329M50000002031",
@@ -69643,11 +69643,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 16,
-"in_force_versions": 16,
+"versions": 17,
+"in_force_versions": 17,
 "future_versions": 0,
-"last_in_force": "2026-07-10",
-"files": 139
+"last_in_force": "2026-12-01",
+"files": 140
 },
 {
 "law_id": "332M50000002084",
@@ -69657,11 +69657,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 19,
-"in_force_versions": 19,
+"versions": 20,
+"in_force_versions": 20,
 "future_versions": 0,
-"last_in_force": "2024-05-30",
-"files": 123
+"last_in_force": "2026-12-01",
+"files": 124
 },
 {
 "law_id": "332M50000010027",
@@ -69700,10 +69700,10 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 156,
-"in_force_versions": 146,
-"future_versions": 10,
-"last_in_force": "2026-11-01",
-"files": 855
+"in_force_versions": 150,
+"future_versions": 6,
+"last_in_force": "2026-12-03",
+"files": 856
 },
 {
 "law_id": "332M50000040049",
@@ -69965,11 +69965,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2014-03-01",
-"versions": 12,
-"in_force_versions": 12,
+"versions": 13,
+"in_force_versions": 13,
 "future_versions": 0,
-"last_in_force": "2024-05-30",
-"files": 90
+"last_in_force": "2026-12-01",
+"files": 91
 },
 {
 "law_id": "332M50000410001",
@@ -70184,16 +70184,16 @@
 {
 "law_id": "333M50000002059",
 "slug": "333M50000002059",
-"title": "台風常襲地帯の指定基準に関する政令第一号に規定する期間を定める内閣府令",
+"title": "台風常襲地帯の指定基準に関する政令第一号に規定する期間を定める防災庁令",
 "num": "昭和三十三年総理府令第五十九号",
 "type": "府省令",
 "baseline": true,
 "first": "2001-01-06",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2001-01-06",
-"files": 5
+"last_in_force": "2026-11-02",
+"files": 6
 },
 {
 "law_id": "333M50000010038",
@@ -70399,11 +70399,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 55,
-"in_force_versions": 55,
-"future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 387
+"versions": 57,
+"in_force_versions": 56,
+"future_versions": 1,
+"last_in_force": "2026-11-12",
+"files": 390
 },
 {
 "law_id": "333M50000400086",
@@ -70917,9 +70917,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-03-12",
-"versions": 42,
+"versions": 44,
 "in_force_versions": 40,
-"future_versions": 2,
+"future_versions": 4,
 "last_in_force": "2026-09-01",
 "files": 540
 },
@@ -71379,11 +71379,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-03-30",
-"versions": 107,
-"in_force_versions": 104,
+"versions": 108,
+"in_force_versions": 105,
 "future_versions": 3,
-"last_in_force": "2026-10-01",
-"files": 1665
+"last_in_force": "2026-11-16",
+"files": 1666
 },
 {
 "law_id": "336M50000100002",
@@ -71701,11 +71701,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-01-31",
-"versions": 9,
-"in_force_versions": 9,
+"versions": 10,
+"in_force_versions": 10,
 "future_versions": 0,
-"last_in_force": "2026-02-20",
-"files": 71
+"last_in_force": "2026-11-02",
+"files": 72
 },
 {
 "law_id": "337M50000008012",
@@ -71925,11 +71925,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-03-31",
-"versions": 24,
-"in_force_versions": 24,
+"versions": 25,
+"in_force_versions": 25,
 "future_versions": 0,
-"last_in_force": "2026-01-01",
-"files": 137
+"last_in_force": "2026-11-20",
+"files": 138
 },
 {
 "law_id": "337M50000400084",
@@ -72527,11 +72527,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-07-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-07-01",
-"files": 90
+"last_in_force": "2026-12-01",
+"files": 91
 },
 {
 "law_id": "339M50000002035",
@@ -72597,11 +72597,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 25,
-"in_force_versions": 25,
+"versions": 26,
+"in_force_versions": 26,
 "future_versions": 0,
-"last_in_force": "2026-05-25",
-"files": 255
+"last_in_force": "2026-12-01",
+"files": 256
 },
 {
 "law_id": "339M50000010046",
@@ -72611,11 +72611,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 5,
-"in_force_versions": 5,
+"versions": 6,
+"in_force_versions": 6,
 "future_versions": 0,
-"last_in_force": "2024-10-01",
-"files": 42
+"last_in_force": "2026-12-01",
+"files": 43
 },
 {
 "law_id": "339M50000040003",
@@ -73031,11 +73031,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2015-04-01",
-"files": 16
+"last_in_force": "2026-11-02",
+"files": 17
 },
 {
 "law_id": "340M50000008002",
@@ -73074,9 +73074,9 @@
 "baseline": true,
 "first": "2017-04-01",
 "versions": 66,
-"in_force_versions": 60,
-"future_versions": 6,
-"last_in_force": "2026-10-01",
+"in_force_versions": 61,
+"future_versions": 5,
+"last_in_force": "2026-12-01",
 "files": 474
 },
 {
@@ -73213,9 +73213,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 3,
+"versions": 4,
 "in_force_versions": 3,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2019-03-06",
 "files": 61
 },
@@ -73549,11 +73549,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 15,
-"in_force_versions": 15,
+"versions": 16,
+"in_force_versions": 16,
 "future_versions": 0,
-"last_in_force": "2024-05-30",
-"files": 144
+"last_in_force": "2026-12-01",
+"files": 145
 },
 {
 "law_id": "341M50000002046",
@@ -74697,11 +74697,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 23,
-"in_force_versions": 23,
+"versions": 24,
+"in_force_versions": 24,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 147
+"last_in_force": "2026-11-20",
+"files": 148
 },
 {
 "law_id": "344M50000002051",
@@ -74739,11 +74739,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 36,
-"in_force_versions": 36,
+"versions": 37,
+"in_force_versions": 37,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 128
+"last_in_force": "2026-11-01",
+"files": 129
 },
 {
 "law_id": "344M50000040016",
@@ -74865,11 +74865,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 44,
-"in_force_versions": 43,
+"versions": 45,
+"in_force_versions": 44,
 "future_versions": 1,
-"last_in_force": "2026-04-01",
-"files": 462
+"last_in_force": "2026-11-13",
+"files": 463
 },
 {
 "law_id": "344M50004000048",
@@ -74893,11 +74893,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 22,
-"in_force_versions": 22,
+"versions": 23,
+"in_force_versions": 23,
 "future_versions": 0,
-"last_in_force": "2026-05-27",
-"files": 249
+"last_in_force": "2026-11-24",
+"files": 250
 },
 {
 "law_id": "344M50004000054",
@@ -74907,11 +74907,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-09-01",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2024-04-01",
-"files": 159
+"last_in_force": "2026-11-24",
+"files": 160
 },
 {
 "law_id": "344M50004000055",
@@ -75313,11 +75313,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-09-21",
-"versions": 15,
-"in_force_versions": 15,
+"versions": 16,
+"in_force_versions": 16,
 "future_versions": 0,
-"last_in_force": "2026-07-10",
-"files": 138
+"last_in_force": "2026-12-01",
+"files": 139
 },
 {
 "law_id": "346M50000002028",
@@ -75509,9 +75509,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 12,
+"versions": 13,
 "in_force_versions": 12,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-10-01",
 "files": 168
 },
@@ -76545,9 +76545,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 88,
+"versions": 89,
 "in_force_versions": 81,
-"future_versions": 7,
+"future_versions": 8,
 "last_in_force": "2026-10-01",
 "files": 1405
 },
@@ -77833,9 +77833,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 15,
+"versions": 16,
 "in_force_versions": 14,
-"future_versions": 1,
+"future_versions": 2,
 "last_in_force": "2026-01-01",
 "files": 121
 },
@@ -78057,11 +78057,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 162,
-"in_force_versions": 162,
+"versions": 163,
+"in_force_versions": 163,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 884
+"last_in_force": "2026-10-22",
+"files": 885
 },
 {
 "law_id": "350M50002000020",
@@ -78981,9 +78981,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2011-10-01",
-"versions": 6,
+"versions": 7,
 "in_force_versions": 6,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2022-11-01",
 "files": 84
 },
@@ -79051,11 +79051,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-01-01",
-"versions": 26,
-"in_force_versions": 26,
+"versions": 27,
+"in_force_versions": 27,
 "future_versions": 0,
-"last_in_force": "2026-07-10",
-"files": 202
+"last_in_force": "2026-12-01",
+"files": 203
 },
 {
 "law_id": "353M50000800010",
@@ -79107,11 +79107,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-01-01",
-"versions": 10,
-"in_force_versions": 10,
+"versions": 11,
+"in_force_versions": 11,
 "future_versions": 0,
-"last_in_force": "2024-03-07",
-"files": 95
+"last_in_force": "2026-12-01",
+"files": 96
 },
 {
 "law_id": "353M50000800072",
@@ -79177,11 +79177,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2013-07-12",
-"versions": 6,
-"in_force_versions": 6,
+"versions": 7,
+"in_force_versions": 7,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 49
+"last_in_force": "2026-11-02",
+"files": 50
 },
 {
 "law_id": "354M50000002042",
@@ -79345,11 +79345,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2005-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2005-04-01",
-"files": 12
+"last_in_force": "2026-11-02",
+"files": 13
 },
 {
 "law_id": "355M50000002030",
@@ -79569,9 +79569,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2025-05-19",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-05-19",
 "files": 95
 },
@@ -79681,11 +79681,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-01-01",
-"versions": 73,
-"in_force_versions": 71,
+"versions": 74,
+"in_force_versions": 72,
 "future_versions": 2,
-"last_in_force": "2026-10-01",
-"files": 587
+"last_in_force": "2026-11-16",
+"files": 588
 },
 {
 "law_id": "356M50000040042",
@@ -80647,11 +80647,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-10-05",
-"versions": 6,
-"in_force_versions": 6,
+"versions": 7,
+"in_force_versions": 7,
 "future_versions": 0,
-"last_in_force": "2026-05-27",
-"files": 54
+"last_in_force": "2026-11-01",
+"files": 55
 },
 {
 "law_id": "360M50001000025",
@@ -80661,11 +80661,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-02-15",
-"versions": 87,
-"in_force_versions": 87,
+"versions": 88,
+"in_force_versions": 88,
 "future_versions": 0,
-"last_in_force": "2026-08-10",
-"files": 603
+"last_in_force": "2026-11-01",
+"files": 604
 },
 {
 "law_id": "360M50001000026",
@@ -80717,11 +80717,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-11-27",
-"versions": 11,
-"in_force_versions": 11,
+"versions": 12,
+"in_force_versions": 12,
 "future_versions": 0,
-"last_in_force": "2025-10-01",
-"files": 181
+"last_in_force": "2026-11-01",
+"files": 186
 },
 {
 "law_id": "360M50001000031",
@@ -81501,11 +81501,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 17,
-"in_force_versions": 17,
+"versions": 18,
+"in_force_versions": 18,
 "future_versions": 0,
-"last_in_force": "2024-05-30",
-"files": 127
+"last_in_force": "2026-12-01",
+"files": 128
 },
 {
 "law_id": "363M50000002032",
@@ -81543,11 +81543,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 15,
-"in_force_versions": 15,
+"versions": 16,
+"in_force_versions": 16,
 "future_versions": 0,
-"last_in_force": "2024-05-30",
-"files": 120
+"last_in_force": "2026-12-01",
+"files": 121
 },
 {
 "law_id": "363M50000008004",
@@ -81725,11 +81725,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-01-01",
-"versions": 44,
-"in_force_versions": 44,
+"versions": 45,
+"in_force_versions": 45,
 "future_versions": 0,
-"last_in_force": "2026-08-10",
-"files": 207
+"last_in_force": "2026-11-01",
+"files": 209
 },
 {
 "law_id": "363M50002000035",
@@ -81991,11 +81991,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-07-22",
-"versions": 17,
-"in_force_versions": 16,
+"versions": 18,
+"in_force_versions": 17,
 "future_versions": 1,
-"last_in_force": "2026-04-01",
-"files": 48
+"last_in_force": "2026-11-16",
+"files": 49
 },
 {
 "law_id": "402M50000040006",
@@ -83713,9 +83713,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-01-01",
-"versions": 10,
+"versions": 11,
 "in_force_versions": 10,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-01-01",
 "files": 108
 },
@@ -85799,11 +85799,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2007-12-14",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2007-12-14",
-"files": 23
+"last_in_force": "2026-11-02",
+"files": 24
 },
 {
 "law_id": "410M50000002081",
@@ -85841,11 +85841,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 5,
-"in_force_versions": 5,
+"versions": 6,
+"in_force_versions": 6,
 "future_versions": 0,
-"last_in_force": "2024-10-01",
-"files": 29
+"last_in_force": "2026-12-01",
+"files": 30
 },
 {
 "law_id": "410M50000010039",
@@ -85869,11 +85869,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 7,
-"in_force_versions": 7,
+"versions": 8,
+"in_force_versions": 8,
 "future_versions": 0,
-"last_in_force": "2026-02-02",
-"files": 36
+"last_in_force": "2026-12-01",
+"files": 37
 },
 {
 "law_id": "410M50000010051",
@@ -85883,11 +85883,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 6,
-"in_force_versions": 6,
+"versions": 7,
+"in_force_versions": 7,
 "future_versions": 0,
-"last_in_force": "2024-10-01",
-"files": 32
+"last_in_force": "2026-12-01",
+"files": 33
 },
 {
 "law_id": "410M50000040003",
@@ -87297,11 +87297,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-03-31",
-"versions": 70,
-"in_force_versions": 70,
+"versions": 71,
+"in_force_versions": 71,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 730
+"last_in_force": "2026-11-12",
+"files": 731
 },
 {
 "law_id": "411M50000100037",
@@ -87633,9 +87633,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 18,
+"versions": 19,
 "in_force_versions": 18,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-08-01",
 "files": 220
 },
@@ -87787,11 +87787,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-11-02",
-"versions": 21,
-"in_force_versions": 21,
+"versions": 22,
+"in_force_versions": 22,
 "future_versions": 0,
-"last_in_force": "2026-07-10",
-"files": 174
+"last_in_force": "2026-12-01",
+"files": 175
 },
 {
 "law_id": "412M50000002124",
@@ -87983,11 +87983,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-03-30",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2024-10-01",
-"files": 35
+"last_in_force": "2026-12-01",
+"files": 36
 },
 {
 "law_id": "412M50000010045",
@@ -88417,11 +88417,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 15,
-"in_force_versions": 15,
+"versions": 16,
+"in_force_versions": 16,
 "future_versions": 0,
-"last_in_force": "2024-10-15",
-"files": 123
+"last_in_force": "2026-12-01",
+"files": 124
 },
 {
 "law_id": "412M50000400151",
@@ -89061,11 +89061,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 16,
-"in_force_versions": 16,
+"versions": 17,
+"in_force_versions": 17,
 "future_versions": 0,
-"last_in_force": "2026-04-08",
-"files": 120
+"last_in_force": "2026-11-02",
+"files": 121
 },
 {
 "law_id": "413M60000002004",
@@ -89075,11 +89075,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 60,
-"in_force_versions": 60,
+"versions": 61,
+"in_force_versions": 61,
 "future_versions": 0,
-"last_in_force": "2026-05-25",
-"files": 267
+"last_in_force": "2026-11-01",
+"files": 268
 },
 {
 "law_id": "413M60000002014",
@@ -90042,10 +90042,10 @@
 "baseline": true,
 "first": "2017-01-01",
 "versions": 28,
-"in_force_versions": 27,
-"future_versions": 1,
-"last_in_force": "2026-04-01",
-"files": 186
+"in_force_versions": 28,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 189
 },
 {
 "law_id": "413M60000100191",
@@ -90126,10 +90126,10 @@
 "baseline": true,
 "first": "2017-01-01",
 "versions": 13,
-"in_force_versions": 12,
-"future_versions": 1,
-"last_in_force": "2025-06-01",
-"files": 58
+"in_force_versions": 13,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 59
 },
 {
 "law_id": "413M60000200001",
@@ -91595,9 +91595,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2001-07-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2001-07-01",
 "files": 9
 },
@@ -92351,11 +92351,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2016-04-01",
-"files": 27
+"last_in_force": "2026-12-01",
+"files": 28
 },
 {
 "law_id": "414M60000040069",
@@ -92897,11 +92897,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2024-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
 "last_in_force": "2024-04-01",
-"files": 24
+"files": 22
 },
 {
 "law_id": "414M60000800066",
@@ -92911,11 +92911,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-19",
-"versions": 19,
-"in_force_versions": 19,
+"versions": 20,
+"in_force_versions": 20,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 218
+"last_in_force": "2026-11-24",
+"files": 236
 },
 {
 "law_id": "414M60000800073",
@@ -93233,11 +93233,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2013-12-27",
-"versions": 4,
-"in_force_versions": 4,
+"versions": 5,
+"in_force_versions": 5,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 18
+"last_in_force": "2026-11-02",
+"files": 19
 },
 {
 "law_id": "415M60000002085",
@@ -93275,11 +93275,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-03-31",
-"versions": 14,
-"in_force_versions": 14,
+"versions": 15,
+"in_force_versions": 15,
 "future_versions": 0,
-"last_in_force": "2026-05-21",
-"files": 66
+"last_in_force": "2026-12-01",
+"files": 67
 },
 {
 "law_id": "415M60000008006",
@@ -93289,11 +93289,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-03-31",
-"versions": 3,
-"in_force_versions": 3,
+"versions": 4,
+"in_force_versions": 4,
 "future_versions": 0,
-"last_in_force": "2024-04-01",
-"files": 18
+"last_in_force": "2026-12-01",
+"files": 19
 },
 {
 "law_id": "415M60000008007",
@@ -93317,11 +93317,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 11,
-"in_force_versions": 11,
+"versions": 12,
+"in_force_versions": 12,
 "future_versions": 0,
-"last_in_force": "2024-06-13",
-"files": 94
+"last_in_force": "2026-12-01",
+"files": 96
 },
 {
 "law_id": "415M60000008036",
@@ -95893,11 +95893,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 20,
-"in_force_versions": 20,
+"versions": 23,
+"in_force_versions": 23,
 "future_versions": 0,
-"last_in_force": "2026-08-07",
-"files": 106
+"last_in_force": "2026-11-20",
+"files": 108
 },
 {
 "law_id": "416M60000400095",
@@ -95991,11 +95991,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-07-01",
-"versions": 15,
-"in_force_versions": 15,
+"versions": 16,
+"in_force_versions": 16,
 "future_versions": 0,
-"last_in_force": "2026-08-07",
-"files": 61
+"last_in_force": "2026-11-20",
+"files": 62
 },
 {
 "law_id": "416M60000800008",
@@ -96131,11 +96131,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2014-07-25",
-"versions": 2,
-"in_force_versions": 2,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2021-01-01",
-"files": 48
+"last_in_force": "2026-11-24",
+"files": 52
 },
 {
 "law_id": "416M60000800102",
@@ -96187,11 +96187,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2021-01-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2021-01-01",
-"files": 17
+"last_in_force": "2026-11-24",
+"files": 18
 },
 {
 "law_id": "416M60000A8A002",
@@ -96327,11 +96327,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2014-08-01",
-"versions": 2,
-"in_force_versions": 2,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2020-09-07",
-"files": 14
+"last_in_force": "2026-11-24",
+"files": 15
 },
 {
 "law_id": "416M60001C00001",
@@ -96355,9 +96355,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2022-05-10",
-"versions": 1,
+"versions": 3,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 2,
 "last_in_force": "2022-05-10",
 "files": 26
 },
@@ -96369,11 +96369,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2023-12-28",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2023-12-28",
-"files": 33
+"last_in_force": "2026-11-24",
+"files": 35
 },
 {
 "law_id": "417M60000002009",
@@ -96440,10 +96440,10 @@
 "baseline": true,
 "first": "2016-02-03",
 "versions": 9,
-"in_force_versions": 8,
-"future_versions": 1,
-"last_in_force": "2025-04-01",
-"files": 126
+"in_force_versions": 9,
+"future_versions": 0,
+"last_in_force": "2026-11-30",
+"files": 135
 },
 {
 "law_id": "417M60000002021",
@@ -96476,16 +96476,16 @@
 {
 "law_id": "417M60000002051",
 "slug": "417M60000002051",
-"title": "地震防災対策特別措置法施行令第二条第二項の額の算定に関する内閣府令",
+"title": "地震防災対策特別措置法施行令第二条第二項の額の算定に関する防災庁令",
 "num": "平成十七年内閣府令第五十一号",
 "type": "府省令",
 "baseline": true,
 "first": "2005-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2005-04-01",
-"files": 4
+"last_in_force": "2026-11-02",
+"files": 5
 },
 {
 "law_id": "417M60000002052",
@@ -96523,11 +96523,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2013-07-12",
-"versions": 6,
-"in_force_versions": 6,
+"versions": 7,
+"in_force_versions": 7,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 18
+"last_in_force": "2026-11-02",
+"files": 19
 },
 {
 "law_id": "417M60000002106",
@@ -97568,16 +97568,16 @@
 {
 "law_id": "417M60000200107",
 "slug": "417M60000200107",
-"title": "物資の流通の効率化に関する法律第四条第十八号ロの法人を定める省令",
+"title": "物資の流通の効率化に関する法律第四条第六号ロの法人を定める省令",
 "num": "平成十七年農林水産省令第百七号",
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 3,
-"in_force_versions": 3,
+"versions": 4,
+"in_force_versions": 4,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 7
+"last_in_force": "2026-11-01",
+"files": 8
 },
 {
 "law_id": "417M60000200124",
@@ -98567,11 +98567,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2012-10-01",
-"versions": 4,
-"in_force_versions": 4,
+"versions": 5,
+"in_force_versions": 5,
 "future_versions": 0,
-"last_in_force": "2024-04-01",
-"files": 25
+"last_in_force": "2026-12-01",
+"files": 31
 },
 {
 "law_id": "418M60000008027",
@@ -100093,11 +100093,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 75,
-"in_force_versions": 75,
+"versions": 76,
+"in_force_versions": 76,
 "future_versions": 0,
-"last_in_force": "2026-08-03",
-"files": 764
+"last_in_force": "2026-10-30",
+"files": 765
 },
 {
 "law_id": "419M60000002053",
@@ -100220,10 +100220,10 @@
 "baseline": true,
 "first": "2016-02-03",
 "versions": 8,
-"in_force_versions": 7,
-"future_versions": 1,
-"last_in_force": "2025-04-01",
-"files": 84
+"in_force_versions": 8,
+"future_versions": 0,
+"last_in_force": "2026-11-30",
+"files": 94
 },
 {
 "law_id": "419M60000002083",
@@ -100247,11 +100247,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2014-04-01",
-"versions": 5,
-"in_force_versions": 5,
+"versions": 7,
+"in_force_versions": 7,
 "future_versions": 0,
-"last_in_force": "2024-04-01",
-"files": 31
+"last_in_force": "2026-12-01",
+"files": 32
 },
 {
 "law_id": "419M60000008051",
@@ -100275,11 +100275,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 21
+"last_in_force": "2026-11-20",
+"files": 22
 },
 {
 "law_id": "419M60000008095",
@@ -100303,11 +100303,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-12-01",
-"versions": 7,
-"in_force_versions": 7,
+"versions": 8,
+"in_force_versions": 8,
 "future_versions": 0,
-"last_in_force": "2026-08-07",
-"files": 72
+"last_in_force": "2026-10-30",
+"files": 73
 },
 {
 "law_id": "419M60000008101",
@@ -100639,11 +100639,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-03-06",
-"versions": 67,
-"in_force_versions": 67,
+"versions": 68,
+"in_force_versions": 68,
 "future_versions": 0,
-"last_in_force": "2026-09-06",
-"files": 123
+"last_in_force": "2026-11-06",
+"files": 124
 },
 {
 "law_id": "419M60000100038",
@@ -100709,11 +100709,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 60,
-"in_force_versions": 60,
-"future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 283
+"versions": 62,
+"in_force_versions": 61,
+"future_versions": 1,
+"last_in_force": "2026-11-12",
+"files": 287
 },
 {
 "law_id": "419M60000100140",
@@ -101031,11 +101031,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-07-19",
-"versions": 5,
-"in_force_versions": 5,
+"versions": 6,
+"in_force_versions": 6,
 "future_versions": 0,
-"last_in_force": "2024-11-01",
-"files": 32
+"last_in_force": "2026-11-24",
+"files": 33
 },
 {
 "law_id": "419M60000800078",
@@ -101087,11 +101087,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-09-01",
-"versions": 15,
-"in_force_versions": 15,
+"versions": 16,
+"in_force_versions": 16,
 "future_versions": 0,
-"last_in_force": "2026-08-07",
-"files": 85
+"last_in_force": "2026-11-24",
+"files": 86
 },
 {
 "law_id": "419M60000900001",
@@ -101143,11 +101143,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2025-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 16
+"last_in_force": "2026-11-20",
+"files": 17
 },
 {
 "law_id": "419M60001000002",
@@ -101591,11 +101591,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-10-01",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2024-10-01",
-"files": 22
+"last_in_force": "2026-12-01",
+"files": 23
 },
 {
 "law_id": "420M60000010049",
@@ -102277,11 +102277,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 15,
-"in_force_versions": 15,
+"versions": 16,
+"in_force_versions": 16,
 "future_versions": 0,
-"last_in_force": "2024-05-30",
-"files": 119
+"last_in_force": "2026-12-01",
+"files": 120
 },
 {
 "law_id": "420M60000400026",
@@ -102683,11 +102683,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2008-11-04",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2008-11-04",
-"files": 5
+"last_in_force": "2026-11-24",
+"files": 8
 },
 {
 "law_id": "420M60000F4A001",
@@ -102711,9 +102711,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-08-06",
-"versions": 1,
+"versions": 4,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 3,
 "last_in_force": "2026-08-06",
 "files": 95
 },
@@ -104013,11 +104013,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2013-06-30",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2025-12-22",
-"files": 154
+"last_in_force": "2026-10-31",
+"files": 155
 },
 {
 "law_id": "422M60000008088",
@@ -104489,11 +104489,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-06-17",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-06-17",
-"files": 17
+"last_in_force": "2026-11-22",
+"files": 18
 },
 {
 "law_id": "423M60000002039",
@@ -104573,11 +104573,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 48
+"last_in_force": "2026-11-02",
+"files": 49
 },
 {
 "law_id": "423M60000008024",
@@ -104825,11 +104825,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-04-27",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2016-04-27",
-"files": 6
+"last_in_force": "2026-11-02",
+"files": 7
 },
 {
 "law_id": "423M60000040014",
@@ -105609,11 +105609,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-06-01",
-"versions": 9,
-"in_force_versions": 9,
+"versions": 10,
+"in_force_versions": 10,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 97
+"last_in_force": "2026-11-24",
+"files": 98
 },
 {
 "law_id": "423M60000802004",
@@ -105651,11 +105651,11 @@
 "type": "府省令",
 "baseline": false,
 "first": "2011-12-27",
-"versions": 3,
-"in_force_versions": 3,
+"versions": 4,
+"in_force_versions": 4,
 "future_versions": 0,
-"last_in_force": "2021-01-01",
-"files": 11
+"last_in_force": "2026-11-02",
+"files": 12
 },
 {
 "law_id": "423M60000808001",
@@ -106323,11 +106323,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 40,
-"in_force_versions": 39,
+"versions": 41,
+"in_force_versions": 40,
 "future_versions": 1,
-"last_in_force": "2026-10-01",
-"files": 160
+"last_in_force": "2026-12-02",
+"files": 161
 },
 {
 "law_id": "424M60000400069",
@@ -106827,11 +106827,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2021-09-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2021-09-01",
-"files": 23
+"last_in_force": "2026-11-02",
+"files": 25
 },
 {
 "law_id": "425M60000002020",
@@ -106855,39 +106855,39 @@
 "type": "府省令",
 "baseline": true,
 "first": "2013-08-20",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2013-08-20",
-"files": 18
+"last_in_force": "2026-11-02",
+"files": 19
 },
 {
 "law_id": "425M60000002068",
 "slug": "425M60000002068",
-"title": "災害救助法施行令第一条第一項第三号の内閣府令で定める特別の事情等を定める内閣府令",
+"title": "災害救助法施行令第一条第一項第三号の防災庁令で定める特別の事情等を定める防災庁令",
 "num": "平成二十五年内閣府令第六十八号",
 "type": "府省令",
 "baseline": false,
 "first": "2013-10-01",
-"versions": 2,
-"in_force_versions": 2,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2019-04-01",
-"files": 10
+"last_in_force": "2026-11-02",
+"files": 11
 },
 {
 "law_id": "425M60000002069",
 "slug": "425M60000002069",
-"title": "武力攻撃事態等における国民の保護のための措置に関する法律の規定による処分に係る公用令書等の様式を定める内閣府令",
+"title": "武力攻撃事態等における国民の保護のための措置に関する法律の規定による処分に係る公用令書等の様式を定める防災庁令",
 "num": "平成二十五年内閣府令第六十九号",
 "type": "府省令",
 "baseline": true,
 "first": "2013-10-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2013-10-01",
-"files": 8
+"last_in_force": "2026-11-02",
+"files": 9
 },
 {
 "law_id": "425M60000002075",
@@ -106897,11 +106897,11 @@
 "type": "府省令",
 "baseline": false,
 "first": "2013-12-27",
-"versions": 2,
-"in_force_versions": 2,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2019-07-01",
-"files": 13
+"last_in_force": "2026-11-02",
+"files": 14
 },
 {
 "law_id": "425M60000008008",
@@ -107821,9 +107821,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-06-26",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-06-26",
 "files": 261
 },
@@ -107962,10 +107962,10 @@
 "baseline": true,
 "first": "2017-01-01",
 "versions": 15,
-"in_force_versions": 14,
-"future_versions": 1,
-"last_in_force": "2026-04-01",
-"files": 91
+"in_force_versions": 15,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 92
 },
 {
 "law_id": "426M60000100033",
@@ -108381,11 +108381,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 28,
-"in_force_versions": 28,
+"versions": 29,
+"in_force_versions": 29,
 "future_versions": 0,
-"last_in_force": "2026-07-31",
-"files": 176
+"last_in_force": "2026-11-20",
+"files": 178
 },
 {
 "law_id": "426M60000400024",
@@ -108535,11 +108535,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2016-01-01",
-"versions": 8,
-"in_force_versions": 8,
+"versions": 9,
+"in_force_versions": 9,
 "future_versions": 0,
-"last_in_force": "2024-04-01",
-"files": 25
+"last_in_force": "2026-11-02",
+"files": 26
 },
 {
 "law_id": "426M60000800064",
@@ -108563,11 +108563,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2021-09-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2021-09-01",
-"files": 13
+"last_in_force": "2026-11-02",
+"files": 14
 },
 {
 "law_id": "426M60001000014",
@@ -108899,11 +108899,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-12-10",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2015-12-10",
-"files": 12
+"last_in_force": "2026-11-02",
+"files": 13
 },
 {
 "law_id": "427M60000002074",
@@ -109571,11 +109571,11 @@
 "type": "府省令",
 "baseline": false,
 "first": "2015-04-01",
-"versions": 6,
-"in_force_versions": 6,
+"versions": 7,
+"in_force_versions": 7,
 "future_versions": 0,
-"last_in_force": "2024-04-01",
-"files": 28
+"last_in_force": "2026-12-02",
+"files": 30
 },
 {
 "law_id": "427M60000400029",
@@ -109753,11 +109753,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2015-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2015-04-01",
-"files": 7
+"last_in_force": "2026-11-02",
+"files": 8
 },
 {
 "law_id": "427M60001000004",
@@ -110383,9 +110383,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-10-01",
 "files": 156
 },
@@ -111657,11 +111657,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2024-09-02",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2024-09-02",
-"files": 28
+"last_in_force": "2026-11-20",
+"files": 32
 },
 {
 "law_id": "429M60001F48002",
@@ -111671,11 +111671,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2021-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2021-04-01",
-"files": 13
+"last_in_force": "2026-11-20",
+"files": 15
 },
 {
 "law_id": "430M60000002026",
@@ -111722,16 +111722,16 @@
 {
 "law_id": "430M60000002057",
 "slug": "430M60000002057",
-"title": "災害救助法に基づく救助実施市に関する内閣府令",
+"title": "災害救助法に基づく救助実施市に関する防災庁令",
 "num": "平成三十年内閣府令第五十七号",
 "type": "府省令",
 "baseline": false,
 "first": "2019-04-01",
-"versions": 2,
-"in_force_versions": 2,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2021-05-20",
-"files": 8
+"last_in_force": "2026-11-02",
+"files": 9
 },
 {
 "law_id": "430M60000010028",
@@ -112161,11 +112161,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-07-31",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-07-31",
-"files": 160
+"last_in_force": "2026-11-20",
+"files": 202
 },
 {
 "law_id": "430M60001FCA003",
@@ -112385,9 +112385,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2019-04-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2019-04-01",
 "files": 4
 },
@@ -112506,16 +112506,16 @@
 {
 "law_id": "501M60000002022",
 "slug": "501M60000002022",
-"title": "災害弔慰金の支給等に関する法律の規定に基づく災害援護資金の償還免除に関する内閣府令",
+"title": "災害弔慰金の支給等に関する法律の規定に基づく災害援護資金の償還免除に関する防災庁令",
 "num": "令和元年内閣府令第二十二号",
 "type": "府省令",
 "baseline": true,
 "first": "2019-08-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2019-08-01",
-"files": 5
+"last_in_force": "2026-11-02",
+"files": 6
 },
 {
 "law_id": "501M60000002049",
@@ -113584,16 +113584,16 @@
 {
 "law_id": "502M60000400077",
 "slug": "502M60000400077",
-"title": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律第十三条第三項第三号ハの経済産業省令で定める事項を定める省令",
+"title": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律第十三条第三項第五号ハの経済産業省令で定める事項を定める省令",
 "num": "令和二年経済産業省令第七十七号",
 "type": "府省令",
 "baseline": false,
 "first": "2020-10-01",
-"versions": 3,
-"in_force_versions": 3,
+"versions": 4,
+"in_force_versions": 4,
 "future_versions": 0,
-"last_in_force": "2024-09-02",
-"files": 6
+"last_in_force": "2026-11-20",
+"files": 7
 },
 {
 "law_id": "502M60000400078",
@@ -113897,9 +113897,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-06-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-06-01",
 "files": 215
 },
@@ -114247,11 +114247,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2024-12-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2024-12-01",
-"files": 15
+"last_in_force": "2026-12-01",
+"files": 16
 },
 {
 "law_id": "503M60000100175",
@@ -114751,11 +114751,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2025-11-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2025-11-01",
-"files": 147
+"last_in_force": "2026-11-24",
+"files": 148
 },
 {
 "law_id": "503M60000A08001",
@@ -114849,9 +114849,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2023-03-24",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2023-03-24",
 "files": 9
 },
@@ -115815,11 +115815,11 @@
 "type": "府省令",
 "baseline": false,
 "first": "2022-12-01",
-"versions": 4,
-"in_force_versions": 4,
+"versions": 5,
+"in_force_versions": 5,
 "future_versions": 0,
-"last_in_force": "2026-02-18",
-"files": 22
+"last_in_force": "2026-11-25",
+"files": 23
 },
 {
 "law_id": "504M60000800093",
@@ -116337,7 +116337,7 @@
 "in_force_versions": 1,
 "future_versions": 0,
 "last_in_force": "2025-04-01",
-"files": 22
+"files": 23
 },
 {
 "law_id": "505M60000040050",
@@ -116991,11 +116991,11 @@
 "type": "府省令",
 "baseline": true,
 "first": "2025-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2025-04-01",
-"files": 50
+"last_in_force": "2026-11-02",
+"files": 51
 },
 {
 "law_id": "506M60000002090",
@@ -118027,9 +118027,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-04-01",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-04-01",
 "files": 34
 },
@@ -118042,10 +118042,10 @@
 "baseline": false,
 "first": "2025-04-01",
 "versions": 2,
-"in_force_versions": 1,
-"future_versions": 1,
-"last_in_force": "2025-04-01",
-"files": 11
+"in_force_versions": 2,
+"future_versions": 0,
+"last_in_force": "2026-11-30",
+"files": 12
 },
 {
 "law_id": "507M60000002022",
@@ -118056,24 +118056,24 @@
 "baseline": false,
 "first": "2025-04-01",
 "versions": 2,
-"in_force_versions": 1,
-"future_versions": 1,
-"last_in_force": "2025-04-01",
-"files": 11
+"in_force_versions": 2,
+"future_versions": 0,
+"last_in_force": "2026-11-30",
+"files": 12
 },
 {
 "law_id": "507M60000002058",
 "slug": "507M60000002058",
-"title": "登録被災者援護協力団体に関する内閣府令",
+"title": "登録被災者援護協力団体に関する防災庁令",
 "num": "令和七年内閣府令第五十八号",
 "type": "府省令",
 "baseline": true,
 "first": "2025-07-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2025-07-01",
-"files": 18
+"last_in_force": "2026-11-02",
+"files": 19
 },
 {
 "law_id": "507M60000002063",
@@ -118167,9 +118167,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2025-12-25",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2025-12-25",
 "files": 4
 },
@@ -118489,9 +118489,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
+"versions": 3,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 2,
 "last_in_force": "2026-10-01",
 "files": 6
 },
@@ -119217,9 +119217,9 @@
 "type": "府省令",
 "baseline": true,
 "first": "2026-01-15",
-"versions": 1,
+"versions": 2,
 "in_force_versions": 1,
-"future_versions": 0,
+"future_versions": 1,
 "last_in_force": "2026-01-15",
 "files": 12
 },
@@ -119324,16 +119324,16 @@
 {
 "law_id": "508M60000040049",
 "slug": "508M60000040049",
-"title": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令第一条第二項に規定する特定国等において熱延鋼帯について冷間圧延をする工程を経て製造されていない旨の証明書の提出に関する省令",
+"title": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する不当廉売関税に関する政令第一条第三項に規定する特定国等において熱延鋼帯について冷間圧延をする工程を経て製造されていない旨の証明書の提出に関する省令",
 "num": "令和八年財務省令第四十九号",
 "type": "府省令",
 "baseline": true,
 "first": "2026-07-09",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-07-09",
-"files": 4
+"last_in_force": "2026-10-31",
+"files": 5
 },
 {
 "law_id": "508M60000040050",
@@ -119730,16 +119730,16 @@
 {
 "law_id": "508M60000400060",
 "slug": "508M60000400060",
-"title": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令第一条第二項に規定する特定国等において熱延鋼帯について冷間圧延をする工程を経て製造されていない旨の証明書の発給に関する省令",
+"title": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する不当廉売関税に関する政令第一条第三項に規定する特定国等において熱延鋼帯について冷間圧延をする工程を経て製造されていない旨の証明書の発給に関する省令",
 "num": "令和八年経済産業省令第六十号",
 "type": "府省令",
 "baseline": true,
 "first": "2026-07-09",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-07-09",
-"files": 7
+"last_in_force": "2026-10-31",
+"files": 8
 },
 {
 "law_id": "508M60000740002",
@@ -120043,11 +120043,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 21,
-"in_force_versions": 21,
+"versions": 22,
+"in_force_versions": 22,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 178
+"last_in_force": "2026-11-02",
+"files": 179
 },
 {
 "law_id": "322R00000001004",
@@ -120281,11 +120281,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2017-03-01",
-"versions": 111,
-"in_force_versions": 110,
+"versions": 113,
+"in_force_versions": 112,
 "future_versions": 1,
-"last_in_force": "2026-10-01",
-"files": 784
+"last_in_force": "2026-11-02",
+"files": 785
 },
 {
 "law_id": "325M50080000015",
@@ -120295,11 +120295,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2017-01-01",
-"versions": 63,
-"in_force_versions": 61,
+"versions": 64,
+"in_force_versions": 62,
 "future_versions": 2,
-"last_in_force": "2026-07-23",
-"files": 492
+"last_in_force": "2026-11-02",
+"files": 493
 },
 {
 "law_id": "325M50080000017",
@@ -120323,11 +120323,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2026-10-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 692
+"last_in_force": "2026-11-02",
+"files": 693
 },
 {
 "law_id": "325M50080000021",
@@ -120505,11 +120505,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2015-04-01",
-"versions": 4,
-"in_force_versions": 4,
+"versions": 5,
+"in_force_versions": 5,
 "future_versions": 0,
-"last_in_force": "2025-12-24",
-"files": 32
+"last_in_force": "2026-11-18",
+"files": 33
 },
 {
 "law_id": "326RJNJ09005000",
@@ -120631,11 +120631,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2015-06-25",
-"versions": 12,
-"in_force_versions": 12,
+"versions": 13,
+"in_force_versions": 13,
 "future_versions": 0,
-"last_in_force": "2026-03-01",
-"files": 53
+"last_in_force": "2026-11-02",
+"files": 54
 },
 {
 "law_id": "327RJNJ12000000",
@@ -120701,11 +120701,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2026-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 3,
+"in_force_versions": 3,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 79
+"last_in_force": "2026-11-02",
+"files": 80
 },
 {
 "law_id": "329M50400000001",
@@ -121121,11 +121121,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 12,
-"in_force_versions": 12,
+"versions": 13,
+"in_force_versions": 13,
 "future_versions": 0,
-"last_in_force": "2025-07-01",
-"files": 99
+"last_in_force": "2026-11-02",
+"files": 100
 },
 {
 "law_id": "332RJNJ09006000",
@@ -121233,11 +121233,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2016-11-24",
-"versions": 17,
-"in_force_versions": 17,
-"future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 69
+"versions": 20,
+"in_force_versions": 19,
+"future_versions": 1,
+"last_in_force": "2026-12-01",
+"files": 70
 },
 {
 "law_id": "337M50400000003",
@@ -121331,11 +121331,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 36,
-"in_force_versions": 36,
-"future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 132
+"versions": 38,
+"in_force_versions": 37,
+"future_versions": 1,
+"last_in_force": "2026-11-18",
+"files": 133
 },
 {
 "law_id": "338RJNJ10005000",
@@ -121373,11 +121373,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2012-09-19",
-"versions": 5,
-"in_force_versions": 5,
+"versions": 6,
+"in_force_versions": 6,
 "future_versions": 0,
-"last_in_force": "2025-12-24",
-"files": 29
+"last_in_force": "2026-11-18",
+"files": 30
 },
 {
 "law_id": "339RJNJ09017000",
@@ -121387,11 +121387,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 34,
-"in_force_versions": 34,
+"versions": 35,
+"in_force_versions": 35,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 199
+"last_in_force": "2026-11-02",
+"files": 200
 },
 {
 "law_id": "339RJNJ10006000",
@@ -121737,11 +121737,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 24,
-"in_force_versions": 24,
+"versions": 25,
+"in_force_versions": 25,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 181
+"last_in_force": "2026-11-02",
+"files": 182
 },
 {
 "law_id": "348RJNJ16002000",
@@ -122591,11 +122591,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 21,
-"in_force_versions": 21,
+"versions": 22,
+"in_force_versions": 22,
 "future_versions": 0,
-"last_in_force": "2026-06-01",
-"files": 116
+"last_in_force": "2026-11-02",
+"files": 117
 },
 {
 "law_id": "406RJNJ15015000",
@@ -123095,11 +123095,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 4,
-"in_force_versions": 4,
+"versions": 5,
+"in_force_versions": 5,
 "future_versions": 0,
-"last_in_force": "2023-04-01",
-"files": 26
+"last_in_force": "2026-11-02",
+"files": 27
 },
 {
 "law_id": "412RJNJ21002000",
@@ -123249,11 +123249,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2026-04-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 5,
+"in_force_versions": 5,
 "future_versions": 0,
 "last_in_force": "2026-04-01",
-"files": 146
+"files": 142
 },
 {
 "law_id": "413RJNJ02012000",
@@ -124131,11 +124131,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2016-04-01",
-"versions": 21,
-"in_force_versions": 21,
+"versions": 22,
+"in_force_versions": 22,
 "future_versions": 0,
-"last_in_force": "2026-04-01",
-"files": 95
+"last_in_force": "2026-11-02",
+"files": 96
 },
 {
 "law_id": "421RJNJ09123000",
@@ -124145,11 +124145,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2017-04-01",
-"versions": 23,
-"in_force_versions": 23,
+"versions": 24,
+"in_force_versions": 24,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 64
+"last_in_force": "2026-11-02",
+"files": 65
 },
 {
 "law_id": "421RJNJ11010000",
@@ -124663,11 +124663,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2015-06-25",
-"versions": 16,
-"in_force_versions": 16,
+"versions": 17,
+"in_force_versions": 17,
 "future_versions": 0,
-"last_in_force": "2026-10-01",
-"files": 67
+"last_in_force": "2026-11-02",
+"files": 68
 },
 {
 "law_id": "426RJNJ26000000",
@@ -125405,11 +125405,11 @@
 "type": "規則",
 "baseline": false,
 "first": "2023-04-01",
-"versions": 3,
-"in_force_versions": 3,
+"versions": 4,
+"in_force_versions": 4,
 "future_versions": 0,
-"last_in_force": "2025-07-01",
-"files": 12
+"last_in_force": "2026-11-02",
+"files": 13
 },
 {
 "law_id": "504RJNJ09148000",
@@ -125447,11 +125447,11 @@
 "type": "規則",
 "baseline": true,
 "first": "2026-07-01",
-"versions": 1,
-"in_force_versions": 1,
+"versions": 2,
+"in_force_versions": 2,
 "future_versions": 0,
-"last_in_force": "2026-07-01",
-"files": 34
+"last_in_force": "2026-11-02",
+"files": 35
 },
 {
 "law_id": "504RJNJ11012000",
@@ -125746,5 +125746,313 @@
 "future_versions": 0,
 "last_in_force": "2026-10-01",
 "files": 12
+},
+{
+"law_id": "408M50000040005",
+"slug": "408M50000040005",
+"title": "保険業法施行規則",
+"num": "平成八年大蔵省令第五号",
+"type": "府省令",
+"baseline": true,
+"first": "2017-04-01",
+"versions": 68,
+"in_force_versions": 65,
+"future_versions": 3,
+"last_in_force": "2026-06-15",
+"files": 1309
+},
+{
+"law_id": "413M60000100001",
+"slug": "413M60000100001",
+"title": "厚生労働省組織規則",
+"num": "平成十三年厚生労働省令第一号",
+"type": "府省令",
+"baseline": true,
+"first": "2017-04-01",
+"versions": 61,
+"in_force_versions": 61,
+"future_versions": 0,
+"last_in_force": "2026-10-01",
+"files": 811
+},
+{
+"law_id": "508AC0000000083",
+"slug": "508AC0000000083",
+"title": "地方公共団体の議会の議員及び長の選挙期日等の臨時特例に関する法律",
+"num": "令和八年法律第八十三号",
+"type": "法律",
+"baseline": false,
+"first": "2026-11-18",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-18",
+"files": 10
+},
+{
+"law_id": "508AC0000000092",
+"slug": "508AC0000000092",
+"title": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+"num": "令和八年法律第九十二号",
+"type": "法律",
+"baseline": false,
+"first": "2026-12-09",
+"versions": 3,
+"in_force_versions": 1,
+"future_versions": 2,
+"last_in_force": "2026-12-09",
+"files": 4
+},
+{
+"law_id": "508CO0000000335",
+"slug": "508CO0000000335",
+"title": "国家社会機能継続性確保施策・副首都整備推進本部令",
+"num": "令和八年政令第三百三十五号",
+"type": "政令",
+"baseline": false,
+"first": "2026-10-30",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-10-30",
+"files": 10
+},
+{
+"law_id": "508CO0000000342",
+"slug": "508CO0000000342",
+"title": "国家社会機能継続性確保施策及び副首都の整備に係る施策の推進に関する法律施行令",
+"num": "令和八年政令第三百四十二号",
+"type": "政令",
+"baseline": false,
+"first": "2026-10-30",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-10-30",
+"files": 5
+},
+{
+"law_id": "508CO0000000351",
+"slug": "508CO0000000351",
+"title": "地方公共団体の議会の議員及び長の選挙期日等の臨時特例に関する法律施行令",
+"num": "令和八年政令第三百五十一号",
+"type": "政令",
+"baseline": false,
+"first": "2026-11-18",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-18",
+"files": 7
+},
+{
+"law_id": "508CO0000000356",
+"slug": "508CO0000000356",
+"title": "防衛省の職員の給与等に関する法律第四条第一項の学生及び生徒に支給する第二種初任給調整手当の特例に関する政令",
+"num": "令和八年政令第三百五十六号",
+"type": "政令",
+"baseline": false,
+"first": "2026-11-20",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
+"files": 5
+},
+{
+"law_id": "508M60000002056",
+"slug": "508M60000002056",
+"title": "公益通報者保護法第十六条第一項の規定による立入検査をする職員の携帯する身分を示す証明書の様式を定める内閣府令",
+"num": "令和八年内閣府令第五十六号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-12-01",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-12-01",
+"files": 5
+},
+{
+"law_id": "508M60000002092",
+"slug": "508M60000002092",
+"title": "国家社会機能継続性確保施策及び副首都の整備に係る施策の推進に関する法律施行規則",
+"num": "令和八年内閣府令第九十二号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-10-30",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-10-30",
+"files": 7
+},
+{
+"law_id": "508M60000400080",
+"slug": "508M60000400080",
+"title": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律第十二条の四に規定する承認地域経済牽引事業用地整備に関する省令",
+"num": "令和八年経済産業省令第八十号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-20",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
+"files": 11
+},
+{
+"law_id": "508M60000400085",
+"slug": "508M60000400085",
+"title": "産業競争力強化法第百四十条の二十八第一項に規定する生活維持物品役務需要減等事業適応支援業務を行う者の認定等に関する省令",
+"num": "令和八年経済産業省令第八十五号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-20",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
+"files": 13
+},
+{
+"law_id": "508M60000500002",
+"slug": "508M60000500002",
+"title": "産業競争力強化法の規定による株式会社への組織変更に関する省令",
+"num": "令和八年厚生労働省・経済産業省令第二号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-20",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
+"files": 8
+},
+{
+"law_id": "508M60000E00003",
+"slug": "508M60000E00003",
+"title": "産業競争力強化法第百四十条の二第三項ただし書の経済産業省令・農林水産省令・国土交通省令で定める軽微な変更を定める省令",
+"num": "令和八年農林水産省・経済産業省・国土交通省令第三号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-20",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
+"files": 4
+},
+{
+"law_id": "508M60001500006",
+"slug": "508M60001500006",
+"title": "化学物質の審査及び製造等の規制に関する法律施行令第一条第一項第四十二号の規定に基づき化学物質を定める省令",
+"num": "令和八年厚生労働省・経済産業省・環境省令第六号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-22",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-22",
+"files": 4
+},
+{
+"law_id": "508M60002000027",
+"slug": "508M60002000027",
+"title": "防衛省の職員の俸給の切替えに関する省令",
+"num": "令和八年防衛省令第二十七号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-20",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-20",
+"files": 5
+},
+{
+"law_id": "508M60008000001",
+"slug": "508M60008000001",
+"title": "防災庁組織規則",
+"num": "令和八年防災庁令第一号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-02",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-02",
+"files": 6
+},
+{
+"law_id": "508M60008000002",
+"slug": "508M60008000002",
+"title": "防災庁聴聞手続規則",
+"num": "令和八年防災庁令第二号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-02",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-02",
+"files": 15
+},
+{
+"law_id": "508M60008000003",
+"slug": "508M60008000003",
+"title": "防災庁の所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則",
+"num": "令和八年防災庁令第三号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-02",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-02",
+"files": 16
+},
+{
+"law_id": "508M60008000004",
+"slug": "508M60008000004",
+"title": "防災庁所管に属する物品の無償貸付及び譲与に関する防災庁令",
+"num": "令和八年防災庁令第四号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-02",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-02",
+"files": 15
+},
+{
+"law_id": "508M60008000005",
+"slug": "508M60008000005",
+"title": "防災庁の所管に属する不動産及び船舶に関する権利の登記嘱託職員を指定する防災庁令",
+"num": "令和八年防災庁令第五号",
+"type": "府省令",
+"baseline": false,
+"first": "2026-11-02",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-02",
+"files": 4
+},
+{
+"law_id": "508RJNJ09154000",
+"slug": "508RJNJ09154000",
+"title": "人事院規則九―一五四（令和八年改正法附則第二条の規定による最高の号俸を超える俸給月額を受ける特定任期付職員の俸給月額の切替え）",
+"num": "令和八年人事院規則九―一五四",
+"type": "規則",
+"baseline": false,
+"first": "2026-11-18",
+"versions": 1,
+"in_force_versions": 1,
+"future_versions": 0,
+"last_in_force": "2026-11-18",
+"files": 4
 }
 ]

@@ -2,9 +2,9 @@
 
 昭和三十六年厚生省令第一号 · <https://laws.e-gov.go.jp/law/336M50000100001>
 
-e-Gov の改正履歴 107 件（2017-03-30 施行から）。2026-11-05 現在の本文は 2026-10-01 施行の改正履歴。
+e-Gov の改正履歴 108 件（2017-03-30 施行から）。2026-12-10 現在の本文は 2026-11-16 施行の改正履歴。
 
-107 revisions in e-Gov, from 2017-03-30; the text in force on 2026-11-05 is the revision of 2026-10-01.
+108 revisions in e-Gov, from 2017-03-30; the text in force on 2026-12-10 is the revision of 2026-11-16.
 
 | 規定 | ファイル | 改正回数 | 最終改正 |
 | --- | --- | ---: | --- |
@@ -1333,15 +1333,16 @@ e-Gov の改正履歴 107 件（2017-03-30 施行から）。2026-11-05 現在�
 | 附則（令和八年六月二五日厚生労働省令第一〇七号） | [suppl/r8-0625-m107.md](suppl/r8-0625-m107.md) | 1 | 2026-10-01 |
 | 附則（令和八年八月二四日厚生労働省令第一三三号） | [suppl/r8-0824-m133.md](suppl/r8-0824-m133.md) | 1 | 2026-08-24 |
 | 附則（令和八年九月一六日厚生労働省令第一三九号） | [suppl/r8-0916-m139.md](suppl/r8-0916-m139.md) | 1 | 2026-09-16 |
+| 附則（令和八年一一月一六日厚生労働省令第一五六号） | [suppl/r8-1116-m156.md](suppl/r8-1116-m156.md) | 1 | 2026-11-16 |
 | 別表第一 | [appdx/table-1.md](appdx/table-1.md) | 7 | 2026-05-01 |
 | 別表第一の二 | [appdx/table-1-2.md](appdx/table-1-2.md) | 4 | 2026-05-01 |
 | 別表第一の三 | [appdx/table-1-3.md](appdx/table-1-3.md) | 3 | 2026-05-01 |
 | 別表第一の四 | [appdx/table-1-4.md](appdx/table-1-4.md) | 2 | 2026-05-01 |
 | 別表第二 | [appdx/table-2.md](appdx/table-2.md) | 4 | 2023-01-31 |
-| 別表第三 | [appdx/table-3.md](appdx/table-3.md) | 55 | 2026-09-16 |
+| 別表第三 | [appdx/table-3.md](appdx/table-3.md) | 56 | 2026-11-16 |
 | 別表第四 | [appdx/table-4.md](appdx/table-4.md) | 4 | 2023-01-31 |
 | 別表第四の二 | [appdx/table-4-2.md](appdx/table-4-2.md) | 3 | 2023-01-31 |
-| 別表第五 | [appdx/table-5.md](appdx/table-5.md) | 41 | 2026-09-16 |
+| 別表第五 | [appdx/table-5.md](appdx/table-5.md) | 42 | 2026-11-16 |
 | 別表第六 | [appdx/table-6.md](appdx/table-6.md) | 0 |  |
 | 様式第一 | [appdx/style-1.md](appdx/style-1.md) | 0 |  |
 | 様式第二 | [appdx/style-2.md](appdx/style-2.md) | 0 |  |

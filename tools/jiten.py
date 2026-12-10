@@ -5,10 +5,15 @@
     python tools/jiten.py 2022-04-01 kojin-joho           # the whole act on 1 April 2022
     python tools/jiten.py 2024-01-01 kojin-joho suppl/r2-44   # the supplementary provisions of 令和二年法律第四十四号
     python tools/jiten.py 2000-01-01 kenpo 9              # 第九条 of the Constitution
+    python tools/jiten.py --laws 2022-04-01 act/1957/026  # every law whose change to the act took effect that day
 
 Each commit carries the day its change took effect in an `In-force:` trailer (git cannot store dates before 1970, so
 the trailer, not the commit date, is the source of truth). The text in force on a day is the last commit on or before
 it. Changes promulgated but not yet in force are on the branch "mishiko" (未施行); a date after today reads from there.
+
+Where several laws' changes took effect on one day, a commit is credited to one of them. With --laws the tool names
+every one, in the order e-Gov applied them: from the commit's Amending-law: trailers, or, for a commit made before
+they were added (2026-12-10), from data/day-laws.csv.
 Standard library only.
 """
 import datetime as dt
@@ -124,8 +129,42 @@ def commit_on(day: str, act: str) -> str:
     return ''
 
 
+def laws(day: str, act: str):
+    """Every law whose change to the act took effect on the day, as the version in force that day records them."""
+    import csv
+    import io
+    commit = commit_on(day, act)
+    if not commit:
+        sys.exit(f'{act} is not in the record on {day}.')
+    d = git('log', '-1', '--format=%(trailers:key=In-force,valueonly,separator=)', commit).strip()
+    if d != day:
+        print(f'No change to {act} took effect on {day}; the text in force is the version of {d}.')
+    out = git('log', '-1', '--format=%(trailers:key=Amending-law,valueonly,separator=%x0a)', commit).strip()
+    rows = [l.split(' ', 2) for l in out.splitlines() if l.strip()]
+    if not rows:
+        try:
+            table = git('show', 'main:data/day-laws.csv')
+        except subprocess.CalledProcessError:
+            table = ''
+        for r in csv.DictReader(io.StringIO(table)):
+            if r['commit'] == commit:
+                ids = r['day_revisions'].split('; ') if r['day_revisions'] else []
+                names = r['day_laws'].split('; ') if r['day_laws'] else []
+                rows = [n.split(' ', 1) + [i] for n, i in zip(names, ids)]
+                break
+    print(f'{act}: the version in force from {d} (commit {commit[:12]}), {len(rows)} law(s) that day, in e-Gov\'s order:')
+    for r in rows:
+        print('  ' + '  '.join(r))
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
+    if len(sys.argv) > 1 and sys.argv[1] == '--laws':
+        if len(sys.argv) < 4:
+            sys.exit(__doc__)
+        dt.date.fromisoformat(sys.argv[2])
+        laws(sys.argv[2], sys.argv[3].strip('/'))
+        return
     if len(sys.argv) < 3:
         sys.exit(__doc__)
     day, act = sys.argv[1], sys.argv[2].strip('/')
